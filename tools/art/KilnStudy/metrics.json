@@ -1,0 +1,110 @@
+{
+  "objects": 582,
+  "layers": 7,
+  "triangles": 47452,
+  "encoded": 448708,
+  "entries": [
+    {
+      "layer": "KilnStone",
+      "file": "KilnStudyShard01Data",
+      "objects": 161,
+      "vertices": 3283,
+      "triangles": 5922,
+      "chars": 57876
+    },
+    {
+      "layer": "KilnIron",
+      "file": "KilnStudyShard02Data",
+      "objects": 65,
+      "vertices": 4636,
+      "triangles": 9072,
+      "chars": 83496
+    },
+    {
+      "layer": "KilnEmber",
+      "file": "KilnStudyShard03Data",
+      "objects": 29,
+      "vertices": 687,
+      "triangles": 1262,
+      "chars": 14428
+    },
+    {
+      "layer": "KilnBronze",
+      "file": "KilnStudyShard04Data",
+      "objects": 166,
+      "vertices": 6356,
+      "triangles": 12108,
+      "chars": 104048
+    },
+    {
+      "layer": "Kiln",
+      "file": "KilnStudyShard05Data",
+      "objects": 4,
+      "vertices": 3260,
+      "triangles": 6512,
+      "chars": 64960
+    },
+    {
+      "layer": "Molten",
+      "file": "KilnStudyShard06Data",
+      "objects": 31,
+      "vertices": 4166,
+      "triangles": 8208,
+      "chars": 78008
+    },
+    {
+      "layer": "Slag",
+      "file": "KilnStudyShard07Data",
+      "objects": 126,
+      "vertices": 2436,
+      "triangles": 4368,
+      "chars": 45892
+    }
+  ],
+  "counts": {
+    "Vault foundation": 1,
+    "Lower draft hoop": 1,
+    "Anthracite fire bed": 1,
+    "Chipped firebrick": 18,
+    "Vent fetter": 6,
+    "Hammered stud": 87,
+    "Charcoal": 63,
+    "Burning coke": 27,
+    "Cinder crust": 30,
+    "Hand-turned graphite": 1,
+    "Scorched inner lip": 1,
+    "Grooved forged jacket": 4,
+    "Burnished raised edge": 4,
+    "Split throat binding": 1,
+    "Embossed tide seal": 14,
+    "Recessed niello field": 14,
+    "Tidal cipher": 14,
+    "Returning wave": 28,
+    "Carved pouring lip": 1,
+    "Edge of the runner": 2,
+    "Runner arm": 2,
+    "Hot pour residue": 1,
+    "Mould footing": 1,
+    "Cast bed": 1,
+    "Open ingot flask": 1,
+    "Glazed ingot cavity": 1,
+    "Flask ear": 2,
+    "Flask lift eye": 2,
+    "Trunnion bracket": 2,
+    "Brass pivot race": 6,
+    "Pivot shoe": 2,
+    "Pinned bail mount": 4,
+    "Wrought loop handle": 2,
+    "Wrapped leather bail": 18,
+    "Oblong chain link": 8,
+    "Assay pan": 2,
+    "Turned brass on pan": 4,
+    "Ore sample": 36,
+    "Assay chip": 12,
+    "Convective alloy bath": 1,
+    "Superheated filament": 12,
+    "Vitreous slag": 42,
+    "Oxide scale": 84,
+    "Trapped gas": 18
+  }
+}

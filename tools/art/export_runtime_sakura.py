@@ -1,0 +1,124 @@
+"""Pack the authored sakura into client mesh buffers, with local bark pixels."""
+import base64
+import argparse
+import json
+import struct
+import subprocess
+import tempfile
+from pathlib import Path
+
+from PIL import Image
+from zstandard import ZstdCompressor
+
+from export_sakura_spray import MATERIALS, Mesh, OUT, build_tree
+
+
+ROOT = Path(__file__).resolve().parents[2]
+DESTINATION = ROOT / "src/client/SakuraGeometry.luau"
+DATA_DIR = DESTINATION.parent / "SakuraData"
+PALETTE = tuple(MATERIALS)
+TEXTURE_SIZE = 128
+
+
+def pack_section(sources, bark, ground):
+    vertices, faces = [], []
+    for mesh in sources:
+        mapping = {}
+        for face_id, (material, *triangle) in enumerate(mesh.faces):
+            if (material == "Bark") != bark:
+                continue
+            uv = mesh.face_uvs[face_id] if bark else (None, None, None)
+            ids = []
+            for index, coord in zip(triangle, uv):
+                key = (index, coord)
+                if key not in mapping:
+                    mapping[key] = len(vertices)
+                    vertices.append((mesh.vertices[index-1], coord))
+                ids.append(mapping[key])
+            faces.append((*ids, PALETTE.index(material)))
+    assert len(faces) < 20000 and len(vertices) < 65536
+    center = tuple((min(v[0][i] for v in vertices) + max(v[0][i] for v in vertices))*.5 for i in range(3))
+    payload = bytearray(struct.pack("<HHfff",len(vertices),len(faces),center[0],center[1]-ground,center[2]))
+    for vertex, uv in vertices:
+        payload += struct.pack("<hhh",*(round((v-c)*1024) for v,c in zip(vertex,center)))
+        if bark:
+            payload += struct.pack("<hh",*(round(v*2048) for v in uv))
+    for face in faces:
+        payload += struct.pack("<HHHB",*face)
+    return payload, len(vertices), len(faces)
+
+
+def packed_modules(name, data):
+    encoded = base64.b64encode(ZstdCompressor(level=10).compress(data)).decode("ascii")
+    chunks = [encoded[i:i+36000] for i in range(0,len(encoded),36000)]
+    modules = []
+    for index,chunk in enumerate(chunks,1):
+        module = f"{name}{index}"
+        (DATA_DIR / f"{module}.luau").write_text(f'-- Generated sakura data.\nreturn "{chunk}"\n',encoding="utf-8")
+        modules.append(f'require(data:WaitForChild("{module}"))')
+    return 'table.concat({'+','.join(modules)+'})'
+
+
+def fused_scaffold(scaffold, blender, crowns, blend_output):
+    data = {
+        "vertices": scaffold.vertices,
+        "faces": [[vertex - 1 for vertex in face[1:]] for face in scaffold.faces],
+        "uvs": [scaffold.face_uvs[index] for index in range(len(scaffold.faces))],
+    }
+    if blend_output:
+        data.update(blend_output=str(blend_output.resolve()), palette=MATERIALS,
+                    bark_texture=str(OUT.parent / "textures/scene/bark/Bark002_1K-JPG_Color.jpg"),
+                    crowns={name: {"vertices": mesh.vertices,
+                                   "faces": [[face[0], *(vertex - 1 for vertex in face[1:])] for face in mesh.faces],
+                                   "uvs": mesh.face_uvs}
+                            for name, mesh in crowns.items()})
+    with tempfile.TemporaryDirectory(prefix="combatcore-sakura-") as directory:
+        source = Path(directory) / "scaffold.json"
+        output = Path(directory) / "fused.json"
+        source.write_text(json.dumps(data), encoding="utf-8")
+        subprocess.run([str(blender), "--background", "--factory-startup", "--python-exit-code", "1",
+                        "--python", str(Path(__file__).with_name("blender_sakura_forks.py")),
+                        "--", str(source), str(output)], check=True)
+        result = json.loads(output.read_text(encoding="utf-8"))
+    merged = Mesh()
+    merged.vertices = result["vertices"]
+    for indices, uvs in zip(result["faces"], result["uvs"], strict=True):
+        merged.triangle(*(vertex + 1 for vertex in indices), "Bark", tuple(map(tuple, uvs)))
+    return merged
+
+
+def export(blender=None, blend_output=None):
+    DATA_DIR.mkdir(exist_ok=True)
+    inner = Mesh()
+    scaffold = Mesh() if blender else None
+    tree = build_tree(inner, scaffold)
+    crowns = {"Outer Blossoms": tree, "Inner Blossoms": inner}
+    bark = (fused_scaffold(scaffold, blender, crowns, blend_output), tree, inner) if blender else (tree, inner)
+    ground = min(v[1] for mesh in bark for v in mesh.vertices)
+    sections = {
+        "Bark": pack_section(bark, True, ground),
+        "Outer": pack_section((tree,), False, ground),
+        "Inner": pack_section((inner,), False, ground),
+    }
+    texture = OUT.parent / "textures/scene/bark/Bark002_1K-JPG_Color.jpg"
+    with Image.open(texture) as img:
+        pixels = img.convert("RGB").resize((TEXTURE_SIZE,TEXTURE_SIZE),Image.Resampling.LANCZOS).tobytes()
+    palette = ', '.join('{'+','.join(str(round(c*255)) for c in MATERIALS[name])+'}' for name in PALETTE)
+    lines = ["-- Generated by tools/art/export_runtime_sakura.py.", 'local data = script.Parent:WaitForChild("SakuraData")',
+             "return {", f"    Palette = {{{palette}}},",
+             f"    BarkSize = {TEXTURE_SIZE},", f"    BarkPixels = {packed_modules('Texture', pixels)},"]
+    for name,(packed,v,f) in sections.items():
+        lines.append(f"    {name} = {packed_modules(name, packed)},")
+        print(f"{name}: {v} vertices, {f} triangles, {len(packed)} bytes")
+    lines.append("}")
+    DESTINATION.write_text("\n".join(lines)+"\n",encoding="utf-8")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--blender", type=Path, help="Blender executable for fusing the main branch forks")
+    parser.add_argument("--blend-output", type=Path, help="save the Blender authoring file as well")
+    args = parser.parse_args()
+    if args.blend_output and not args.blender:
+        parser.error("--blend-output requires --blender")
+    export(args.blender, args.blend_output)

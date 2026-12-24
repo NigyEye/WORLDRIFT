@@ -1,0 +1,10 @@
+00:13.438  render           | Saved: 'C:\Users\iliam\Documents\Codex\2026-11-12\djn\QA27-Local-Integration\D\art\atmosphere\ArmoryChase\Plate.png'
+00:32.860  render           | Saved: 'C:\Users\iliam\Documents\Codex\2026-11-12\djn\QA27-Local-Integration\D\art\atmosphere\ArmoryChase\Blades.png'
+00:53.016  render           | Saved: 'C:\Users\iliam\Documents\Codex\2026-11-12\djn\QA27-Local-Integration\D\art\atmosphere\ArmoryChase\Master.png'
+01:10.922  render           | Saved: 'C:\Users\iliam\Documents\Codex\2026-11-12\djn\QA27-Local-Integration\D\art\atmosphere\ArmoryChase\Main.png'
+Info: Saved as "ArmoryChase.blend"
+Verified {'version': '5.2.1 LTS', 'unit': 'NONE', 'cameras': 4, 'tris': 24624, 'degenerate': 0, 'adjusted': [], 'area': 77.41995980381068, 'layers': 6, 'object_count': 493}
+Info: Saved as "ArmoryChase.blend"
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:38:20)
+
+Blender quit
