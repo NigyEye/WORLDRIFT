@@ -1,0 +1,230 @@
+{
+  "objects": 3488,
+  "layers": 21,
+  "triangles": 86275,
+  "encoded": 978008,
+  "entries": [
+    {
+      "layer": "Footing",
+      "file": "FaultGrottoShard01Data",
+      "objects": 234,
+      "vertices": 5150,
+      "triangles": 9051,
+      "chars": 88328
+    },
+    {
+      "layer": "WetBanks",
+      "file": "FaultGrottoShard02Data",
+      "objects": 296,
+      "vertices": 6720,
+      "triangles": 12256,
+      "chars": 117520
+    },
+    {
+      "layer": "WetBanks",
+      "file": "FaultGrottoShard03Data",
+      "objects": 137,
+      "vertices": 3510,
+      "triangles": 6472,
+      "chars": 62932
+    },
+    {
+      "layer": "Gneiss",
+      "file": "FaultGrottoShard04Data",
+      "objects": 130,
+      "vertices": 4608,
+      "triangles": 8696,
+      "chars": 80064
+    },
+    {
+      "layer": "Teeth",
+      "file": "FaultGrottoShard05Data",
+      "objects": 265,
+      "vertices": 5225,
+      "triangles": 9390,
+      "chars": 94924
+    },
+    {
+      "layer": "Abyss",
+      "file": "FaultGrottoShard06Data",
+      "objects": 16,
+      "vertices": 512,
+      "triangles": 960,
+      "chars": 9176
+    },
+    {
+      "layer": "Crystal",
+      "file": "FaultGrottoShard07Data",
+      "objects": 54,
+      "vertices": 1330,
+      "triangles": 2444,
+      "chars": 27240
+    },
+    {
+      "layer": "Facet",
+      "file": "FaultGrottoShard08Data",
+      "objects": 177,
+      "vertices": 708,
+      "triangles": 354,
+      "chars": 8016
+    },
+    {
+      "layer": "Lustre",
+      "file": "FaultGrottoShard09Data",
+      "objects": 210,
+      "vertices": 1680,
+      "triangles": 1960,
+      "chars": 26740
+    },
+    {
+      "layer": "Fissure",
+      "file": "FaultGrottoShard10Data",
+      "objects": 134,
+      "vertices": 950,
+      "triangles": 682,
+      "chars": 11584
+    },
+    {
+      "layer": "Inclusion",
+      "file": "FaultGrottoShard11Data",
+      "objects": 260,
+      "vertices": 2320,
+      "triangles": 1800,
+      "chars": 29884
+    },
+    {
+      "layer": "VeilShard",
+      "file": "FaultGrottoShard12Data",
+      "objects": 20,
+      "vertices": 80,
+      "triangles": 40,
+      "chars": 1064
+    },
+    {
+      "layer": "Chips",
+      "file": "FaultGrottoShard13Data",
+      "objects": 162,
+      "vertices": 2076,
+      "triangles": 3504,
+      "chars": 40772
+    },
+    {
+      "layer": "Pool",
+      "file": "FaultGrottoShard14Data",
+      "objects": 1,
+      "vertices": 2736,
+      "triangles": 5254,
+      "chars": 49548
+    },
+    {
+      "layer": "Refraction",
+      "file": "FaultGrottoShard15Data",
+      "objects": 472,
+      "vertices": 5860,
+      "triangles": 4916,
+      "chars": 67236
+    },
+    {
+      "layer": "Seep",
+      "file": "FaultGrottoShard16Data",
+      "objects": 7,
+      "vertices": 1781,
+      "triangles": 2976,
+      "chars": 33992
+    },
+    {
+      "layer": "Spindrift",
+      "file": "FaultGrottoShard17Data",
+      "objects": 276,
+      "vertices": 6405,
+      "triangles": 7436,
+      "chars": 101760
+    },
+    {
+      "layer": "Veil",
+      "file": "FaultGrottoShard18Data",
+      "objects": 21,
+      "vertices": 1932,
+      "triangles": 2772,
+      "chars": 36536
+    },
+    {
+      "layer": "WetCut",
+      "file": "FaultGrottoShard19Data",
+      "objects": 609,
+      "vertices": 5481,
+      "triangles": 4872,
+      "chars": 84820
+    },
+    {
+      "layer": "Ripple",
+      "file": "FaultGrottoShard20Data",
+      "objects": 6,
+      "vertices": 270,
+      "triangles": 336,
+      "chars": 4648
+    },
+    {
+      "layer": "Pearl",
+      "file": "FaultGrottoShard21Data",
+      "objects": 1,
+      "vertices": 54,
+      "triangles": 104,
+      "chars": 1224
+    }
+  ],
+  "counts": {
+    "Shale spit": 1,
+    "Split seam": 7,
+    "Abraded scarp": 39,
+    "Ravel": 65,
+    "Shale neck": 8,
+    "Waterline basalt": 44,
+    "Inclined stratum": 88,
+    "Foreshore blocks": 264,
+    "Forewater scree": 36,
+    "Rock bridge": 18,
+    "Vault": 24,
+    "Dripstone": 165,
+    "Cave throat": 16,
+    "Far spindle": 30,
+    "Beryl bed": 12,
+    "Beryl prism": 216,
+    "Bevel return": 157,
+    "Wet cap": 80,
+    "Cold bevel": 20,
+    "Feather fracture": 20,
+    "Chipped rim": 20,
+    "Feather return": 20,
+    "Refracted face": 20,
+    "Twin lamella": 140,
+    "Capillary fracture": 60,
+    "Splinter": 60,
+    "Transmitted wedge": 20,
+    "Glacial band": 60,
+    "Trapped radiance": 54,
+    "Cold meander": 1,
+    "Broken reflection": 402,
+    "Rill bed": 20,
+    "Falling brook": 4,
+    "Foam streak": 42,
+    "Pocket eddy": 28,
+    "Mineral island": 10,
+    "Stone fern": 70,
+    "Silicified dew": 70,
+    "Runout stratum": 26,
+    "Water table gravel": 28,
+    "Flooded shale": 54,
+    "Stream pebble": 50,
+    "Undercut channel": 3,
+    "Spring over stone": 3,
+    "Water curl": 54,
+    "Falling tongue": 21,
+    "Silk thread": 63,
+    "Underflow curl": 87,
+    "Runnel on flint": 609,
+    "Surface eddy": 72,
+    "Arc at waterline": 6,
+    "Water pearl": 1
+  }
+}

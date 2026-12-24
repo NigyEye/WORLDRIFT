@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "errors": [],
+  "manifest": "assets\\environment\\scanned_valley\\manifest.json",
+  "blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\scanned_valley\\Valley.blend",
+  "rock_count": 51,
+  "rock_faces": 81368,
+  "max_rock_base_alignment_error": 0.0,
+  "river_vertices": 82,
+  "water_full_width_range": [
+    15.999998724786513,
+    19.12000603392438
+  ],
+  "foundation_mesh_count": 2,
+  "foundation_faces": 240,
+  "foundation_inner_y_range": [
+    -11.899999618530273,
+    -11.899999618530273
+  ],
+  "blender_world_bounds_xyz": [
+    [
+      -203.93370056152344,
+      114.53538513183594
+    ],
+    [
+      -122.08831024169922,
+      294.23828125
+    ],
+    [
+      -18.0,
+      98.7785415649414
+    ]
+  ],
+  "roblox_world_bounds_xyz": [
+    [
+      -203.93370056152344,
+      114.53538513183594
+    ],
+    [
+      -18.0,
+      98.7785415649414
+    ],
+    [
+      -294.23828125,
+      122.08831024169922
+    ]
+  ]
+}

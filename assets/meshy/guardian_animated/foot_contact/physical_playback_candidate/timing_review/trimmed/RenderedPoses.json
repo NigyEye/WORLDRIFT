@@ -1,0 +1,23 @@
+{
+  "source_sha256": "b5c9368b41f47c7f16c34998061c0ce3bc669958ab9e7af7122f0e3e28127f6a",
+  "bone_count": 24,
+  "world_rest_height": 3.7999980253390517,
+  "sample_rate_hz": 60,
+  "frames": [
+    {
+      "clip": "CounterPhysical",
+      "seconds": 0.0,
+      "file": "CounterPhysical_0.000_00.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 0.333,
+      "file": "CounterPhysical_0.333_01.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 0.433,
+      "file": "CounterPhysical_0.433_02.jpg"
+    }
+  ]
+}

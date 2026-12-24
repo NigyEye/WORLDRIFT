@@ -1,0 +1,56 @@
+{
+  "source_sha256": "95964b5c7d4f993fbb65e2608e2399a56e736ecfa7cac35a50d4d50d4c04f2ce",
+  "scope": "Fixed camera per clip, observed against the REST reference plane.",
+  "animation_unchanged": true,
+  "reviews": [
+    {
+      "file": "CounterPhysical_00.jpg",
+      "clip": "CounterPhysical",
+      "seconds": 4.133333333333334,
+      "left_floor_delta_over_height": 0.0005342321979921193,
+      "right_floor_delta_over_height": 0.0009226919779550295
+    },
+    {
+      "file": "CounterPhysical_01.jpg",
+      "clip": "CounterPhysical",
+      "seconds": 4.333333333333333,
+      "left_floor_delta_over_height": 0.0005122812865213642,
+      "right_floor_delta_over_height": 0.0007744968759531611
+    },
+    {
+      "file": "CounterPhysical_02.jpg",
+      "clip": "CounterPhysical",
+      "seconds": 4.533333333333333,
+      "left_floor_delta_over_height": 0.0005001144039288828,
+      "right_floor_delta_over_height": 6.860738304390983e-05
+    },
+    {
+      "file": "CounterPhysical_03.jpg",
+      "clip": "CounterPhysical",
+      "seconds": 4.733333333333333,
+      "left_floor_delta_over_height": 0.0006573274971019673,
+      "right_floor_delta_over_height": 0.0017787905442302014
+    },
+    {
+      "file": "CounterPhysical_04.jpg",
+      "clip": "CounterPhysical",
+      "seconds": 4.933333333333334,
+      "left_floor_delta_over_height": 0.0006886732816688183,
+      "right_floor_delta_over_height": -0.0020734479560853593
+    },
+    {
+      "file": "CounterPhysical_05.jpg",
+      "clip": "CounterPhysical",
+      "seconds": 5.133333333333334,
+      "left_floor_delta_over_height": 0.0005000219774699355,
+      "right_floor_delta_over_height": 0.008363633420111238
+    },
+    {
+      "file": "CounterPhysical_06.jpg",
+      "clip": "CounterPhysical",
+      "seconds": 5.333333333333333,
+      "left_floor_delta_over_height": 0.023550858032543913,
+      "right_floor_delta_over_height": -0.0020947613328214667
+    }
+  ]
+}

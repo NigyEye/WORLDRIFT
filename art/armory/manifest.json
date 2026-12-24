@@ -1,0 +1,680 @@
+[
+  {
+    "name": "Sign",
+    "center": [
+      -0.0036285289467343773,
+      0.350314330196287,
+      0.022431165785079504
+    ],
+    "scale": 0.5390028640314802,
+    "parts": 82,
+    "vertices": 2778,
+    "triangles": 2913,
+    "joint": "Sign",
+    "finish": ""
+  },
+  {
+    "name": "Inlay",
+    "center": [
+      -0.005499999999999949,
+      0.0,
+      0.1525
+    ],
+    "scale": 0.42976190476190473,
+    "parts": 8,
+    "vertices": 176,
+    "triangles": 168,
+    "joint": "Inlay",
+    "finish": ""
+  },
+  {
+    "name": "Bracket",
+    "center": [
+      1.0674020122017096,
+      1.312021633416061,
+      -1.5663640693180734
+    ],
+    "scale": 0.7642597915877539,
+    "parts": 9,
+    "vertices": 444,
+    "triangles": 404,
+    "joint": "Bracket",
+    "finish": ""
+  },
+  {
+    "name": "Floor",
+    "center": [
+      0.0,
+      -0.16999999999999998,
+      2.0
+    ],
+    "scale": 3.306878306878307,
+    "parts": 131,
+    "vertices": 10748,
+    "triangles": 5940,
+    "joint": "Floor",
+    "finish": ""
+  },
+  {
+    "name": "Pool",
+    "center": [
+      -0.06972230694689019,
+      0.019,
+      5.6399815557985855
+    ],
+    "scale": 1.937676987019672,
+    "parts": 44,
+    "vertices": 2112,
+    "triangles": 1232,
+    "joint": "Pool",
+    "finish": ""
+  },
+  {
+    "name": "MasonryA",
+    "center": [
+      0.0,
+      4.0,
+      1.0
+    ],
+    "scale": 3.0952380952380953,
+    "parts": 169,
+    "vertices": 10400,
+    "triangles": 5660,
+    "joint": "Masonry",
+    "finish": ""
+  },
+  {
+    "name": "MasonryB",
+    "center": [
+      3.9428725013612365,
+      4.615704141783665,
+      -2.8630100410705928
+    ],
+    "scale": 2.016629585310276,
+    "parts": 170,
+    "vertices": 8464,
+    "triangles": 4552,
+    "joint": "Masonry",
+    "finish": ""
+  },
+  {
+    "name": "Debris",
+    "center": [
+      -0.08983381086993081,
+      5.13577324538558,
+      -1.284007826326809
+    ],
+    "scale": 2.6291111217949967,
+    "parts": 231,
+    "vertices": 9870,
+    "triangles": 8966,
+    "joint": "Debris",
+    "finish": ""
+  },
+  {
+    "name": "Forest",
+    "center": [
+      -0.1811714267717628,
+      6.966782059506819,
+      -10.526821558338723
+    ],
+    "scale": 2.5961182918792884,
+    "parts": 81,
+    "vertices": 1566,
+    "triangles": 2808,
+    "joint": "Forest",
+    "finish": ""
+  },
+  {
+    "name": "Hearth",
+    "center": [
+      0.7475000000000002,
+      1.1380000000000001,
+      0.6089499999999999
+    ],
+    "scale": 0.6091269841269842,
+    "parts": 78,
+    "vertices": 3746,
+    "triangles": 2660,
+    "joint": "Hearth",
+    "finish": ""
+  },
+  {
+    "name": "Blades",
+    "center": [
+      -5.907596210419423,
+      2.6112219570062907,
+      -0.24660717548550548
+    ],
+    "scale": 0.5574661261921405,
+    "parts": 220,
+    "vertices": 4625,
+    "triangles": 3470,
+    "joint": "Blades",
+    "finish": ""
+  },
+  {
+    "name": "BladesSteel",
+    "center": [
+      -5.854060110611146,
+      2.3739999999999997,
+      0.12521665217643965
+    ],
+    "scale": 0.4338624338624338,
+    "parts": 10,
+    "vertices": 100,
+    "triangles": 40,
+    "joint": "Blades",
+    "finish": "Steel",
+    "px_per_stud": [
+      255.581,
+      256.0,
+      256.0
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "BladesBronze",
+    "center": [
+      -5.884867645442267,
+      2.3834160532804223,
+      -0.2540827277185047
+    ],
+    "scale": 0.5076052740126272,
+    "parts": 20,
+    "vertices": 1792,
+    "triangles": 952,
+    "joint": "Blades",
+    "finish": "Bronze",
+    "px_per_stud": [
+      246.443,
+      256.0,
+      260.987
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "Plate",
+    "center": [
+      5.907596210419423,
+      2.4099549672012914,
+      -0.16546200129259575
+    ],
+    "scale": 0.5042208907939926,
+    "parts": 191,
+    "vertices": 4523,
+    "triangles": 4312,
+    "joint": "Plate",
+    "finish": ""
+  },
+  {
+    "name": "PlateSteel",
+    "center": [
+      5.8879029573425825,
+      2.686,
+      -0.04679959991412913
+    ],
+    "scale": 0.5272777651019439,
+    "parts": 33,
+    "vertices": 2844,
+    "triangles": 1572,
+    "joint": "Plate",
+    "finish": "Steel",
+    "px_per_stud": [
+      241.809,
+      256.0,
+      260.794
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "PlateBronze",
+    "center": [
+      5.868740706640827,
+      2.2894821014860187,
+      -0.14736868350547372
+    ],
+    "scale": 0.5214317156640584,
+    "parts": 32,
+    "vertices": 2188,
+    "triangles": 1168,
+    "joint": "Plate",
+    "finish": "Bronze",
+    "px_per_stud": [
+      228.985,
+      256.0,
+      277.265
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "Base",
+    "center": [
+      0.0,
+      0.606333653140543,
+      0.03616425717147795
+    ],
+    "scale": 0.24,
+    "parts": 18,
+    "vertices": 640,
+    "triangles": 344,
+    "joint": "Base",
+    "finish": ""
+  },
+  {
+    "name": "BaseBronze",
+    "center": [
+      0.0,
+      1.13,
+      -0.21799999999999997
+    ],
+    "scale": 0.24,
+    "parts": 2,
+    "vertices": 352,
+    "triangles": 184,
+    "joint": "Base",
+    "finish": "Bronze",
+    "px_per_stud": [
+      256.0,
+      256.0,
+      256.0
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "BaseHide",
+    "center": [
+      0.0,
+      0.5725,
+      -0.37
+    ],
+    "scale": 0.25449680190051827,
+    "parts": 8,
+    "vertices": 604,
+    "triangles": 344,
+    "joint": "Base",
+    "finish": "Hide",
+    "px_per_stud": [
+      250.338,
+      256.0,
+      262.474
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "BaseWeave",
+    "center": [
+      -0.008590275822973115,
+      1.47,
+      -0.6980999690380184
+    ],
+    "scale": 0.2592722222636379,
+    "parts": 2,
+    "vertices": 252,
+    "triangles": 136,
+    "joint": "Base",
+    "finish": "Weave",
+    "px_per_stud": [
+      248.081,
+      256.0,
+      265.637
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "Master",
+    "center": [
+      0.0,
+      3.0332920929490648,
+      0.8569087403975948
+    ],
+    "scale": 0.4953832317899495,
+    "parts": 148,
+    "vertices": 3476,
+    "triangles": 4416,
+    "joint": "Master",
+    "finish": ""
+  },
+  {
+    "name": "MasterSteel",
+    "center": [
+      -2.220446049250313e-16,
+      3.142634864115527,
+      0.14924095466246667
+    ],
+    "scale": 0.5675536483268951,
+    "parts": 9,
+    "vertices": 1728,
+    "triangles": 972,
+    "joint": "Master",
+    "finish": "Steel",
+    "px_per_stud": [
+      250.741,
+      256.0,
+      260.297
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "MasterBronze",
+    "center": [
+      0.0,
+      3.111588512941043,
+      0.13095885458993828
+    ],
+    "scale": 0.5678179467982131,
+    "parts": 17,
+    "vertices": 1584,
+    "triangles": 948,
+    "joint": "Master",
+    "finish": "Bronze",
+    "px_per_stud": [
+      250.841,
+      256.0,
+      259.442
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "MasterHide",
+    "center": [
+      0.006778090079492705,
+      2.7517797580819625,
+      -0.1693227297769644
+    ],
+    "scale": 0.5122225157584444,
+    "parts": 20,
+    "vertices": 1762,
+    "triangles": 968,
+    "joint": "Master",
+    "finish": "Hide",
+    "px_per_stud": [
+      251.409,
+      256.0,
+      260.415
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "MasterSkin",
+    "center": [
+      -0.047379122095811965,
+      3.1565161261139183,
+      0.26236493890543433
+    ],
+    "scale": 0.5594750091828709,
+    "parts": 15,
+    "vertices": 2242,
+    "triangles": 1198,
+    "joint": "Master",
+    "finish": "Skin",
+    "px_per_stud": [
+      225.648,
+      256.0,
+      265.245
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "MasterHorn",
+    "center": [
+      0.0,
+      4.105814699176589,
+      -0.2444719365062677
+    ],
+    "scale": 0.491370356536911,
+    "parts": 6,
+    "vertices": 360,
+    "triangles": 192,
+    "joint": "Master",
+    "finish": "Horn",
+    "px_per_stud": [
+      211.308,
+      256.0,
+      267.701
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "MasterWeave",
+    "center": [
+      0.0,
+      2.915,
+      -0.5140702146898632
+    ],
+    "scale": 0.4468226917946075,
+    "parts": 5,
+    "vertices": 588,
+    "triangles": 316,
+    "joint": "Master",
+    "finish": "Weave",
+    "px_per_stud": [
+      241.715,
+      256.0,
+      259.704
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "Mallet",
+    "center": [
+      -1.0003539287420569,
+      2.5525,
+      1.4028150816468052
+    ],
+    "scale": 0.2470720182529127,
+    "parts": 65,
+    "vertices": 1572,
+    "triangles": 2080,
+    "joint": "Mallet",
+    "finish": ""
+  },
+  {
+    "name": "MalletSteel",
+    "center": [
+      -0.7290858481123895,
+      2.579,
+      1.25
+    ],
+    "scale": 0.24,
+    "parts": 4,
+    "vertices": 290,
+    "triangles": 158,
+    "joint": "Mallet",
+    "finish": "Steel",
+    "px_per_stud": [
+      242.228,
+      256.0,
+      290.049
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "MalletBronze",
+    "center": [
+      -1.0185290973344407,
+      2.750140332252043,
+      0.8817291956489376
+    ],
+    "scale": 0.2760658987657251,
+    "parts": 16,
+    "vertices": 902,
+    "triangles": 500,
+    "joint": "Mallet",
+    "finish": "Bronze",
+    "px_per_stud": [
+      256.0,
+      256.0,
+      256.0
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "MalletHide",
+    "center": [
+      -1.5373232187040131,
+      2.8763916649547756,
+      0.7284170244998487
+    ],
+    "scale": 0.24,
+    "parts": 1,
+    "vertices": 126,
+    "triangles": 68,
+    "joint": "Mallet",
+    "finish": "Hide",
+    "px_per_stud": [
+      251.513,
+      256.0,
+      261.946
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "MalletSkin",
+    "center": [
+      -1.22,
+      2.661,
+      1.183
+    ],
+    "scale": 0.24,
+    "parts": 6,
+    "vertices": 719,
+    "triangles": 382,
+    "joint": "Mallet",
+    "finish": "Skin",
+    "px_per_stud": [
+      244.554,
+      256.0,
+      264.214
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "Head",
+    "center": [
+      0.0,
+      4.104089598568825,
+      0.4355699212299225
+    ],
+    "scale": 0.3480649794684352,
+    "parts": 91,
+    "vertices": 2913,
+    "triangles": 3782,
+    "joint": "Head",
+    "finish": ""
+  },
+  {
+    "name": "HeadBronze",
+    "center": [
+      1.1102230246251565e-16,
+      4.127875023475412,
+      0.3921549135372505
+    ],
+    "scale": 0.266140150364586,
+    "parts": 21,
+    "vertices": 2702,
+    "triangles": 1544,
+    "joint": "Head",
+    "finish": "Bronze",
+    "px_per_stud": [
+      252.131,
+      256.0,
+      259.586
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "HeadHide",
+    "center": [
+      0.0,
+      4.596423427694597,
+      0.30891820464643177
+    ],
+    "scale": 0.24,
+    "parts": 6,
+    "vertices": 532,
+    "triangles": 276,
+    "joint": "Head",
+    "finish": "Hide",
+    "px_per_stud": [
+      254.198,
+      256.0,
+      257.671
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "HeadBraid",
+    "center": [
+      -0.0009075877504742813,
+      4.040005808242931,
+      0.5333444675224039
+    ],
+    "scale": 0.32342117517481517,
+    "parts": 99,
+    "vertices": 8253,
+    "triangles": 4354,
+    "joint": "Head",
+    "finish": "Braid",
+    "px_per_stud": [
+      246.374,
+      256.0,
+      263.745
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "HeadSkin",
+    "center": [
+      0.0,
+      4.154,
+      0.34013016128894635
+    ],
+    "scale": 0.2787372589124846,
+    "parts": 19,
+    "vertices": 2578,
+    "triangles": 1356,
+    "joint": "Head",
+    "finish": "Skin",
+    "px_per_stud": [
+      246.269,
+      256.0,
+      262.935
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "HeadHorn",
+    "center": [
+      0.0,
+      5.009564450133013,
+      -0.10343235174519064
+    ],
+    "scale": 0.273902828875198,
+    "parts": 2,
+    "vertices": 540,
+    "triangles": 292,
+    "joint": "Head",
+    "finish": "Horn",
+    "px_per_stud": [
+      245.922,
+      256.0,
+      265.152
+    ],
+    "collapsed_uv": 0
+  },
+  {
+    "name": "Lid",
+    "center": [
+      0.2856261785052219,
+      4.2180310329865,
+      1.0094680627233898
+    ],
+    "scale": 0.24,
+    "parts": 2,
+    "vertices": 115,
+    "triangles": 222,
+    "joint": "Lid",
+    "finish": ""
+  }
+]

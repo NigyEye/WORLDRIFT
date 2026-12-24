@@ -1,0 +1,417 @@
+{
+  "objects": 2628,
+  "layers": 42,
+  "triangles": 175462,
+  "encoded": 1937044,
+  "entries": [
+    {
+      "layer": "Earth",
+      "file": "RootVaultShard01Data",
+      "objects": 1,
+      "vertices": 1050,
+      "triangles": 2016,
+      "chars": 21844
+    },
+    {
+      "layer": "Grain",
+      "file": "RootVaultShard02Data",
+      "objects": 42,
+      "vertices": 6188,
+      "triangles": 12208,
+      "chars": 130176
+    },
+    {
+      "layer": "Grain",
+      "file": "RootVaultShard03Data",
+      "objects": 15,
+      "vertices": 2210,
+      "triangles": 4360,
+      "chars": 48180
+    },
+    {
+      "layer": "Relief",
+      "file": "RootVaultShard04Data",
+      "objects": 89,
+      "vertices": 5607,
+      "triangles": 10858,
+      "chars": 119992
+    },
+    {
+      "layer": "Sap",
+      "file": "RootVaultShard05Data",
+      "objects": 177,
+      "vertices": 4796,
+      "triangles": 8884,
+      "chars": 98496
+    },
+    {
+      "layer": "Leaf",
+      "file": "RootVaultShard06Data",
+      "objects": 76,
+      "vertices": 1140,
+      "triangles": 1216,
+      "chars": 18560
+    },
+    {
+      "layer": "Bud1",
+      "file": "RootVaultShard07Data",
+      "objects": 16,
+      "vertices": 1669,
+      "triangles": 3150,
+      "chars": 35560
+    },
+    {
+      "layer": "Pith1",
+      "file": "RootVaultShard08Data",
+      "objects": 16,
+      "vertices": 482,
+      "triangles": 890,
+      "chars": 10804
+    },
+    {
+      "layer": "Bud2",
+      "file": "RootVaultShard09Data",
+      "objects": 16,
+      "vertices": 1669,
+      "triangles": 3150,
+      "chars": 35752
+    },
+    {
+      "layer": "Pith2",
+      "file": "RootVaultShard10Data",
+      "objects": 16,
+      "vertices": 482,
+      "triangles": 890,
+      "chars": 10936
+    },
+    {
+      "layer": "Bud3",
+      "file": "RootVaultShard11Data",
+      "objects": 16,
+      "vertices": 1669,
+      "triangles": 3150,
+      "chars": 35552
+    },
+    {
+      "layer": "Pith3",
+      "file": "RootVaultShard12Data",
+      "objects": 16,
+      "vertices": 482,
+      "triangles": 890,
+      "chars": 10848
+    },
+    {
+      "layer": "Bud4",
+      "file": "RootVaultShard13Data",
+      "objects": 16,
+      "vertices": 1669,
+      "triangles": 3150,
+      "chars": 35876
+    },
+    {
+      "layer": "Pith4",
+      "file": "RootVaultShard14Data",
+      "objects": 16,
+      "vertices": 482,
+      "triangles": 890,
+      "chars": 10744
+    },
+    {
+      "layer": "Bud5",
+      "file": "RootVaultShard15Data",
+      "objects": 16,
+      "vertices": 1669,
+      "triangles": 3150,
+      "chars": 35700
+    },
+    {
+      "layer": "Pith5",
+      "file": "RootVaultShard16Data",
+      "objects": 16,
+      "vertices": 482,
+      "triangles": 890,
+      "chars": 10828
+    },
+    {
+      "layer": "Bud6",
+      "file": "RootVaultShard17Data",
+      "objects": 16,
+      "vertices": 1669,
+      "triangles": 3150,
+      "chars": 35924
+    },
+    {
+      "layer": "Pith6",
+      "file": "RootVaultShard18Data",
+      "objects": 16,
+      "vertices": 482,
+      "triangles": 890,
+      "chars": 10836
+    },
+    {
+      "layer": "Flint",
+      "file": "RootVaultShard19Data",
+      "objects": 48,
+      "vertices": 768,
+      "triangles": 1200,
+      "chars": 13468
+    },
+    {
+      "layer": "Frozen",
+      "file": "RootVaultShard20Data",
+      "objects": 48,
+      "vertices": 768,
+      "triangles": 1344,
+      "chars": 16248
+    },
+    {
+      "layer": "Forge",
+      "file": "RootVaultShard21Data",
+      "objects": 72,
+      "vertices": 2304,
+      "triangles": 4320,
+      "chars": 49708
+    },
+    {
+      "layer": "Bronze",
+      "file": "RootVaultShard22Data",
+      "objects": 6,
+      "vertices": 1872,
+      "triangles": 3720,
+      "chars": 24648
+    },
+    {
+      "layer": "Seeds",
+      "file": "RootVaultShard23Data",
+      "objects": 51,
+      "vertices": 765,
+      "triangles": 816,
+      "chars": 12584
+    },
+    {
+      "layer": "Arbor",
+      "file": "RootVaultShard24Data",
+      "objects": 34,
+      "vertices": 6168,
+      "triangles": 12200,
+      "chars": 127820
+    },
+    {
+      "layer": "Arbor",
+      "file": "RootVaultShard25Data",
+      "objects": 18,
+      "vertices": 3036,
+      "triangles": 6000,
+      "chars": 64124
+    },
+    {
+      "layer": "Firefly",
+      "file": "RootVaultShard26Data",
+      "objects": 243,
+      "vertices": 6628,
+      "triangles": 12284,
+      "chars": 139428
+    },
+    {
+      "layer": "Firefly",
+      "file": "RootVaultShard27Data",
+      "objects": 128,
+      "vertices": 1940,
+      "triangles": 2128,
+      "chars": 32980
+    },
+    {
+      "layer": "CanopyPetal",
+      "file": "RootVaultShard28Data",
+      "objects": 208,
+      "vertices": 3120,
+      "triangles": 3328,
+      "chars": 54104
+    },
+    {
+      "layer": "Portico",
+      "file": "RootVaultShard29Data",
+      "objects": 40,
+      "vertices": 6178,
+      "triangles": 12196,
+      "chars": 128752
+    },
+    {
+      "layer": "Portico",
+      "file": "RootVaultShard30Data",
+      "objects": 54,
+      "vertices": 6221,
+      "triangles": 12226,
+      "chars": 128512
+    },
+    {
+      "layer": "Portico",
+      "file": "RootVaultShard31Data",
+      "objects": 3,
+      "vertices": 180,
+      "triangles": 348,
+      "chars": 4128
+    },
+    {
+      "layer": "Footing",
+      "file": "RootVaultShard32Data",
+      "objects": 29,
+      "vertices": 860,
+      "triangles": 1604,
+      "chars": 16124
+    },
+    {
+      "layer": "Hepatica",
+      "file": "RootVaultShard33Data",
+      "objects": 613,
+      "vertices": 10029,
+      "triangles": 12296,
+      "chars": 149636
+    },
+    {
+      "layer": "Hepatica",
+      "file": "RootVaultShard34Data",
+      "objects": 35,
+      "vertices": 543,
+      "triangles": 616,
+      "chars": 8188
+    },
+    {
+      "layer": "IronLeft",
+      "file": "RootVaultShard35Data",
+      "objects": 92,
+      "vertices": 3894,
+      "triangles": 7307,
+      "chars": 66276
+    },
+    {
+      "layer": "FireLeft",
+      "file": "RootVaultShard36Data",
+      "objects": 17,
+      "vertices": 1063,
+      "triangles": 2057,
+      "chars": 20692
+    },
+    {
+      "layer": "IronRight",
+      "file": "RootVaultShard37Data",
+      "objects": 92,
+      "vertices": 3894,
+      "triangles": 7307,
+      "chars": 66464
+    },
+    {
+      "layer": "FireRight",
+      "file": "RootVaultShard38Data",
+      "objects": 17,
+      "vertices": 1063,
+      "triangles": 2057,
+      "chars": 20704
+    },
+    {
+      "layer": "IceLeft",
+      "file": "RootVaultShard39Data",
+      "objects": 20,
+      "vertices": 416,
+      "triangles": 657,
+      "chars": 7544
+    },
+    {
+      "layer": "CrackLeft",
+      "file": "RootVaultShard40Data",
+      "objects": 74,
+      "vertices": 1401,
+      "triangles": 2506,
+      "chars": 30480
+    },
+    {
+      "layer": "IceRight",
+      "file": "RootVaultShard41Data",
+      "objects": 20,
+      "vertices": 416,
+      "triangles": 657,
+      "chars": 7296
+    },
+    {
+      "layer": "CrackRight",
+      "file": "RootVaultShard42Data",
+      "objects": 74,
+      "vertices": 1401,
+      "triangles": 2506,
+      "chars": 30528
+    }
+  ],
+  "counts": {
+    "Recessed heartwood": 1,
+    "Fluted root": 19,
+    "Growth scar": 19,
+    "Split bark": 19,
+    "Exposed sapwood": 45,
+    "Looped daughter root": 38,
+    "Coiling graft": 19,
+    "Lanceolate leaf": 76,
+    "Clinging bead": 38,
+    "Pollen capsule": 94,
+    "Peduncle": 32,
+    "Sepal mantle": 6,
+    "Locking root": 6,
+    "Bark flute": 30,
+    "Glowing stitch": 18,
+    "Side vein": 30,
+    "Forked thread": 18,
+    "Condensation": 48,
+    "Peeling cambium": 18,
+    "Stigma": 6,
+    "Seed": 6,
+    "Locule": 6,
+    "Ice growing in a crack": 48,
+    "Refracted edge": 48,
+    "Blackened arch stone": 48,
+    "Keyed rosette": 24,
+    "Bronze voussoir band": 6,
+    "Winged ember": 51,
+    "Astral cambium": 13,
+    "Tendon": 13,
+    "Filament of the crown": 39,
+    "Budding leaf": 208,
+    "Flower stamen": 208,
+    "Forked bough": 26,
+    "Star carrier": 124,
+    "Jamb buttress": 12,
+    "Scar of an old root": 36,
+    "Tangled lintel": 8,
+    "Displaced stone": 24,
+    "Velvet moss": 24,
+    "Lichen trim": 60,
+    "Hanging laurel": 180,
+    "Draping stem": 16,
+    "Lunate leaf": 64,
+    "Cherry spray": 320,
+    "Founding boulder": 1,
+    "Worn approach slab": 4,
+    "Inrolled edge": 1,
+    "Shelf fungus": 6,
+    "Bramble": 18,
+    "Smoke seal": 2,
+    "Oxidised stave": 12,
+    "Hammer line": 60,
+    "Hot rolled strap": 8,
+    "Riveted collar": 56,
+    "Split cast band": 10,
+    "Chased inlay": 4,
+    "Hammered escutcheon": 24,
+    "Coals behind the vents": 24,
+    "Inner seam": 4,
+    "Furnace crack": 2,
+    "Anvil of the ember guild": 8,
+    "Shoulder engraving": 2,
+    "Inlaid coal shard": 2,
+    "Broken surface": 2,
+    "Light emerging through ice": 2,
+    "Crazing": 24,
+    "Capillary crack": 12,
+    "Tilted quartz": 38,
+    "Cold rim": 38,
+    "Trapped air": 72
+  }
+}

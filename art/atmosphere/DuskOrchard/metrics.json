@@ -1,0 +1,59 @@
+{
+  "objects": 1516,
+  "layers": 5,
+  "triangles": 13700,
+  "encoded": 184576,
+  "entries": [
+    {
+      "layer": "DeepField",
+      "file": "DuskOrchardShard01Data",
+      "objects": 898,
+      "vertices": 4834,
+      "triangles": 3936,
+      "chars": 61024
+    },
+    {
+      "layer": "HalfLight",
+      "file": "DuskOrchardShard02Data",
+      "objects": 365,
+      "vertices": 1957,
+      "triangles": 1592,
+      "chars": 25020
+    },
+    {
+      "layer": "Dew",
+      "file": "DuskOrchardShard03Data",
+      "objects": 170,
+      "vertices": 930,
+      "triangles": 760,
+      "chars": 11920
+    },
+    {
+      "layer": "FirstThree",
+      "file": "DuskOrchardShard04Data",
+      "objects": 7,
+      "vertices": 171,
+      "triangles": 296,
+      "chars": 3332
+    },
+    {
+      "layer": "Orrery",
+      "file": "DuskOrchardShard05Data",
+      "objects": 76,
+      "vertices": 4730,
+      "triangles": 7116,
+      "chars": 83280
+    }
+  ],
+  "counts": {
+    "Ancient sun": 898,
+    "Foil motes": 365,
+    "Glowing pollen": 170,
+    "Lead star": 3,
+    "Gossamer branch": 4,
+    "Shepherd globe": 1,
+    "Stratified ring": 10,
+    "Satellite": 2,
+    "Ice moonlet": 63
+  }
+}

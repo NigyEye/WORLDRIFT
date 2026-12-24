@@ -1,0 +1,62 @@
+newmtl Bark
+Kd 0.22 0.11 0.075
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2
+
+newmtl Leaf
+Kd 0.19 0.35 0.12
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2
+
+newmtl Vein
+Kd 0.35 0.43 0.18
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2
+
+newmtl Petal0
+Kd 0.94 0.67 0.75
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2
+
+newmtl Petal1
+Kd 0.98 0.77 0.82
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2
+
+newmtl Petal2
+Kd 0.88 0.57 0.69
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2
+
+newmtl PetalHeart
+Kd 0.79 0.37 0.49
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2
+
+newmtl Filament
+Kd 0.97 0.88 0.74
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2
+
+newmtl Pollen
+Kd 0.86 0.64 0.21
+Ka 0 0 0
+Ks 0.015 0.015 0.015
+Ns 4
+illum 2

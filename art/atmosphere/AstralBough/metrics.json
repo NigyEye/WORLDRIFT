@@ -1,0 +1,311 @@
+{
+  "objects": 1018,
+  "layers": 34,
+  "triangles": 92960,
+  "encoded": 1025496,
+  "entries": [
+    {
+      "layer": "Edge",
+      "file": "AstralBoughShard01Data",
+      "objects": 24,
+      "vertices": 1000,
+      "triangles": 1672,
+      "chars": 17564
+    },
+    {
+      "layer": "Ward",
+      "file": "AstralBoughShard02Data",
+      "objects": 23,
+      "vertices": 990,
+      "triangles": 1664,
+      "chars": 16716
+    },
+    {
+      "layer": "Pulse",
+      "file": "AstralBoughShard03Data",
+      "objects": 24,
+      "vertices": 985,
+      "triangles": 1648,
+      "chars": 17372
+    },
+    {
+      "layer": "Well",
+      "file": "AstralBoughShard04Data",
+      "objects": 24,
+      "vertices": 1005,
+      "triangles": 1680,
+      "chars": 17724
+    },
+    {
+      "layer": "Thirst",
+      "file": "AstralBoughShard05Data",
+      "objects": 26,
+      "vertices": 1135,
+      "triangles": 1872,
+      "chars": 19164
+    },
+    {
+      "layer": "Spirit",
+      "file": "AstralBoughShard06Data",
+      "objects": 26,
+      "vertices": 1125,
+      "triangles": 1856,
+      "chars": 18880
+    },
+    {
+      "layer": "Cadence",
+      "file": "AstralBoughShard07Data",
+      "objects": 28,
+      "vertices": 1135,
+      "triangles": 1856,
+      "chars": 19348
+    },
+    {
+      "layer": "Sever",
+      "file": "AstralBoughShard08Data",
+      "objects": 26,
+      "vertices": 1115,
+      "triangles": 1840,
+      "chars": 18888
+    },
+    {
+      "layer": "Mirror",
+      "file": "AstralBoughShard09Data",
+      "objects": 28,
+      "vertices": 1265,
+      "triangles": 2064,
+      "chars": 21148
+    },
+    {
+      "layer": "Tempest",
+      "file": "AstralBoughShard10Data",
+      "objects": 28,
+      "vertices": 1250,
+      "triangles": 2040,
+      "chars": 20780
+    },
+    {
+      "layer": "Sovereign",
+      "file": "AstralBoughShard11Data",
+      "objects": 28,
+      "vertices": 1265,
+      "triangles": 2064,
+      "chars": 21356
+    },
+    {
+      "layer": "Sanctum",
+      "file": "AstralBoughShard12Data",
+      "objects": 28,
+      "vertices": 1275,
+      "triangles": 2080,
+      "chars": 20884
+    },
+    {
+      "layer": "Wheel",
+      "file": "AstralBoughShard13Data",
+      "objects": 23,
+      "vertices": 990,
+      "triangles": 1664,
+      "chars": 17556
+    },
+    {
+      "layer": "Memory",
+      "file": "AstralBoughShard14Data",
+      "objects": 23,
+      "vertices": 980,
+      "triangles": 1648,
+      "chars": 16876
+    },
+    {
+      "layer": "Counter",
+      "file": "AstralBoughShard15Data",
+      "objects": 26,
+      "vertices": 1115,
+      "triangles": 1840,
+      "chars": 19064
+    },
+    {
+      "layer": "Awaken",
+      "file": "AstralBoughShard16Data",
+      "objects": 25,
+      "vertices": 1120,
+      "triangles": 1856,
+      "chars": 19088
+    },
+    {
+      "layer": "Astral",
+      "file": "AstralBoughShard17Data",
+      "objects": 24,
+      "vertices": 995,
+      "triangles": 1664,
+      "chars": 17424
+    },
+    {
+      "layer": "Stronghold",
+      "file": "AstralBoughShard18Data",
+      "objects": 23,
+      "vertices": 980,
+      "triangles": 1648,
+      "chars": 16624
+    },
+    {
+      "layer": "Guard",
+      "file": "AstralBoughShard19Data",
+      "objects": 24,
+      "vertices": 1000,
+      "triangles": 1672,
+      "chars": 17716
+    },
+    {
+      "layer": "Skin",
+      "file": "AstralBoughShard20Data",
+      "objects": 26,
+      "vertices": 1115,
+      "triangles": 1840,
+      "chars": 18836
+    },
+    {
+      "layer": "Bough",
+      "file": "AstralBoughShard21Data",
+      "objects": 57,
+      "vertices": 6146,
+      "triangles": 12064,
+      "chars": 130616
+    },
+    {
+      "layer": "Bough",
+      "file": "AstralBoughShard22Data",
+      "objects": 14,
+      "vertices": 724,
+      "triangles": 1392,
+      "chars": 16188
+    },
+    {
+      "layer": "Graft01",
+      "file": "AstralBoughShard23Data",
+      "objects": 26,
+      "vertices": 1580,
+      "triangles": 3056,
+      "chars": 35924
+    },
+    {
+      "layer": "Graft02",
+      "file": "AstralBoughShard24Data",
+      "objects": 26,
+      "vertices": 1580,
+      "triangles": 3056,
+      "chars": 35556
+    },
+    {
+      "layer": "Graft03",
+      "file": "AstralBoughShard25Data",
+      "objects": 42,
+      "vertices": 2266,
+      "triangles": 4364,
+      "chars": 50352
+    },
+    {
+      "layer": "Graft04",
+      "file": "AstralBoughShard26Data",
+      "objects": 42,
+      "vertices": 2266,
+      "triangles": 4364,
+      "chars": 51032
+    },
+    {
+      "layer": "Graft05",
+      "file": "AstralBoughShard27Data",
+      "objects": 58,
+      "vertices": 2572,
+      "triangles": 4912,
+      "chars": 57308
+    },
+    {
+      "layer": "Graft06",
+      "file": "AstralBoughShard28Data",
+      "objects": 58,
+      "vertices": 2572,
+      "triangles": 4912,
+      "chars": 56772
+    },
+    {
+      "layer": "Graft07",
+      "file": "AstralBoughShard29Data",
+      "objects": 26,
+      "vertices": 1390,
+      "triangles": 2676,
+      "chars": 31492
+    },
+    {
+      "layer": "Graft08",
+      "file": "AstralBoughShard30Data",
+      "objects": 26,
+      "vertices": 1390,
+      "triangles": 2676,
+      "chars": 32144
+    },
+    {
+      "layer": "Graft09",
+      "file": "AstralBoughShard31Data",
+      "objects": 42,
+      "vertices": 2076,
+      "triangles": 3984,
+      "chars": 46112
+    },
+    {
+      "layer": "Graft10",
+      "file": "AstralBoughShard32Data",
+      "objects": 42,
+      "vertices": 2076,
+      "triangles": 3984,
+      "chars": 45680
+    },
+    {
+      "layer": "Graft11",
+      "file": "AstralBoughShard33Data",
+      "objects": 26,
+      "vertices": 1390,
+      "triangles": 2676,
+      "chars": 31620
+    },
+    {
+      "layer": "Graft12",
+      "file": "AstralBoughShard34Data",
+      "objects": 26,
+      "vertices": 1390,
+      "triangles": 2676,
+      "chars": 31692
+    }
+  ],
+  "counts": {
+    "Star enamel": 20,
+    "Broken halo": 80,
+    "Aurora pin": 62,
+    "Beryl finial": 40,
+    "Barb": 40,
+    "Beaded azimuth": 200,
+    "Intaglio": 57,
+    "Crown prong": 8,
+    "Hollow heartwood": 1,
+    "Silvered root seam": 6,
+    "Exposed knot grain": 2,
+    "Exposed buttress": 6,
+    "Whorl": 6,
+    "Forked new shoot": 46,
+    "Folded lance": 192,
+    "Nodal fork": 46,
+    "Gnarled limb": 12,
+    "Outer root cord": 12,
+    "Dark bark ridge": 12,
+    "Exposed sapwood": 12,
+    "Crystal thread": 12,
+    "Lacing vine": 12,
+    "Cambium knot": 40,
+    "Moon dew": 40,
+    "Seal cradle": 24,
+    "Fillet": 24,
+    "Split halo": 4,
+    "Heart of the tree": 1,
+    "Pearl": 1
+  }
+}

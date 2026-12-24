@@ -1,0 +1,208 @@
+{
+  "source_sha256": "58d3786009303dfdbef8667e4fe19ea8ab2076d7904651ea178f15f04635c1ff",
+  "bone_count": 24,
+  "world_rest_height": 3.7999980253390517,
+  "sample_rate_hz": 60,
+  "frames": [
+    {
+      "clip": "AttackPhysical",
+      "seconds": 0.0,
+      "file": "AttackPhysical_0.000_00.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 0.311,
+      "file": "AttackPhysical_0.311_01.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 0.622,
+      "file": "AttackPhysical_0.622_02.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 0.933,
+      "file": "AttackPhysical_0.933_03.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 1.244,
+      "file": "AttackPhysical_1.244_04.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 1.556,
+      "file": "AttackPhysical_1.556_05.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 1.867,
+      "file": "AttackPhysical_1.867_06.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 2.178,
+      "file": "AttackPhysical_2.178_07.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 2.489,
+      "file": "AttackPhysical_2.489_08.jpg"
+    },
+    {
+      "clip": "AttackPhysical",
+      "seconds": 2.8,
+      "file": "AttackPhysical_2.800_09.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 0.0,
+      "file": "CounterPhysical_0.000_00.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 0.722,
+      "file": "CounterPhysical_0.722_01.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 1.444,
+      "file": "CounterPhysical_1.444_02.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 2.167,
+      "file": "CounterPhysical_2.167_03.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 2.889,
+      "file": "CounterPhysical_2.889_04.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 3.611,
+      "file": "CounterPhysical_3.611_05.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 4.333,
+      "file": "CounterPhysical_4.333_06.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.056,
+      "file": "CounterPhysical_5.056_07.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.778,
+      "file": "CounterPhysical_5.778_08.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 6.5,
+      "file": "CounterPhysical_6.500_09.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 0.0,
+      "file": "AttackMagical_0.000_00.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 0.296,
+      "file": "AttackMagical_0.296_01.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 0.593,
+      "file": "AttackMagical_0.593_02.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 0.889,
+      "file": "AttackMagical_0.889_03.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 1.185,
+      "file": "AttackMagical_1.185_04.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 1.481,
+      "file": "AttackMagical_1.481_05.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 1.778,
+      "file": "AttackMagical_1.778_06.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 2.074,
+      "file": "AttackMagical_2.074_07.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 2.37,
+      "file": "AttackMagical_2.370_08.jpg"
+    },
+    {
+      "clip": "AttackMagical",
+      "seconds": 2.667,
+      "file": "AttackMagical_2.667_09.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 0.0,
+      "file": "CounterMagical_0.000_00.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 0.37,
+      "file": "CounterMagical_0.370_01.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 0.741,
+      "file": "CounterMagical_0.741_02.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 1.111,
+      "file": "CounterMagical_1.111_03.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 1.481,
+      "file": "CounterMagical_1.481_04.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 1.852,
+      "file": "CounterMagical_1.852_05.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 2.222,
+      "file": "CounterMagical_2.222_06.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 2.593,
+      "file": "CounterMagical_2.593_07.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 2.963,
+      "file": "CounterMagical_2.963_08.jpg"
+    },
+    {
+      "clip": "CounterMagical",
+      "seconds": 3.333,
+      "file": "CounterMagical_3.333_09.jpg"
+    }
+  ]
+}

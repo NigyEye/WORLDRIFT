@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="384" viewBox="0 0 240 192"><defs><radialGradient id="halo"><stop stop-color="#fff"/><stop offset=".23" stop-color="#a9dfff" stop-opacity=".68"/><stop offset="1" stop-color="#888fff" stop-opacity="0"/></radialGradient></defs>
+<g id="tier1_0" transform="translate(0 0)">
+<polyline points="4,16 23,10 47,24 80,9 99,13 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(23 10) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(47 24) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(80 9) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(99 13) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier1_1" transform="translate(120 0)">
+<polyline points="4,16 30,24 52,9 75,14 89,25 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="30,24 75,14" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(30 24) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(52 9) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(75 14) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(89 25) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier2_0" transform="translate(0 32)">
+<polyline points="4,16 24,22 46,8 63,16 91,23 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="24,22 63,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(24 22) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(46 8) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(63 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(91 23) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier2_1" transform="translate(120 32)">
+<polyline points="4,16 20,10 41,21 74,8 98,21 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="20,10 98,21" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(20 10) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(41 21) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(74 8) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(98 21) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier3_0" transform="translate(0 64)">
+<polyline points="4,16 19,13 39,24 53,8 83,23 104,13 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="19,13 53,8" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(19 13) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(39 24) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(53 8) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(83 23) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(104 13) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier3_1" transform="translate(120 64)">
+<polyline points="4,16 22,22 54,8 86,12 99,23 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="22,22 99,23" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(22 22) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(54 8) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(86 12) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(99 23) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier4_0" transform="translate(0 96)">
+<polyline points="4,16 24,24 54,10 74,21 97,8 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="24,24 74,21" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(24 24) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(54 10) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(74 21) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(97 8) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier4_1" transform="translate(120 96)">
+<polyline points="4,16 26,9 45,24 62,10 84,24 99,19 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="45,24 84,24" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(26 9) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(45 24) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(62 10) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(84 24) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(99 19) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier5_0" transform="translate(0 128)">
+<polyline points="4,16 17,21 34,9 68,23 92,9 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="34,9 92,9" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(17 21) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(34 9) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(68 23) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(92 9) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier5_1" transform="translate(120 128)">
+<polyline points="4,16 28,24 45,13 73,8 94,24 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="28,24 94,24" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(28 24) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(45 13) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(73 8) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(94 24) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier6_0" transform="translate(0 160)">
+<polyline points="4,16 24,9 41,22 61,8 80,22 99,9 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="24,9 61,8" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="61,8 99,9" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(24 9) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(41 22) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(61 8) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(80 22) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(99 9) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+<g id="tier6_1" transform="translate(120 160)">
+<polyline points="4,16 23,9 48,24 68,9 90,22 102,12 116,16" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<polyline points="23,9 68,9" stroke="#c0dfff" stroke-opacity=".78" stroke-width=".92" fill="none"/>
+<g transform="translate(4 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(23 9) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(48 24) scale(1)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(68 9) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(90 22) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(102 12) scale(0.62)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+<g transform="translate(116 16) scale(0.41)"><circle r="10" fill="url(#halo)"/><path d="M0 -7L1.3 -1.3 6 0 1.3 1.3 0 7 -1.3 1.3 -6 0 -1.3 -1.3Z" fill="white"/><circle r="1.85" fill="white"/></g>
+</g>
+</svg>

@@ -1,0 +1,133 @@
+{
+  "source_blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\user_sakura_v2\\Sakura.blend",
+  "analysis": "Object world-space mesh vertex bounds; radial histogram from each object bbox minimum Z, XY radius about local/world origin.",
+  "objects": {
+    "Trunk": {
+      "vertices": 10884,
+      "faces": 17692,
+      "bbox_min": [
+        -1.5862683057785034,
+        -1.4577586650848389,
+        -0.24629275500774384
+      ],
+      "bbox_max": [
+        1.5426750183105469,
+        1.6234283447265625,
+        2.3539159297943115
+      ],
+      "dimensions": [
+        3.1289433240890503,
+        3.0811870098114014,
+        2.6002086848020554
+      ],
+      "radial_histogram_from_bbox_min_z": {
+        "0.15": {
+          "vertex_count": 21,
+          "max_xy_radius": 0.3266690103821126,
+          "z_range": [
+            -0.24629275500774384,
+            -0.09661766141653061
+          ]
+        },
+        "0.3": {
+          "vertex_count": 597,
+          "max_xy_radius": 1.6756497729737896,
+          "z_range": [
+            -0.24629275500774384,
+            0.05360184237360954
+          ]
+        },
+        "0.5": {
+          "vertex_count": 7391,
+          "max_xy_radius": 1.8798380334841294,
+          "z_range": [
+            -0.24629275500774384,
+            0.25311926007270813
+          ]
+        },
+        "0.8": {
+          "vertex_count": 7974,
+          "max_xy_radius": 1.8798380334841294,
+          "z_range": [
+            -0.24629275500774384,
+            0.5533870458602905
+          ]
+        },
+        "1.0": {
+          "vertex_count": 8358,
+          "max_xy_radius": 1.8798380334841294,
+          "z_range": [
+            -0.24629275500774384,
+            0.7528083324432373
+          ]
+        }
+      }
+    },
+    "Branch_0": {
+      "vertices": 7214,
+      "faces": 8880,
+      "bbox_min": [
+        -0.38260170817375183,
+        0.27404317259788513,
+        0.7576324343681335
+      ],
+      "bbox_max": [
+        1.1588705778121948,
+        2.543233871459961,
+        2.581531047821045
+      ],
+      "dimensions": [
+        1.5414722859859467,
+        2.269190698862076,
+        1.8238986134529114
+      ],
+      "radial_histogram_from_bbox_min_z": {
+        "0.15": {
+          "vertex_count": 46,
+          "max_xy_radius": 2.1404719553161855,
+          "z_range": [
+            0.7576324343681335,
+            0.9076201319694519
+          ]
+        },
+        "0.3": {
+          "vertex_count": 207,
+          "max_xy_radius": 2.310030175031296,
+          "z_range": [
+            0.7576324343681335,
+            1.0571179389953613
+          ]
+        },
+        "0.5": {
+          "vertex_count": 955,
+          "max_xy_radius": 2.310030175031296,
+          "z_range": [
+            0.7576324343681335,
+            1.257605791091919
+          ]
+        },
+        "0.8": {
+          "vertex_count": 3270,
+          "max_xy_radius": 2.5791984841544995,
+          "z_range": [
+            0.7576324343681335,
+            1.5575780868530273
+          ]
+        },
+        "1.0": {
+          "vertex_count": 5188,
+          "max_xy_radius": 2.5791984841544995,
+          "z_range": [
+            0.7576324343681335,
+            1.7575815916061401
+          ]
+        }
+      }
+    }
+  },
+  "interpretation": {
+    "trunk_contains_wide_lower_flare": true,
+    "branch0_has_radial_spokes": true,
+    "recommendation": "Do not sink the whole trunk. Stage a localized lower-mesh root relief edit and inspect UV/material preservation before production."
+  }
+}

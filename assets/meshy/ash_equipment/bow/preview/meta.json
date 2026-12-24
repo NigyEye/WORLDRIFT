@@ -1,0 +1,50 @@
+{
+  "resource": "text-to-3d",
+  "task": {
+    "id": "01a2242f-fbdb-75ed-8d1d-4e47792550a8",
+    "type": "text-to-3d-preview",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795903456100,
+    "started_at": 1795903456120,
+    "finished_at": 1795903476296,
+    "expires_at": 0,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a2242f-fbdb-75ed-8d1d-4e47792550a8/output/model.glb?Expires=4949424000&Signature=oLMzbTnBmEiJRkQaMN7-qzbK5J5hGs5jO18v1bL~Qe-sXnbTc3sDYmzLzgQdq3IRewzpeUSrHuzwNoxdeey7urnE5D6nKnF32ug9CByPd9~SubXit2cgRCZ~IfG~6J4-fv6qq0yelisYJXyhbvyka7wMW-9Wc27OAzO4i2OHuUpI1hb~6u92~JGfkm7xHuINiWd4JfM6G0T7DD3ud7mqansPfTnhTj5Q8OhPntKcCjLpg5t3RGkiLAfOB6LszEAYMCMnpghZk9bZwaGQ9JIkD9ZDBgfNzqpLX6to8xy1~WbdsgzCaiS6unLgmnIbXvs0DrdnHiMhI7GTAsDqVTbYGA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [],
+    "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a2242f-fbdb-75ed-8d1d-4e47792550a8/output/preview.png?Expires=4949424000&Signature=VF1Uexlye8IgaQk9r-bd9xkq-DWznjIVFzwdeVfTf58ODJAme1mOZCT5G6laVO8Kdn476PFa5h3Y-5HsO8P04KlKSXCUMz9287OrekLFlhEtgSDNkFdIaqB85LnmOrlZxRnUQiFeEHYeIahd3~NTGV16gC58DhxzV6e7faPL9IfFnWaghm8ZkCVOFCUO6U4YRR6L81FcWTMPQ3dCOlzG9pL0rcwjCNuUGCt0jCRlcym1RdONgmpINA0eWHWielH8vsmkxtSHVHLl7ZnZBvEGho-DwGZxiI8qYetsSrO2JkCs~nVvA0Z9gqUe3~17OWngATyzIlKVq3gDWe1aFJqx9A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 20,
+    "prompt": "Single complete vertical fantasy recurve shortbow, no arrows, no hand or mannequin. Sweeping dark charred yew limbs, copper reinforcing strips, small ember orange fissures, dark leather wrapped central grip, two clearly visible limb tips joined by one thin taut dark string. Elegant threatening angular tips, practical coherent weapon, original ashland archer design. Tall thin silhouette, realistic materials, isolated game equipment, no base, no scenery, no text. Front view showing whole bow.",
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "mode": "preview",
+    "model_type": "standard",
+    "seed": 2738325156,
+    "input": {
+      "mode": "preview",
+      "prompt": "Single complete vertical fantasy recurve shortbow, no arrows, no hand or mannequin. Sweeping dark charred yew limbs, copper reinforcing strips, small ember orange fissures, dark leather wrapped central grip, two clearly visible limb tips joined by one thin taut dark string. Elegant threatening angular tips, practical coherent weapon, original ashland archer design. Tall thin silhouette, realistic materials, isolated game equipment, no base, no scenery, no text. Front view showing whole bow.",
+      "target_formats": [
+        "glb"
+      ]
+    },
+    "output": {
+      "seed": 2738325156,
+      "model_urls": {
+        "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a2242f-fbdb-75ed-8d1d-4e47792550a8/output/model.glb?Expires=4949424000&Signature=oLMzbTnBmEiJRkQaMN7-qzbK5J5hGs5jO18v1bL~Qe-sXnbTc3sDYmzLzgQdq3IRewzpeUSrHuzwNoxdeey7urnE5D6nKnF32ug9CByPd9~SubXit2cgRCZ~IfG~6J4-fv6qq0yelisYJXyhbvyka7wMW-9Wc27OAzO4i2OHuUpI1hb~6u92~JGfkm7xHuINiWd4JfM6G0T7DD3ud7mqansPfTnhTj5Q8OhPntKcCjLpg5t3RGkiLAfOB6LszEAYMCMnpghZk9bZwaGQ9JIkD9ZDBgfNzqpLX6to8xy1~WbdsgzCaiS6unLgmnIbXvs0DrdnHiMhI7GTAsDqVTbYGA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      },
+      "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a2242f-fbdb-75ed-8d1d-4e47792550a8/output/preview.png?Expires=4949424000&Signature=VF1Uexlye8IgaQk9r-bd9xkq-DWznjIVFzwdeVfTf58ODJAme1mOZCT5G6laVO8Kdn476PFa5h3Y-5HsO8P04KlKSXCUMz9287OrekLFlhEtgSDNkFdIaqB85LnmOrlZxRnUQiFeEHYeIahd3~NTGV16gC58DhxzV6e7faPL9IfFnWaghm8ZkCVOFCUO6U4YRR6L81FcWTMPQ3dCOlzG9pL0rcwjCNuUGCt0jCRlcym1RdONgmpINA0eWHWielH8vsmkxtSHVHLl7ZnZBvEGho-DwGZxiI8qYetsSrO2JkCs~nVvA0Z9gqUe3~17OWngATyzIlKVq3gDWe1aFJqx9A__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "alpha_thumbnail_url": null,
+      "texture_urls": []
+    }
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bow\\preview\\model.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bow\\preview\\thumbnail.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T22:04:58.335Z"
+}

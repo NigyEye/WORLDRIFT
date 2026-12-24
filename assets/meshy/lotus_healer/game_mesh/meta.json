@@ -1,0 +1,52 @@
+{
+  "resource": "remesh",
+  "task": {
+    "id": "01a221d2-ebcb-779b-8f00-397561666e74",
+    "type": "remesh",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795863800837,
+    "started_at": 1795863800853,
+    "finished_at": 1795863878858,
+    "expires_at": 1796123078858,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d2-ebcb-779b-8f00-397561666e74/output/model.glb?Expires=1796123078&Signature=DzokDg47EWj10c9bG0DAY9joTjN31Uv5D1OZ~I8Cjgbo98bynbjec~duT7-DLO0zliKGc4o7id0OzpSF5KLzgqok3Kvo9Ta3M9Tta6CExnV0zTxHGV7dgdVKY8569IvcaxoC7iF6~Ba8MgZC5Rapp2RGchjUXBrM85JQea3GOykAzRL8y50zKRErAEt6kctaZkhn0gSBnncFKWp~~86jRjYNQbCtjODQmdlTtaIc4Ka9LscbBninCsU4lpvB6TyW6j4ZvpNB2e5FCT2v6GeuT7FKby7eC82iXoiQgZhNQFGYOJDvQzOlEZ6AZoNIC4~vUQneVf-k61k92ai3DWg5vw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "fbx": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d2-ebcb-779b-8f00-397561666e74/output/model.fbx?Expires=1796123078&Signature=S5tgpvDQxtG79v4udE5rE0r3jZoQcbtPIye0so7aUoxTA2sFp7r2gNecxxYYgZ9azcZEBAIqiK3Te5yPX2J3yn9VbZqfNia9QspvFr0MQAqABhUdJJLaptv41OtYy3mZp9BpTYSqn9gXHa3FJqV225~XdqY3fq-1Pr4QKPdDHiiGPsPx-pL4zy2TF6U~fcEsN8bqCFHjkiFSzlk8qEmb6TGRabyQbrrnEw65zUY-KLP7QJDM7uTROKiDE5WzXlGWbLpYZi4bQdRNGgHLaWdB8D~qJVdv5Gq9st9venfqG1EAkCoZW5FOIy6Ql7dZfOXXi4njIXeS7POKRZF87XJ6DQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d2-ebcb-779b-8f00-397561666e74/output/texture_0.png?Expires=1796123078&Signature=YcVg8DwJ9jL25PRItn~1QOO5O05dqUZt7WauTBiinu8RFtccW4kCAS1EDyD30LEAisSXcYlV54Ji12YHH6faOXYlZUSfAm0QT6JJQNM4AvnfEOApsZAPOdpwxRj40uQhTokidyw~OrJ6k1sxAKjABqJlR4y1yqeRGCpeAf5K~lQsR-NLwwjgQwXgqQzSKFLY~3uGbEa6co6NsIzHh4M9FfOZ8JCcxlV1C6jT5AEPSe1bT~mR2FDrAl5LT9wU2GeO3rD9Ym~p~IIqLF2XrMOP-899QaJ3pqXLRJ84Vx1JYZYy7Tc5G1oMYGywLcRkwf2PfsLSIKqxZFNAjx7iW1S5zA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d2-ebcb-779b-8f00-397561666e74/output/texture_0_metallic.png?Expires=1796123078&Signature=AR02DrDiWuU-ulplslQocMJH~aytbKrb6vtklt95b7BLlheWQ3SEKekv--EmGc8Rl~eQVUUqcrWm9KrpJQa15XIcoo0r5O7SJzr~68oaq3B7NbU44uFpcSwSrePgb1MZSMkTpNJXXF2oO2v98r1QUhoRRjhZLk43-eIHppCRCwTodRNTRjDK8pbIjrK3c3WkDnVkB4jRlLR73U1eBKKndDCuA0ckhbRgZHJvBsmbZSU6ITJHRINqouRA10XD1NVynF3BBOo6FivlxEEQQ6JMm3wyMQLKTiwoCwP-d3GeMSpUgSI57lWrC-aPqRvdcBOZVrYczlrgG5osxxkVL7v9oA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d2-ebcb-779b-8f00-397561666e74/output/texture_0_normal.png?Expires=1796123078&Signature=OgRRSvB1QlqT6wEuKJaliIvQLVpD3VDCZlFXUl~9VX9i2-csfRfSAyEtB3CeYo~CPrRwaP-fzNnLiXQ0uiwFssvGeLKbGLWfmiiSAoRy~AQvxGOxFstyZBImHEwouKEPRddRzUBC4KWXBQWVTa2wdQHnnb6prQ4l6sf-R7Fns1njbpZnuRvSzFnktIGlc23E6E4NY9y1i3yf6n9MHh3QYNPJmxLvqSBM0lPbCkU9Yfe2f6brqx7QpWDAgSRvguME99F8bgm24w05TF6cu8kyNTuwOlBEOD3CPmwF5xeWQZXP8YY4rz8iJCn2o92G7uSMRYGfcvxkvfdSwEanRh2xOw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d2-ebcb-779b-8f00-397561666e74/output/texture_0_roughness.png?Expires=1796123078&Signature=jlGag6ELZkic7t9J4s2uHtEYGWUa0IIlYDvYRksfOH0VEXpgpuKrwwfO-wy~uD27cWZhgJYsR4~ff~DEfSk3jW7Sxb8lyk0UmprFbn~mBty6odsQaFW5tIMyT1FgtcF~lrLcP8cp1C~cUtPUZK4V2OOsXxHOKMYfRfBrQ~TbpMpWVnMvkBdefciq1SRYKm0d9gruF5zaAP3uKYFWZPw~OnEK5oIINBckSFU2Y4udXCUNjj-Qi-JrI-PZN4wX2sTb~0MkG~PI8f2VH~JDZXvjDU-JYzILECvY35yfwOYnZFEbKYhaeGrDoE5ijratV7pAaAwmXstDXDdRPXbgWlk70Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic_roughness": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d2-ebcb-779b-8f00-397561666e74/output/texture_0_metallic_roughness.png?Expires=1796123078&Signature=Bw8enI66Hph3utEFUMjVjawiMpfbeWQQUMw~Tg3D51qttzkKGJaeqKVObR0U05Jpf1IGIGT5uoGhmVu7AWdFaqXvjxL4U7weLryfyLbPAQ5qFOCmMbX2C1tpUYTP74vHR5Fwq0mNkfKvj4jTs97jTZeIvBdfOX8zPV9R~EuIhay0PxqDkstRbAqaXKQBXTQeJzsRcQ09rgNPTKbj-GXXxtTKoSzHygPshGCDO~kaJOZFWrcYBzA4f1V2lKVCFif60~iQr8xMoLxg9ZZCBTi2eGWgQbeGC1d8k3iAhRvzDmybgQ1UXMUZ014wnI-L4ST8~Jsxlk25JKnDqIgQfLJ1DQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      }
+    ],
+    "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d2-ebcb-779b-8f00-397561666e74/output/preview.png?Expires=1796123078&Signature=Zd0Slw5ugOYenutyU3lrFIl-UPVFW~ZPpyeWGeRaG2OVrxRJbcO4SfJQ8m0iDdPu3gPFznVe6WbEbOFSZ7GJr42I6i~I97qQpXCVkvYF7-Zk9n8MqxnznoxlDh4SgoJpXlEzvkFiVqTjByBwziRrsieJfJxA-Qe4v2v9orgvCCcrUWMOsnqsKm2-D83zeMDk~6hDCjJfb5WqUwvQbsUDe8GESLEnxaVgyk-bymZokbyahfTonED5gLZaDEMMIFJJmrgIsrBe5~Q6Q6oNKlW4~Yt6GOCvMe0kFhX4YeUx-jiHy-faE6A8Ku040tLM3B1u~ook0sQPknR4qwatLilBqw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 5,
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "text_style_prompt": "",
+    "image_style_url": "",
+    "art_style": "",
+    "object_prompt": "",
+    "style_prompt": "",
+    "negative_prompt": "",
+    "model_url": ""
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\game_mesh\\model.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\game_mesh\\model.fbx",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\game_mesh\\thumbnail.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\game_mesh\\texture_0_base_color.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\game_mesh\\texture_0_metallic.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\game_mesh\\texture_0_normal.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\game_mesh\\texture_0_roughness.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\game_mesh\\texture_0_metallic_roughness.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T11:05:01.838Z"
+}

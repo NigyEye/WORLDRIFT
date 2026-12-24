@@ -1,0 +1,111 @@
+{
+  "objects": 991,
+  "layers": 9,
+  "triangles": 76332,
+  "encoded": 777112,
+  "entries": [
+    {
+      "layer": "Sapwood",
+      "file": "HeartAltarsShard01Data",
+      "objects": 125,
+      "vertices": 10282,
+      "triangles": 12298,
+      "chars": 137016
+    },
+    {
+      "layer": "Sapwood",
+      "file": "HeartAltarsShard02Data",
+      "objects": 88,
+      "vertices": 5971,
+      "triangles": 6928,
+      "chars": 78876
+    },
+    {
+      "layer": "OldGold",
+      "file": "HeartAltarsShard03Data",
+      "objects": 96,
+      "vertices": 6867,
+      "triangles": 12298,
+      "chars": 117304
+    },
+    {
+      "layer": "OldGold",
+      "file": "HeartAltarsShard04Data",
+      "objects": 132,
+      "vertices": 6234,
+      "triangles": 11342,
+      "chars": 107200
+    },
+    {
+      "layer": "Cork",
+      "file": "HeartAltarsShard05Data",
+      "objects": 92,
+      "vertices": 6563,
+      "triangles": 12252,
+      "chars": 122332
+    },
+    {
+      "layer": "Cork",
+      "file": "HeartAltarsShard06Data",
+      "objects": 67,
+      "vertices": 6142,
+      "triangles": 11682,
+      "chars": 117504
+    },
+    {
+      "layer": "Lacquer",
+      "file": "HeartAltarsShard07Data",
+      "objects": 42,
+      "vertices": 960,
+      "triangles": 1752,
+      "chars": 15400
+    },
+    {
+      "layer": "Botany",
+      "file": "HeartAltarsShard08Data",
+      "objects": 346,
+      "vertices": 5580,
+      "triangles": 7696,
+      "chars": 80564
+    },
+    {
+      "layer": "Sap",
+      "file": "HeartAltarsShard09Data",
+      "objects": 3,
+      "vertices": 48,
+      "triangles": 84,
+      "chars": 916
+    }
+  ],
+  "counts": {
+    "Weathered crosscut": 3,
+    "Endgrain": 60,
+    "Split latewood": 99,
+    "Checking": 15,
+    "Knot cleft": 36,
+    "Brass annulus": 6,
+    "Undercut heartwood": 3,
+    "Scalloped bark plate": 51,
+    "Cambium": 84,
+    "Reaching buttress root": 15,
+    "Rolled collar": 9,
+    "Living withe": 6,
+    "Seal": 21,
+    "Gilded sepal": 18,
+    "Engraved vein": 18,
+    "Pinhead": 30,
+    "Drawn filigree": 12,
+    "Pyramid stud": 24,
+    "Pin": 24,
+    "Hand lashing": 36,
+    "Seed stud": 24,
+    "Charm jump ring": 9,
+    "Amber drop socket": 3,
+    "Lower crystal": 3,
+    "Mossy seam": 108,
+    "Folded fernlet": 144,
+    "Dewdrop": 36,
+    "Conk": 30,
+    "Loose blossom": 64
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "version": 2,
+  "status": "OFFLINE_STRUCTURE_VERIFIED_NOT_RUNTIME_APPROVED",
+  "reference_sha256": "0386aa9004f8a56c838c32e0c9c40a8f3ab715490f40d95657986f4e54d3b0b0",
+  "exports": [
+    {
+      "file": "GuardianAnimated.glb",
+      "sha256": "5b804fb07ee76a40586274f3451bc2074d8cc734b0d20328fd38563f9618b356",
+      "bytes": 49974472,
+      "exact_geometry_accessors": 6,
+      "exact_skin_and_inverse_bind_matrices": true,
+      "clips": [
+        {
+          "name": "AttackPhysical",
+          "seconds": 2.799999952316284,
+          "channels": 72,
+          "max_quaternion_norm_error": 4.61453051325833e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              129.65330505371094,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              191.12086486816406,
+              -5.321193218231201
+            ]
+          ]
+        },
+        {
+          "name": "CounterPhysical",
+          "seconds": 6.5,
+          "channels": 72,
+          "max_quaternion_norm_error": 3.732392284128139e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              150.60064697265625,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              199.20883178710938,
+              -5.321193218231201
+            ]
+          ]
+        },
+        {
+          "name": "AttackMagical",
+          "seconds": 2.6666667461395264,
+          "channels": 72,
+          "max_quaternion_norm_error": 3.828621442103497e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              209.12550354003906,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              209.3473358154297,
+              -5.321193218231201
+            ]
+          ]
+        },
+        {
+          "name": "CounterMagical",
+          "seconds": 3.3333332538604736,
+          "channels": 72,
+          "max_quaternion_norm_error": 3.828621442103497e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              197.5615234375,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              209.3473358154297,
+              -5.321193218231201
+            ]
+          ]
+        },
+        {
+          "name": "CastCharge",
+          "seconds": 2.6666667461395264,
+          "channels": 72,
+          "max_quaternion_norm_error": 4.236810635660504e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              139.40574645996094,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              211.51893615722656,
+              -5.321193218231201
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "GuardianAnimatedUpload.glb",
+      "sha256": "edf4b56608b4c82c08b2528cf02fa8029add7441fac0ffb77bde0f2e1c5f2b72",
+      "bytes": 16625284,
+      "exact_geometry_accessors": 6,
+      "exact_skin_and_inverse_bind_matrices": true,
+      "clips": [
+        {
+          "name": "AttackPhysical",
+          "seconds": 2.799999952316284,
+          "channels": 72,
+          "max_quaternion_norm_error": 4.61453051325833e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              129.65330505371094,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              191.12086486816406,
+              -5.321193218231201
+            ]
+          ]
+        },
+        {
+          "name": "CounterPhysical",
+          "seconds": 6.5,
+          "channels": 72,
+          "max_quaternion_norm_error": 3.732392284128139e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              150.60064697265625,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              199.20883178710938,
+              -5.321193218231201
+            ]
+          ]
+        },
+        {
+          "name": "AttackMagical",
+          "seconds": 2.6666667461395264,
+          "channels": 72,
+          "max_quaternion_norm_error": 3.828621442103497e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              209.12550354003906,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              209.3473358154297,
+              -5.321193218231201
+            ]
+          ]
+        },
+        {
+          "name": "CounterMagical",
+          "seconds": 3.3333332538604736,
+          "channels": 72,
+          "max_quaternion_norm_error": 3.828621442103497e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              197.5615234375,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              209.3473358154297,
+              -5.321193218231201
+            ]
+          ]
+        },
+        {
+          "name": "CastCharge",
+          "seconds": 2.6666667461395264,
+          "channels": 72,
+          "max_quaternion_norm_error": 4.236810635660504e-08,
+          "hips_local_range": [
+            [
+              6.8066242420172784e-06,
+              139.40574645996094,
+              -5.321193218231201
+            ],
+            [
+              6.8066242420172784e-06,
+              211.51893615722656,
+              -5.321193218231201
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Exact geometry/weights/rest hierarchy/IBM/materials versus author's attack source; finite complete channels, times, unit quaternions and constant local Hips XZ.",
+  "not_verified": [
+    "rest-relative equivalence to every source animation",
+    "foot contacts and vertical root motion",
+    "artistic motion and impact timing",
+    "missing Idle/Block/Death/Inspect clips",
+    "game action/aspect assignment",
+    "Roblox import, deformation and playback"
+  ],
+  "runtime_ready": false
+}

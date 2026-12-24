@@ -1,0 +1,28 @@
+{
+  "source_glb": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\preview\\model.glb",
+  "source_sha256": "bfa285ccb259e576b1e614a9b6358d7ed870a9231f1945e1465d0de481bb424b",
+  "source_preserved": true,
+  "dimensions_studs": [
+    0.59,
+    0.62,
+    0.66
+  ],
+  "reference_lower_arm_dimensions_studs": {
+    "x": 0.59,
+    "vertical_y": 0.66,
+    "depth_z": 0.62
+  },
+  "cuff_height_studs": 0.5,
+  "upper_clearance_studs": 0.08,
+  "lower_clearance_studs": 0.08,
+  "requested_inner_channel_studs": [
+    0.6499999999999999,
+    0.6799999999999999
+  ],
+  "inner_channel_box_intersects": false,
+  "plate_distortion": true,
+  "candidate_model": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\fitted\\model.glb",
+  "review_blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\fitted\\Bracer.blend",
+  "review_image": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\fitted\\Review.png",
+  "honest_status": "STAGED_REJECT_CANDIDATE: nonlinear squircle mapping proved clearance/scale only; it visibly distorts the source's single-tube construction and cannot create the required three separate plates."
+}

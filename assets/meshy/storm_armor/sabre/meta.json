@@ -1,0 +1,75 @@
+{
+  "resource": "text-to-3d",
+  "task": {
+    "id": "01a221dd-9827-74b7-b10a-7c8de92e672b",
+    "type": "text-to-3d-refine",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795864500290,
+    "started_at": 1795864500312,
+    "finished_at": 1795864527651,
+    "expires_at": 0,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/model.glb?Expires=4949424000&Signature=Ttc2aLqyEOEfRmmGF9xa~h2zzyKYgTJ1PxEeWdg82r8uRq-CfUfIhKbs9vuHSrkcXsfLh4yjMtWanxRDjh3gUhIpy-xci~rxOM1aqt1rKNx5uEMLSALLwo6ZJjFN9qa1hYbT~Xx9Sh6ekbQk~6qxvkQGm9ly04tK7FusRBigsOCiZyP0WXJNUV2IGM4EXyxcrQx-NBvwG3lpC9tEWLcYO37T2Ga7Bpyg-PRq3LUYelLXDXW7AWbFz1pw-jrAXgOvMZlmt9I8P2EsBcK9yCFGVlkq4fnUZK-FlFF0CusYmLqXBplI72C4epnZD6RCWkfHW013comQXeHiglhi0ROn8Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "fbx": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/model.fbx?Expires=4949424000&Signature=i49Tbg3Z7wvQjlhNTIrFR~bwT1z28PxXtZnyzvwr3mRGWYzWfhiijKgwiCc95yEszPtqenBLlV~enhP24NG9aLf1SGuX90zJbkM3dec-yCldrivLqT-kvzwf1z6LKE5WwEFleFMKXSWJ0c-T3J~vILUiNSqGxsdtNgsAYMjjqaAJZyVPCwwCD1evQDBbr0AVdrRPfQmNtOT4JBVmawKNk4RNKkQMtQP0zS28q~6fA-dL5pTU33glxqw0MPPEXnmriYe-n1CwrpQwr0TxSHI6bMYng07nkxXJd~OZooujhgxqVgZ511DMqJ4MoWCSjqYJMDGQrjvH~lPZtBOp16QnWg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/texture_0.png?Expires=4949424000&Signature=S7i2c6QeHAEABP2fp8N37Anntl9l4CdJw4PkR7b76IdOxiOwMH5raEvIv0erSGTyboZvIztYAlz1dDeJZw0W8BHvPAIG8mDaccHuhMbZ91a1M1LOxV-OcOcGQwW4PE8Hoi6xwdpYbw6TAxo5EKQRrktt4loLHtdHOYqGw3bxTb13gbzcc69542cTxdtKTXIh7-Nk5G5KW4cXX79fqKKbQ5ip9lqelbf1P0m1auBfA0O4Qfp7z2ri4te9NlRwWLZyJIhocuWnlxeVJOVQRqkHIkCZsJFfTgOPjOWPjoAh-GIGwc4TS9qasD91-Gv2dSK18OO6hvvm2wti9adNORMl8Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/texture_0_metallic.png?Expires=4949424000&Signature=ISbv8DaXTBxwIkwj1mGhTg0CDMSFXiziaWe3AzLHAIXXdu4pU6zl9o0DNsAT92gSmRWJKAr~VfX-EkM4jL2bMHjgPL4dkbFu3DdwExaXGfGRJWhBUZsUD7Vm5NrfoqUug5EhYkh-IsoPq0qPZelRTBSfxcAkBwA~X1fMrVTbyThgqbt5IKzemIuG~ifo7Mrp9~NZSthOIM7SUWAiatvVlMx769RofbmntCIHBeK7lMnd3VSb1AVs~NxhyiwNuq3RYP9x0DsrmWvVIDBqt~iCDeqEcKH8d8YBWE8~c9vJ6q3Exr6L4m7bAFYHm6VuvCSG7Vdlr~yyFUKitcM4ZGTfYw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/texture_0_normal.png?Expires=4949424000&Signature=aBmKMdyofB8ibr4SdT~9fEeyp8QcxupRxbDl5xXSN4ZGTrmpLXmmvVSTqNGVA998duNd0GHJN2cZLK~E6Av9DR6yTjGM2HUfSh8jdUsD~-z5HgIxKUc3NTqcevObfgTUkgwww0~BoaPJC2JPWQgIidccttqjonGdAfZJQyyPm4PI1Sxj7e1Sb5TLX4MWreD7Ibd2RXKl7JJxh6BDPkHUOKDPnw1Vu~bCBj77OLE31arv5zRV3SwrCEBawlM1Fqwl0WOoEe3Y05SbXC4PJrELICXB69A2k0JvU04eWqNbd7DfdPUd70fLIUJNOjhZwhr-hD-YtpoRFcSBirSgkHIPAw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/texture_0_roughness.png?Expires=4949424000&Signature=nxEOwZWigp5d3lWEkERfHBY2gA7aDS~n-IbLWFZM2VakYcMe1HDWn~RlyjJfuGiguWFHbrUgZP~LBHdVSx7JfVqbyufbIjYxh1BKul0cPRrHao8dxv2c9AYz3zajYePANlBkOMXoFCsPDtTiC7cpbTJ83etWb3bp~B443bl1Rr3QI-9gwYZI8FBXQDiYI2zSAWdGrazDtP7cxaYKAhFBzhq6o2YLj83eRAdsft4NgxdFCq4mYELqBDae225D3galXrwQRpXvfaqCh81v5kG4PbFHNz-K4t7LPyKDlyupqzscCQx-lyNSbbEMf2stibwEU3iQ38O6aMv22pmH9~o8NQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      }
+    ],
+    "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/preview.png?Expires=4949424000&Signature=Jom-jQFG07TgZlt3ghgl-Z1C0bFuK2huED8Yvvd~0dLzk0qzLKSkhjFO7aAd2-jVr0uXNPietc63lbYOhEMxBCuUUwtooCJIc1flug60u1AsTqubZk4JaHQtvh~vBKlYRCDaoVycsMHvVfbYqw0rGerU9ABPQEoZwjOQkNv2fsdXQtVh57~8CBFFWFZUDjxW3uUyzdDn57mjAIsJ88OeHBAerQMitXd9vpTofAA1iXT18-zl~8yQsNvnjrQKFxGq3UnWE-s-pgIYdIEiW8W9tw9pHJCQsQPe8on5ht2fhCrWhPJycM48SjgtvlDqjOq1XC7t1MLL-CBF9-eJfHAjtg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 10,
+    "prompt": "Single upright broad curved dueling sabre for a thunder god, dark forged cutting edge wrapped around a deep cyan electrical conduit, chunky storm-insulator crossguard, visibly separate short cylindrical grip and pommel. Blade points up. No hand. Dark cobalt gunmetal, ice silver trim, tiny gold fasteners, electric cyan gallium inlay in engraved channels, original fantasy, production game prop, only one item, no character, no background, no words.",
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "mode": "refine",
+    "model_type": "smart-topology",
+    "seed": 1081034481,
+    "input": {
+      "enable_pbr": true,
+      "mode": "refine",
+      "preview_task_id": "01a221dd-5eaa-779a-97c6-32a1bac17b62",
+      "target_formats": [
+        "glb",
+        "fbx"
+      ]
+    },
+    "output": {
+      "seed": 1081034481,
+      "model_urls": {
+        "fbx": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/model.fbx?Expires=4949424000&Signature=i49Tbg3Z7wvQjlhNTIrFR~bwT1z28PxXtZnyzvwr3mRGWYzWfhiijKgwiCc95yEszPtqenBLlV~enhP24NG9aLf1SGuX90zJbkM3dec-yCldrivLqT-kvzwf1z6LKE5WwEFleFMKXSWJ0c-T3J~vILUiNSqGxsdtNgsAYMjjqaAJZyVPCwwCD1evQDBbr0AVdrRPfQmNtOT4JBVmawKNk4RNKkQMtQP0zS28q~6fA-dL5pTU33glxqw0MPPEXnmriYe-n1CwrpQwr0TxSHI6bMYng07nkxXJd~OZooujhgxqVgZ511DMqJ4MoWCSjqYJMDGQrjvH~lPZtBOp16QnWg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/model.glb?Expires=4949424000&Signature=Ttc2aLqyEOEfRmmGF9xa~h2zzyKYgTJ1PxEeWdg82r8uRq-CfUfIhKbs9vuHSrkcXsfLh4yjMtWanxRDjh3gUhIpy-xci~rxOM1aqt1rKNx5uEMLSALLwo6ZJjFN9qa1hYbT~Xx9Sh6ekbQk~6qxvkQGm9ly04tK7FusRBigsOCiZyP0WXJNUV2IGM4EXyxcrQx-NBvwG3lpC9tEWLcYO37T2Ga7Bpyg-PRq3LUYelLXDXW7AWbFz1pw-jrAXgOvMZlmt9I8P2EsBcK9yCFGVlkq4fnUZK-FlFF0CusYmLqXBplI72C4epnZD6RCWkfHW013comQXeHiglhi0ROn8Q__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      },
+      "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/preview.png?Expires=4949424000&Signature=Jom-jQFG07TgZlt3ghgl-Z1C0bFuK2huED8Yvvd~0dLzk0qzLKSkhjFO7aAd2-jVr0uXNPietc63lbYOhEMxBCuUUwtooCJIc1flug60u1AsTqubZk4JaHQtvh~vBKlYRCDaoVycsMHvVfbYqw0rGerU9ABPQEoZwjOQkNv2fsdXQtVh57~8CBFFWFZUDjxW3uUyzdDn57mjAIsJ88OeHBAerQMitXd9vpTofAA1iXT18-zl~8yQsNvnjrQKFxGq3UnWE-s-pgIYdIEiW8W9tw9pHJCQsQPe8on5ht2fhCrWhPJycM48SjgtvlDqjOq1XC7t1MLL-CBF9-eJfHAjtg__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "alpha_thumbnail_url": null,
+      "texture_urls": [
+        {
+          "base_color": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/texture_0.png?Expires=4949424000&Signature=S7i2c6QeHAEABP2fp8N37Anntl9l4CdJw4PkR7b76IdOxiOwMH5raEvIv0erSGTyboZvIztYAlz1dDeJZw0W8BHvPAIG8mDaccHuhMbZ91a1M1LOxV-OcOcGQwW4PE8Hoi6xwdpYbw6TAxo5EKQRrktt4loLHtdHOYqGw3bxTb13gbzcc69542cTxdtKTXIh7-Nk5G5KW4cXX79fqKKbQ5ip9lqelbf1P0m1auBfA0O4Qfp7z2ri4te9NlRwWLZyJIhocuWnlxeVJOVQRqkHIkCZsJFfTgOPjOWPjoAh-GIGwc4TS9qasD91-Gv2dSK18OO6hvvm2wti9adNORMl8Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+          "metallic": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/texture_0_metallic.png?Expires=4949424000&Signature=ISbv8DaXTBxwIkwj1mGhTg0CDMSFXiziaWe3AzLHAIXXdu4pU6zl9o0DNsAT92gSmRWJKAr~VfX-EkM4jL2bMHjgPL4dkbFu3DdwExaXGfGRJWhBUZsUD7Vm5NrfoqUug5EhYkh-IsoPq0qPZelRTBSfxcAkBwA~X1fMrVTbyThgqbt5IKzemIuG~ifo7Mrp9~NZSthOIM7SUWAiatvVlMx769RofbmntCIHBeK7lMnd3VSb1AVs~NxhyiwNuq3RYP9x0DsrmWvVIDBqt~iCDeqEcKH8d8YBWE8~c9vJ6q3Exr6L4m7bAFYHm6VuvCSG7Vdlr~yyFUKitcM4ZGTfYw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+          "roughness": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/texture_0_roughness.png?Expires=4949424000&Signature=nxEOwZWigp5d3lWEkERfHBY2gA7aDS~n-IbLWFZM2VakYcMe1HDWn~RlyjJfuGiguWFHbrUgZP~LBHdVSx7JfVqbyufbIjYxh1BKul0cPRrHao8dxv2c9AYz3zajYePANlBkOMXoFCsPDtTiC7cpbTJ83etWb3bp~B443bl1Rr3QI-9gwYZI8FBXQDiYI2zSAWdGrazDtP7cxaYKAhFBzhq6o2YLj83eRAdsft4NgxdFCq4mYELqBDae225D3galXrwQRpXvfaqCh81v5kG4PbFHNz-K4t7LPyKDlyupqzscCQx-lyNSbbEMf2stibwEU3iQ38O6aMv22pmH9~o8NQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+          "normal": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221dd-9827-74b7-b10a-7c8de92e672b/output/texture_0_normal.png?Expires=4949424000&Signature=aBmKMdyofB8ibr4SdT~9fEeyp8QcxupRxbDl5xXSN4ZGTrmpLXmmvVSTqNGVA998duNd0GHJN2cZLK~E6Av9DR6yTjGM2HUfSh8jdUsD~-z5HgIxKUc3NTqcevObfgTUkgwww0~BoaPJC2JPWQgIidccttqjonGdAfZJQyyPm4PI1Sxj7e1Sb5TLX4MWreD7Ibd2RXKl7JJxh6BDPkHUOKDPnw1Vu~bCBj77OLE31arv5zRV3SwrCEBawlM1Fqwl0WOoEe3Y05SbXC4PJrELICXB69A2k0JvU04eWqNbd7DfdPUd70fLIUJNOjhZwhr-hD-YtpoRFcSBirSgkHIPAw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+          "metallic_roughness": null,
+          "emission": null
+        }
+      ]
+    }
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_armor\\sabre\\model.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_armor\\sabre\\model.fbx",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_armor\\sabre\\thumbnail.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_armor\\sabre\\texture_0_base_color.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_armor\\sabre\\texture_0_metallic.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_armor\\sabre\\texture_0_normal.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_armor\\sabre\\texture_0_roughness.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T11:15:34.476Z"
+}

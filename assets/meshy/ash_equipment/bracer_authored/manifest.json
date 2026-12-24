@@ -1,0 +1,68 @@
+{
+  "status": "STAGED_AUTHORED_REVIEW_REQUIRED",
+  "production_changed": false,
+  "meshy_geometry_used": false,
+  "rejected_preview_role": "style-language reference only; its mesh was not imported or deformed",
+  "target_forearm_blender_xyz": [
+    0.59,
+    0.62,
+    0.66
+  ],
+  "coordinate_note": "Blender Z is Roblox vertical Y for this staged fit.",
+  "target_height": 0.5,
+  "end_joint_gaps": 0.08000000000000002,
+  "inner_clearance": 0.03,
+  "inner_clearance_box": [
+    0.6499999999999999,
+    0.6799999999999999
+  ],
+  "plate_names": [
+    "Armor_Plate_Lower",
+    "Armor_Plate_Middle",
+    "Armor_Plate_Upper"
+  ],
+  "separate_plate_object_count": 3,
+  "back_strap_names": [
+    "Armor_BackStrap_1",
+    "Armor_BackStrap_2"
+  ],
+  "armor_export_object_names": [
+    "Armor_Plate_Lower",
+    "Armor_Rivet_Lower_L",
+    "Armor_Rivet_Lower_R",
+    "Armor_Plate_Middle",
+    "Armor_Rivet_Middle_L",
+    "Armor_Rivet_Middle_R",
+    "Armor_Plate_Upper",
+    "Armor_Rivet_Upper_L",
+    "Armor_Rivet_Upper_R",
+    "Armor_BackStrap_1",
+    "Armor_StrapFront_1",
+    "Armor_StrapSide_1_-1",
+    "Armor_StrapSide_1_1",
+    "Armor_Buckle_1",
+    "Armor_BackStrap_2",
+    "Armor_StrapFront_2",
+    "Armor_StrapSide_2_-1",
+    "Armor_StrapSide_2_1",
+    "Armor_Buckle_2"
+  ],
+  "armor_triangle_total": 2196,
+  "triangle_budget": 4000,
+  "files": {
+    "blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_authored\\Bracer.blend",
+    "glb": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_authored\\Bracer.glb",
+    "review": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_authored\\Review.png"
+  },
+  "materials": [
+    "constant charcoal metal",
+    "constant dark brown leather",
+    "constant muted copper"
+  ],
+  "review_required": [
+    "plate readability",
+    "R15 motion clearance",
+    "night readability",
+    "Roblox import fit"
+  ]
+}

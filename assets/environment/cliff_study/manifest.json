@@ -1,0 +1,395 @@
+{
+  "status": "STAGED_ART_REVIEW_REQUIRED",
+  "production_changed": false,
+  "source": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\coastal_cliff_01\\lod_candidate\\CoastalCliff_LOD.blend",
+  "triangles_per_cliff": 14141,
+  "placements": [
+    {
+      "name": "CoastalCliff_1",
+      "roblox_xz": [
+        -111,
+        22
+      ],
+      "uniform_scale": 0.75,
+      "yaw": 54,
+      "base_y": -15
+    },
+    {
+      "name": "CoastalCliff_2",
+      "roblox_xz": [
+        -20,
+        -61
+      ],
+      "uniform_scale": 0.7,
+      "yaw": 63,
+      "base_y": -15
+    },
+    {
+      "name": "CoastalCliff_3",
+      "roblox_xz": [
+        -85,
+        -111
+      ],
+      "uniform_scale": 0.74,
+      "yaw": 135,
+      "base_y": -15
+    },
+    {
+      "name": "CoastalCliff_4",
+      "roblox_xz": [
+        -13,
+        -187
+      ],
+      "uniform_scale": 0.78,
+      "yaw": 57,
+      "base_y": -15
+    }
+  ],
+  "sakura": {
+    "source": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\user_sakura_v2\\Sakura.blend",
+    "mesh_objects": 1039,
+    "height": 64,
+    "soil_y": -7,
+    "root_embed": 11.52
+  },
+  "river_geometry": {
+    "water_y": -11.7,
+    "sample_count": 81,
+    "bed_depth_range": [
+      0.3,
+      2.4
+    ],
+    "mesh_counts": {
+      "RiverBed_Gravel": 960,
+      "RiverRibbon_SCurve_DepthStudy": 160,
+      "ShoreLoft_-1": 1280,
+      "ShoreLoft_1": 1280,
+      "OuterSoil_-1": 480,
+      "OuterSoil_1": 480,
+      "SakuraSoil_AuthoredCap": 24
+    },
+    "rock_soil_placements": 40,
+    "rock_probe_misses": [],
+    "bank_reaches": {
+      "-1": {
+        "min_total_offset": 14.489729237162612,
+        "max_total_offset": 39.898163380439236,
+        "compressed_rows": 81
+      },
+      "1": {
+        "min_total_offset": 18.67851414803496,
+        "max_total_offset": 40.204088980264196,
+        "compressed_rows": 81
+      }
+    },
+    "grass": {
+      "clumps": 365,
+      "shared_meshes": 4,
+      "blades_per_clump": 9,
+      "source": "authored curved blade meshes; not downloaded scans"
+    },
+    "limitations": [
+      "bank intersections at tight bends require review",
+      "normal maps retained but loft uses scan-derived bump",
+      "no runtime import"
+    ]
+  },
+  "distant_rocks": {
+    "source": "six complete RiverRocks_LOD scanned boulder meshes; no cropped wall scan",
+    "placements": [
+      {
+        "name": "RidgeBoulder_00",
+        "template": "ScannedTemplate_RiverRock1",
+        "layer": 0,
+        "roblox_xz": [
+          -190,
+          -235
+        ],
+        "uniform_scale": 18,
+        "yaw_radians": 0.42102385224398775,
+        "tilt_radians": 0.030307283337279972,
+        "base_y": -12,
+        "support_bvh_overlap_pairs": 0
+      },
+      {
+        "name": "RidgeBoulder_01",
+        "template": "ScannedTemplate_RiverRock2",
+        "layer": 0,
+        "roblox_xz": [
+          -155,
+          -251
+        ],
+        "uniform_scale": 21,
+        "yaw_radians": 1.810459948765498,
+        "tilt_radians": -0.019980749311387817,
+        "base_y": -12,
+        "support_bvh_overlap_pairs": 100
+      },
+      {
+        "name": "RidgeBoulder_02",
+        "template": "ScannedTemplate_RiverRock3",
+        "layer": 0,
+        "roblox_xz": [
+          -118,
+          -258
+        ],
+        "uniform_scale": 19,
+        "yaw_radians": -2.595107941073053,
+        "tilt_radians": -0.006727140459759036,
+        "base_y": -12,
+        "support_bvh_overlap_pairs": 152
+      },
+      {
+        "name": "RidgeBoulder_03",
+        "template": "ScannedTemplate_RiverRock4",
+        "layer": 0,
+        "roblox_xz": [
+          -81,
+          -273
+        ],
+        "uniform_scale": 17,
+        "yaw_radians": 0.4682565982411959,
+        "tilt_radians": -0.05132682010719533,
+        "base_y": -12,
+        "support_bvh_overlap_pairs": 0
+      },
+      {
+        "name": "RidgeBoulder_04",
+        "template": "ScannedTemplate_RiverRock5",
+        "layer": 0,
+        "roblox_xz": [
+          -42,
+          -286
+        ],
+        "uniform_scale": 16,
+        "yaw_radians": 1.819329991451193,
+        "tilt_radians": -0.03161995758283606,
+        "base_y": -12,
+        "support_bvh_overlap_pairs": 0
+      },
+      {
+        "name": "RidgeBoulder_05",
+        "template": "ScannedTemplate_RiverRock6",
+        "layer": 0,
+        "roblox_xz": [
+          2,
+          -288
+        ],
+        "uniform_scale": 14,
+        "yaw_radians": 2.7237951411978543,
+        "tilt_radians": 0.0013438288416970298,
+        "base_y": -12,
+        "support_bvh_overlap_pairs": 0
+      },
+      {
+        "name": "RidgeBoulder_06",
+        "template": "ScannedTemplate_RiverRock1",
+        "layer": 1,
+        "roblox_xz": [
+          -163,
+          -253
+        ],
+        "uniform_scale": 18,
+        "yaw_radians": -1.946008130726043,
+        "tilt_radians": 0.036723844162580344,
+        "base_y": -1.5267435073852553,
+        "support_bvh_overlap_pairs": 312
+      },
+      {
+        "name": "RidgeBoulder_07",
+        "template": "ScannedTemplate_RiverRock2",
+        "layer": 1,
+        "roblox_xz": [
+          -125,
+          -266
+        ],
+        "uniform_scale": 21,
+        "yaw_radians": -0.19222824886701995,
+        "tilt_radians": 0.012106638912429302,
+        "base_y": -10.892640972137452,
+        "support_bvh_overlap_pairs": 607
+      },
+      {
+        "name": "RidgeBoulder_08",
+        "template": "ScannedTemplate_RiverRock3",
+        "layer": 1,
+        "roblox_xz": [
+          -89,
+          -279
+        ],
+        "uniform_scale": 17,
+        "yaw_radians": 3.013230927178851,
+        "tilt_radians": 0.04522216312254827,
+        "base_y": 7.211027288436888,
+        "support_bvh_overlap_pairs": 159
+      },
+      {
+        "name": "RidgeBoulder_09",
+        "template": "ScannedTemplate_RiverRock4",
+        "layer": 1,
+        "roblox_xz": [
+          -50,
+          -295
+        ],
+        "uniform_scale": 15,
+        "yaw_radians": -3.044348086294042,
+        "tilt_radians": 0.03966404992454922,
+        "base_y": -7.778421735763551,
+        "support_bvh_overlap_pairs": 225
+      },
+      {
+        "name": "RidgeBoulder_10",
+        "template": "ScannedTemplate_RiverRock5",
+        "layer": 1,
+        "roblox_xz": [
+          -8,
+          -304
+        ],
+        "uniform_scale": 14,
+        "yaw_radians": -1.5439064567949476,
+        "tilt_radians": -0.013410479382207262,
+        "base_y": -8.798200750350953,
+        "support_bvh_overlap_pairs": 197
+      },
+      {
+        "name": "RidgeBoulder_11",
+        "template": "ScannedTemplate_RiverRock6",
+        "layer": 2,
+        "roblox_xz": [
+          -150,
+          -270
+        ],
+        "uniform_scale": 18,
+        "yaw_radians": 1.8914917930596618,
+        "tilt_radians": -0.007729321476104424,
+        "base_y": 0.07371940612792827,
+        "support_bvh_overlap_pairs": 554
+      },
+      {
+        "name": "RidgeBoulder_12",
+        "template": "ScannedTemplate_RiverRock1",
+        "layer": 2,
+        "roblox_xz": [
+          -116,
+          -286
+        ],
+        "uniform_scale": 17,
+        "yaw_radians": 1.434595193407434,
+        "tilt_radians": 0.01835982056784445,
+        "base_y": -20.197226667404173,
+        "support_bvh_overlap_pairs": 493
+      },
+      {
+        "name": "RidgeBoulder_13",
+        "template": "ScannedTemplate_RiverRock2",
+        "layer": 2,
+        "roblox_xz": [
+          -80,
+          -298
+        ],
+        "uniform_scale": 14,
+        "yaw_radians": 2.6994098536587687,
+        "tilt_radians": -0.0026950888877336557,
+        "base_y": 2.8874533653259267,
+        "support_bvh_overlap_pairs": 292
+      },
+      {
+        "name": "RidgeBoulder_14",
+        "template": "ScannedTemplate_RiverRock3",
+        "layer": 2,
+        "roblox_xz": [
+          -43,
+          -312
+        ],
+        "uniform_scale": 12,
+        "yaw_radians": -1.3898515101353563,
+        "tilt_radians": 0.05436996356184,
+        "base_y": 2.7845051288604727,
+        "support_bvh_overlap_pairs": 146
+      }
+    ],
+    "count": 15,
+    "uniform_scales": true
+  },
+  "ridge_soil": {
+    "name": "RidgeSoilInfill",
+    "triangles": 5758,
+    "crest_controls": [
+      [
+        -245,
+        235,
+        -10
+      ],
+      [
+        -210,
+        245,
+        2
+      ],
+      [
+        -190,
+        251,
+        7
+      ],
+      [
+        -170,
+        257,
+        10
+      ],
+      [
+        -150,
+        263,
+        5
+      ],
+      [
+        -130,
+        270,
+        12
+      ],
+      [
+        -110,
+        278,
+        7
+      ],
+      [
+        -90,
+        286,
+        10
+      ],
+      [
+        -70,
+        294,
+        4
+      ],
+      [
+        -50,
+        301,
+        7
+      ],
+      [
+        -30,
+        309,
+        2
+      ],
+      [
+        0,
+        316,
+        0
+      ],
+      [
+        35,
+        324,
+        -6
+      ],
+      [
+        70,
+        330,
+        -12
+      ]
+    ],
+    "role": "authored buried soil infill joining the separate scanned boulders"
+  },
+  "limitations": [
+    "shore intersections and rock contact need visual review",
+    "not ready for production"
+  ]
+}

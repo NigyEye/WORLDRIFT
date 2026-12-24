@@ -1,0 +1,50 @@
+{
+  "resource": "text-to-3d",
+  "task": {
+    "id": "01a22962-93cf-7730-8d5c-e828ac2c1750",
+    "type": "text-to-3d-preview",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795990658669,
+    "started_at": 1795990659004,
+    "finished_at": 1795990690217,
+    "expires_at": 0,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22962-93cf-7730-8d5c-e828ac2c1750/output/model.glb?Expires=4949510400&Signature=PnNM7r7jiL1ABgFwYe5GvaIqRcCcoI6mTH0zYb1-lWujK3qYfGzFTdAb7BL3nuu-Ui076jddhXh3R-DNXFt1eap~mVpzelSpq25RXQGGSjaBlURv4hxes28U9vQ7jhJBOCYL3OpZkVhGs2stXVN5ncSJpAyrqbGvTyLPzpk4lJYoER7x-6c5J6l9HVpQmFMS5bxtIt0NGUl9HGSOKJgJZBVTWI8TQIjMe4B734shDJdwy83mAFxA0YOOd49mG6CCtHsqt6w3ycQEg0c6rLGRxOzv9xw8~pkAzwcizJuybEM6B-DDoif-VhYSmzNhqD0kvUrFqNMQ7WtSermMqwc9aQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [],
+    "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22962-93cf-7730-8d5c-e828ac2c1750/output/preview.png?Expires=4949510400&Signature=fNGI90ZEWAWw0DgQXmvBVW8wdLEIyxel8XvwjeMs9EhbovtIonQS78wgdbgr~c5DUVjCgUgFlILUPQ0pXlaiFe41zZM7Si3zxiMI4ZJwR31oQ9WOLInCz~FDJx~H8AaP59cDJTCFqbKsICy2C0qkUS3yGSDDzzEAlPo6Fb~9S3W0RgNsAE4rikUG7Bidy8JpKCW5eIjZ9K~vHF6nK1HexbMCsNnpOk4eCw-Jmq31BtwKVLC7k1~0Q5MGX~sdvHpmmJYBEEawEVNJLVLFH6wTq~uZzAfJ0lvWoTguwlW9HBhmKRAnNjnxvCsZnOXsgNmYY8dXif1EP97TTMYz83L1lA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 20,
+    "prompt": "One isolated right forearm armor bracer for a block-proportioned R15 archer. Rectangular cuff with an open inner channel, three clearly overlapping charcoal steel plates over dark brown leather, two attached leather straps with small copper buckles. Short enough to leave elbow and wrist joints clear. Layered construction with real plate thickness and rounded bevels; restrained shallow ember etching. Original ashland hunter design. No hand, body, mannequin, circular bracelet, beads, ornamental balls, spikes, floating fragments, scenery, text or logos. Full object visible, neutral studio view. Realistic leather grain, worn metal, clean readable edges. Single bracer, no mirrored mate.",
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "mode": "preview",
+    "model_type": "standard",
+    "seed": 403470529,
+    "input": {
+      "mode": "preview",
+      "prompt": "One isolated right forearm armor bracer for a block-proportioned R15 archer. Rectangular cuff with an open inner channel, three clearly overlapping charcoal steel plates over dark brown leather, two attached leather straps with small copper buckles. Short enough to leave elbow and wrist joints clear. Layered construction with real plate thickness and rounded bevels; restrained shallow ember etching. Original ashland hunter design. No hand, body, mannequin, circular bracelet, beads, ornamental balls, spikes, floating fragments, scenery, text or logos. Full object visible, neutral studio view. Realistic leather grain, worn metal, clean readable edges. Single bracer, no mirrored mate.",
+      "target_formats": [
+        "glb"
+      ]
+    },
+    "output": {
+      "seed": 403470529,
+      "model_urls": {
+        "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22962-93cf-7730-8d5c-e828ac2c1750/output/model.glb?Expires=4949510400&Signature=PnNM7r7jiL1ABgFwYe5GvaIqRcCcoI6mTH0zYb1-lWujK3qYfGzFTdAb7BL3nuu-Ui076jddhXh3R-DNXFt1eap~mVpzelSpq25RXQGGSjaBlURv4hxes28U9vQ7jhJBOCYL3OpZkVhGs2stXVN5ncSJpAyrqbGvTyLPzpk4lJYoER7x-6c5J6l9HVpQmFMS5bxtIt0NGUl9HGSOKJgJZBVTWI8TQIjMe4B734shDJdwy83mAFxA0YOOd49mG6CCtHsqt6w3ycQEg0c6rLGRxOzv9xw8~pkAzwcizJuybEM6B-DDoif-VhYSmzNhqD0kvUrFqNMQ7WtSermMqwc9aQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      },
+      "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22962-93cf-7730-8d5c-e828ac2c1750/output/preview.png?Expires=4949510400&Signature=fNGI90ZEWAWw0DgQXmvBVW8wdLEIyxel8XvwjeMs9EhbovtIonQS78wgdbgr~c5DUVjCgUgFlILUPQ0pXlaiFe41zZM7Si3zxiMI4ZJwR31oQ9WOLInCz~FDJx~H8AaP59cDJTCFqbKsICy2C0qkUS3yGSDDzzEAlPo6Fb~9S3W0RgNsAE4rikUG7Bidy8JpKCW5eIjZ9K~vHF6nK1HexbMCsNnpOk4eCw-Jmq31BtwKVLC7k1~0Q5MGX~sdvHpmmJYBEEawEVNJLVLFH6wTq~uZzAfJ0lvWoTguwlW9HBhmKRAnNjnxvCsZnOXsgNmYY8dXif1EP97TTMYz83L1lA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "alpha_thumbnail_url": null,
+      "texture_urls": []
+    }
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\preview\\model.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\preview\\thumbnail.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-29T22:18:13.026Z"
+}

@@ -1,0 +1,47 @@
+{
+  "status": "STAGED_FIT_REVIEW_REQUIRED",
+  "source": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\preview\\model.glb",
+  "source_sha256_before": "bfa285ccb259e576b1e614a9b6358d7ed870a9231f1945e1465d0de481bb424b",
+  "source_sha256_after": "bfa285ccb259e576b1e614a9b6358d7ed870a9231f1945e1465d0de481bb424b",
+  "source_preserved": true,
+  "target_forearm_box_blender_xyz": [
+    0.59,
+    0.62,
+    0.66
+  ],
+  "target_clearance_each_side": 0.03,
+  "target_bracer_height": 0.5,
+  "fitted_bbox_min": [
+    -0.3800030052661896,
+    -0.4120646119117737,
+    -0.25
+  ],
+  "fitted_bbox_max": [
+    0.3835524320602417,
+    0.4109402298927307,
+    0.25
+  ],
+  "fitted_dimensions": [
+    0.7635554373264313,
+    0.8230048418045044,
+    0.5
+  ],
+  "source_triangles": 582986,
+  "fitted_triangles": 582986,
+  "triangle_count_preserved": true,
+  "candidate_files": {
+    "blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\fitted\\Bracer.blend",
+    "review": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\fitted\\Review.png"
+  },
+  "known_limitations": [
+    "This is a proportional/squircle fit of a single connected Meshy mesh, not new armor authoring.",
+    "The source lacks separate material/PBR maps and does not prove three independently readable plates.",
+    "Use the rendered box only to review silhouette and joint clearance; it is not a Roblox import or production asset."
+  ],
+  "decision": "REJECTED_STAGED_FIT",
+  "rejection_reasons": [
+    "The transformed source reads as a dense stack of horizontal tube strips around the arm box, not one short clean bracer.",
+    "The single connected source cannot become three separately readable armor plates through a proportional/squircle fit.",
+    "No texture/PBR separation exists in the submitted preview, so the required charcoal steel, leather and copper hierarchy cannot be evaluated."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "status": "STAGED_LOD_CANDIDATE_REVIEW_REQUIRED",
+  "production_changed": false,
+  "source_blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\coastal_cliff_01\\coastal_cliff_01_1k.blend",
+  "source_sha256_before": "81e79b132cd5d762afe964ecfba06d95ff40a686d5fef97cf15b4141938359bd",
+  "source_sha256_after": "81e79b132cd5d762afe964ecfba06d95ff40a686d5fef97cf15b4141938359bd",
+  "source_preserved": true,
+  "source_object": "coastal_cliff_01_LOD3",
+  "source_triangles": 57726,
+  "candidate_object": "CoastalCliff_LOD15K_Staged",
+  "candidate_triangles": 14141,
+  "triangle_budget": 15000,
+  "uv_layers_before": 1,
+  "uv_layers_after": 1,
+  "uv_preserved": true,
+  "orientation": "X cliff-face width; Y depth; Z up",
+  "bounds_xyz": [
+    91.96238,
+    10.94602,
+    10.26642
+  ],
+  "material": "CoastalCliff_1K_PBR_Staged",
+  "pbr_textures": {
+    "coastal_cliff_01_diff_1k.jpg": {
+      "path": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\coastal_cliff_01\\coastal_cliff_01_diff_1k.jpg",
+      "exists": true
+    },
+    "coastal_cliff_01_nor_gl_1k.jpg": {
+      "path": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\coastal_cliff_01\\coastal_cliff_01_nor_gl_1k.jpg",
+      "exists": true
+    },
+    "coastal_cliff_01_rough_1k.jpg": {
+      "path": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\coastal_cliff_01\\coastal_cliff_01_rough_1k.jpg",
+      "exists": true
+    }
+  },
+  "files": {
+    "blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\coastal_cliff_01\\lod_candidate\\CoastalCliff_LOD.blend",
+    "glb": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\coastal_cliff_01\\lod_candidate\\CoastalCliff_LOD.glb",
+    "review": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\coastal_cliff_01\\lod_candidate\\Review.png"
+  },
+  "license": "CC0; see ../SOURCES.md",
+  "next_gate": "Visual, texture-link, silhouette and Roblox import review before any composition or production use."
+}

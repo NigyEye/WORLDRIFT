@@ -1,0 +1,41 @@
+{
+  "resource": "rigging",
+  "task": {
+    "id": "01a221d4-4bf2-72ad-bc41-ab942aa6f586",
+    "type": "rig",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795863895040,
+    "started_at": 1795863895048,
+    "finished_at": 1795863910454,
+    "expires_at": 1796123110454,
+    "task_error": null,
+    "result": {
+      "rigged_character_fbx_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d4-4bf2-72ad-bc41-ab942aa6f586/output/Character_output.fbx?Expires=1796123110&Signature=Rp298hCWGuotn5bXLhRSWgcqABZRDwxmy2U15dMPCvpPUhF8ifGrxKAvh3bkukP9qSgD123czQa4Ey8-Uq~LUFU23YFywhONQkPnyZtyDQLs~1iWwoIRcz7Z5rFjXPxvOomKXKnxpslqyujsvB4ZB6ZsH1o7iHlsLsNdD4kRJ8MexPAHI6AgY6CpcO1PnLwSkyRWyBp2gnBAe4iCpEmnXKmZveSi-snwmaDlITp~nESAsug7GVfL0jzr4KRQt~tveFFYr3sg3zqPdYE4E2V26qFcF2Z1B9tJ4yPFFuLkNqVFlgCRHeu2KNdoJb1klBEH-WMvR8Kc7aLOn-zj9JykfQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "rigged_character_glb_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d4-4bf2-72ad-bc41-ab942aa6f586/output/Character_output.glb?Expires=1796123110&Signature=hMWIUqcF3kF14hN9zXye26sActUlkJfxqw3xHhN71hltETdmV6sm~TTw3mbqMHK91rg6vivYUMMOKmMscxSoMMgc6kqaTY98Pf-Jl905on9XlmMNe9eS-wNh~rG6YT82mAaZ4EgZN38Q1m2iFBsLwR02i8YHFMPucBLbbodJQEGWVquMtFpQCLteWdbWphdEojzyGlUh5eWQNApAoTecRtd2Q7Gq3qiMg-E37zX4VKF~kO6O97xxbfZIxr62oDMO2BLYDa-X7yusWb0ZivIP7Zl3KmvF91-Y4IEdbOS8xICCOnWLOvVC4JpbLsv~Vpd39M011GnStEhQwK1j-y4QTA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "basic_animations": {
+        "walking_glb_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d4-4bf2-72ad-bc41-ab942aa6f586/output/Animation_Walking_withSkin.glb?Expires=1796123110&Signature=SrXvkWZovOPnvXPmBNkb96W7z~CvTuJFRAuFvYGKWT5OwXaMibi-KJai7mToeNMVDKnB8iH9bVLg4KJKEY6~CoCLa3CF7GqYIoIFGU6snYmp2B4RWODjnqy06Pz4ujBFPKglFFa7TSRnp~sHRu56SczrVWAquxjc8o61fQSgFAMDzmxyQKq9YEEbqA8uKz~zSZH4iN944KkjoxI8gYOjlmkkOdLHet8jF9RDqMUp7Ui~ym~XPrWgkEiWuEIQSHXn2q-NJmkUYvuNadrX33MtpPEoruTw9tD3jWSCizrk25UPbdEeRWFoOG0pXoXAwXm8DaIWaTrIUUVlgxQXn8qqHQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "walking_fbx_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d4-4bf2-72ad-bc41-ab942aa6f586/output/Animation_Walking_withSkin.fbx?Expires=1796123110&Signature=baHKYHW81Dx6xfzCzUaqylqJSI94jnstI~xTwUnDll29X-4Jybt3UCTPAz-H1CO~z9ddCgPqENWymD89ElckvRg8yfjYw3PCIkbxqi2tVPVAXIAMVcVSp0ikhLgbSJSo0oeeEM7VDEEWykzphLb8leYB6gnpnhWK-XJ~ED9CpqnCghZ5MDaiBUBF8jjeR2Qpe6k9gP4pbfM-Y19PoaWrp36gbt~q-7~GiwoJFEGjAOUZOV5~Au-wqFjnQZR7QMRB1rM-waeG71T~Z4PHgdj6k8M4IBNC0ZdSRv71esKaVgrlOjaolDkbV99QHbzwszAPv--3Wx~I4DFhGwWKUk12lA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "walking_armature_glb_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d4-4bf2-72ad-bc41-ab942aa6f586/output/Animation_Walking_withSkin_armature.glb?Expires=1796123110&Signature=fqMZilolOPJHoOzqG~~kjbYFqg5lDLbbWZisUil9DzC6XnV0c3WM1x1YNf8myD4G2Llqf5T5OyLA8rHvITdJ5cUpMuZ-8iE1Qf5gqquDPibR42MmWCNAIUlX9I0sy-~8s79EKV~AeeLF7CNki4SxNh443VfBd0y1M5jF8tW5mip6gHTeQEQ8g2iEd9kcBx~qiyNTyV~afZ9ynEY~y1AaMcu664DZu0hgZyGW7DnN82TJGN9zk~1nbrF0UvkFcWSkdslFX58Chs4FvjHVlU87rw1RU95itaMYiACbPfIQScWntpFTT-YFd3FWFVaLNQIY0m6c3~eCBBdYniAes8dkKw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "running_glb_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d4-4bf2-72ad-bc41-ab942aa6f586/output/Animation_Running_withSkin.glb?Expires=1796123110&Signature=d2l1Q3cYN5TcVHdLNGqJYXlG~hy9jQrXlx68TXFe-C9Sx-RHMdU2kfzKuhHBY3nPeQ-43CSoDJHZebK330-ESgG1HtsuXgmx1pbY3CSYE6oL4hrahXj8PaZtVzPOtYizDHirtetIItePlASfKjsyIGzXtIlO1eXqC0jLl~45DcXR2iklA2zNvW8MkGYpJ~jO40tN4EwxtGgMxT4HqJHsHx4BH0~A6k0YMhhvAloxTozn2w9emFvj~ABDxWBAucE5Cgje~5YtoYwjc3Ow-NbXDt7xUloGZbERQpj-oF8e-1VKKVkOwzNDbUerjMOI1BED~QJQN3NdgixrzvB1j7NSgw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "running_fbx_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d4-4bf2-72ad-bc41-ab942aa6f586/output/Animation_Running_withSkin.fbx?Expires=1796123110&Signature=BeJI3bKQHFTqaMUv~Rh~7Phl-maXgnWFD0DaP1T7UWdfu1jZh~Tmx9~Hn7RenHTp0bZOI0i8cI12~cDhohSKw0QJc~ss2IaF7YJAI5sCyvshIrLp~a7hTpCCd9cDGz52pvKRRjQuyUwEvk9MnKVDaSO1SBEyQVKHl5L~gc4fz-x2ecGPXKnAix3DIfELB7H4uHUj4fNKZcxSkGkDTu9MndiSsDZsx4huJx2AAxOjhNGn68iorBf69u5rQRZpFWR50~FABNrMdWhulmXeHMv~rh2BFI5Z8Ui1aahm7-Fng9edMCCLDdxXZFmgFiLUhC4-5NVDdshtPUnmJGZ2XnorhA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "running_armature_glb_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d4-4bf2-72ad-bc41-ab942aa6f586/output/Animation_Running_withSkin_armature.glb?Expires=1796123110&Signature=CE4howxX4H3CgJPvaHNLudYR4qPOAbCsxWzLouiKOXORDIdxaj0h2cYmlP1s6gwk0N6-4lfxh-uQwLdsYC9E-49-W91qT-wsMmqClZ~rR8r36Pt-H~WCLBp-CBchL2MmuFfXL08JAE4GYA~MlewjgezJcH3y1jltNOJr-CMfwUppXm0OOo5RMCZayz5MSbe0LbLX~fVLo5lPA1A4iPqvkweLQ-IaJfetILOso85we~724LXNphE1iGK3kNWbepmS7yitaC8NcPMpw6Sdp~1Dj5eTET90nm4EvPl9PYiqS-fKc6zIIMAyvKDFR1IEhyNzuCCGeySs78h8IkYLeLcLXw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      }
+    },
+    "consumed_credits": 5
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\void_binder\\rigged\\rigged_character.fbx",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\void_binder\\rigged\\rigged_character.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\void_binder\\rigged\\walking_glb.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\void_binder\\rigged\\walking_fbx.fbx",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\void_binder\\rigged\\walking_armature_glb.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\void_binder\\rigged\\running_glb.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\void_binder\\rigged\\running_fbx.fbx",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\void_binder\\rigged\\running_armature_glb.glb"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T11:25:29.654Z"
+}

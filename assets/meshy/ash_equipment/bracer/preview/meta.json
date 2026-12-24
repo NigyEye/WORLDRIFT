@@ -1,0 +1,50 @@
+{
+  "resource": "text-to-3d",
+  "task": {
+    "id": "01a22430-36aa-737e-83fb-b6b5ae15c3f9",
+    "type": "text-to-3d-preview",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795903473087,
+    "started_at": 1795903473119,
+    "finished_at": 1795903503337,
+    "expires_at": 0,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22430-36aa-737e-83fb-b6b5ae15c3f9/output/model.glb?Expires=4949424000&Signature=p4kRpSaECw41L5SIZQZKClXj5rrvAzgH~ZSRQleNmZchxd9ltXFuhHmRhsJEZT2nPb3M-XPzocco4zyblt4xXRZFNGTrooa3hnbEGyPJur7yDcl6VXJiiT5fIOAx4a~u5CBF14vBB9lcCbGQTU6j5qI9--kH5-ebjPpuMZFh5Jn~pZj5JsPRkxTLq3IzZncIIuH-MgrFVi0s~q3a~eNgXjfqboJ8Ej2ntZP4r~j~J4ftH564XB0xmX7XAQgsQhnIvViy1d7OFM6WfdY1PP6HZkjR~hm5aTE5NnR3QMM4n6VYacdSFKYICivPpxVhBtmo3BCUjCRNl8rMZ7hDHqe6pA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [],
+    "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22430-36aa-737e-83fb-b6b5ae15c3f9/output/preview.png?Expires=4949424000&Signature=j5YRmRVHFDp2aCl1wKRCvNoaFlaaz1GGZAumrfEd5fJd5QcKGbsjWSFt-BwAY3f7ekDcyxs8sRLHtdT8GhQGPoM5cqhnIxLpajf7fCxaVx4gd01qUvfgqsCW5~a8pWH2kdYdygWxGg86dmQkOmCBx9~NFV1vzFdqXTg~sqVqINpNDWldhqkv2pk6RnyhxLY~B4K7xsQSaZlD82mXfJusq9MgWXTmjGEE8wJturwpF9R3BursmQWz823KrqlxwI~Cy867sWQfhddfyIKYpAPqCEu~ozogdEw7e9W5oXcOIEvvZNsqmo6v1Awx3eFYxfvMuOcreVfu0AyxxjfGnhmmdw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 20,
+    "prompt": "One isolated squared archer forearm bracer. Hollow open-ended rectangular cuff with flat inner face, thick dark smoke-brown leather, three overlapping blackened metal plates, fine copper rivets, embossed narrow ember motif, two buckled leather straps. Designed for a block shaped Roblox forearm, square cross section, no hand, no fingers, no body, no mannequin, no scenery, no base. Original rugged ashland hunter equipment, realistic detailed leather grain and metal wear.",
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "mode": "preview",
+    "model_type": "standard",
+    "seed": 105033298,
+    "input": {
+      "mode": "preview",
+      "prompt": "One isolated squared archer forearm bracer. Hollow open-ended rectangular cuff with flat inner face, thick dark smoke-brown leather, three overlapping blackened metal plates, fine copper rivets, embossed narrow ember motif, two buckled leather straps. Designed for a block shaped Roblox forearm, square cross section, no hand, no fingers, no body, no mannequin, no scenery, no base. Original rugged ashland hunter equipment, realistic detailed leather grain and metal wear.",
+      "target_formats": [
+        "glb"
+      ]
+    },
+    "output": {
+      "seed": 105033298,
+      "model_urls": {
+        "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22430-36aa-737e-83fb-b6b5ae15c3f9/output/model.glb?Expires=4949424000&Signature=p4kRpSaECw41L5SIZQZKClXj5rrvAzgH~ZSRQleNmZchxd9ltXFuhHmRhsJEZT2nPb3M-XPzocco4zyblt4xXRZFNGTrooa3hnbEGyPJur7yDcl6VXJiiT5fIOAx4a~u5CBF14vBB9lcCbGQTU6j5qI9--kH5-ebjPpuMZFh5Jn~pZj5JsPRkxTLq3IzZncIIuH-MgrFVi0s~q3a~eNgXjfqboJ8Ej2ntZP4r~j~J4ftH564XB0xmX7XAQgsQhnIvViy1d7OFM6WfdY1PP6HZkjR~hm5aTE5NnR3QMM4n6VYacdSFKYICivPpxVhBtmo3BCUjCRNl8rMZ7hDHqe6pA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      },
+      "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22430-36aa-737e-83fb-b6b5ae15c3f9/output/preview.png?Expires=4949424000&Signature=j5YRmRVHFDp2aCl1wKRCvNoaFlaaz1GGZAumrfEd5fJd5QcKGbsjWSFt-BwAY3f7ekDcyxs8sRLHtdT8GhQGPoM5cqhnIxLpajf7fCxaVx4gd01qUvfgqsCW5~a8pWH2kdYdygWxGg86dmQkOmCBx9~NFV1vzFdqXTg~sqVqINpNDWldhqkv2pk6RnyhxLY~B4K7xsQSaZlD82mXfJusq9MgWXTmjGEE8wJturwpF9R3BursmQWz823KrqlxwI~Cy867sWQfhddfyIKYpAPqCEu~ozogdEw7e9W5oXcOIEvvZNsqmo6v1Awx3eFYxfvMuOcreVfu0AyxxjfGnhmmdw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "alpha_thumbnail_url": null,
+      "texture_urls": []
+    }
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer\\preview\\model.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer\\preview\\thumbnail.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T22:05:40.667Z"
+}

@@ -1,0 +1,94 @@
+{
+  "objects": 729,
+  "layers": 7,
+  "triangles": 40550,
+  "encoded": 417476,
+  "entries": [
+    {
+      "layer": "Jambs",
+      "file": "TideGateShard01Data",
+      "objects": 309,
+      "vertices": 5056,
+      "triangles": 8876,
+      "chars": 85916
+    },
+    {
+      "layer": "Engraving",
+      "file": "TideGateShard02Data",
+      "objects": 159,
+      "vertices": 4113,
+      "triangles": 7590,
+      "chars": 73060
+    },
+    {
+      "layer": "Current",
+      "file": "TideGateShard03Data",
+      "objects": 57,
+      "vertices": 6257,
+      "triangles": 12214,
+      "chars": 131164
+    },
+    {
+      "layer": "Current",
+      "file": "TideGateShard04Data",
+      "objects": 3,
+      "vertices": 240,
+      "triangles": 468,
+      "chars": 5512
+    },
+    {
+      "layer": "Rotor",
+      "file": "TideGateShard05Data",
+      "objects": 86,
+      "vertices": 2628,
+      "triangles": 4912,
+      "chars": 51688
+    },
+    {
+      "layer": "Astrolabe",
+      "file": "TideGateShard06Data",
+      "objects": 86,
+      "vertices": 2628,
+      "triangles": 4912,
+      "chars": 52148
+    },
+    {
+      "layer": "Iris",
+      "file": "TideGateShard07Data",
+      "objects": 29,
+      "vertices": 847,
+      "triangles": 1578,
+      "chars": 17988
+    }
+  ],
+  "counts": {
+    "Vault stone": 49,
+    "Chisel sign": 60,
+    "Vein of bronze": 24,
+    "Stone notch": 147,
+    "Cast stud": 14,
+    "Cladding seam": 16,
+    "Gothic finial": 7,
+    "Scored wing": 16,
+    "High split": 2,
+    "Inlay": 2,
+    "Buttress": 10,
+    "Cap moulding": 10,
+    "Eroded spire": 6,
+    "Spire crest": 6,
+    "Worn stair": 25,
+    "Step boss": 10,
+    "Rock chip": 62,
+    "Undertow": 1,
+    "Spun silver": 59,
+    "Moving collar": 12,
+    "Luminous edge": 12,
+    "Orbit garnet": 12,
+    "Tooth": 72,
+    "Ice in orbit": 64,
+    "Cracked core": 6,
+    "Broken mirror": 22,
+    "World scar": 1,
+    "Crest glass": 2
+  }
+}

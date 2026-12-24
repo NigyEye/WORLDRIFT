@@ -1,0 +1,31 @@
+{
+  "bones": 24,
+  "meshes": 1,
+  "weightedVertices": 23198,
+  "clips": [
+    {
+      "name": "AttackPhysical",
+      "range": [
+        0.0,
+        67.19999694824219
+      ],
+      "frame": 37
+    },
+    {
+      "name": "AttackMagical",
+      "range": [
+        0.0,
+        64.0
+      ],
+      "frame": 35
+    },
+    {
+      "name": "CounterMagical",
+      "range": [
+        0.0,
+        80.0
+      ],
+      "frame": 44
+    }
+  ]
+}

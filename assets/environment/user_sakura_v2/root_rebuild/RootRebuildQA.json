@@ -1,0 +1,48 @@
+{
+  "verdict": "REJECT",
+  "blend": "SakuraRootRebuild.blend",
+  "review": "Review.png",
+  "trunk": {
+    "vertices": 25567,
+    "faces": 28285,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "uv_layer": true,
+    "uv_loops": 107684,
+    "uv_nonfinite": 0,
+    "material_slots": [
+      "sakura"
+    ],
+    "bbox_min": [
+      -1.7238671779632568,
+      -1.7409025430679321,
+      -0.2729836106300354
+    ],
+    "bbox_max": [
+      1.9483692646026611,
+      1.7966113090515137,
+      2.3539159297943115
+    ]
+  },
+  "source_trunk": {
+    "vertices": 10884,
+    "faces": 17692,
+    "bbox_min": [
+      -1.5862683057785034,
+      -1.4577586650848389,
+      -0.24629275500774384
+    ],
+    "bbox_max": [
+      1.5426750183105469,
+      1.6234283447265625,
+      2.3539159297943115
+    ]
+  },
+  "reasons": [
+    "Visible broad flat stump cap",
+    "Roots appear dark and untextured",
+    "Vertical strip/panel visible at left of trunk"
+  ],
+  "notes": "Read-only audit; no production files modified.",
+  "top_preservation": "UNVERIFIED pending exact source-to-candidate cut comparison"
+}

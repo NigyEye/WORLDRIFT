@@ -1,0 +1,30 @@
+{
+  "master_sha256": "5b804fb07ee76a40586274f3451bc2074d8cc734b0d20328fd38563f9618b356",
+  "upload_source_sha256": "edf4b56608b4c82c08b2528cf02fa8029add7441fac0ffb77bde0f2e1c5f2b72",
+  "candidate_sha256": "47b8bc80488ed278b176d329cd715d64e0443dd4c4ad029c102edb375879d435",
+  "exact_geometry_accessors": 6,
+  "changed_track": "AttackPhysical / Hips / local translation Y only",
+  "key_count": 85,
+  "world_units_per_key_unit": 0.010000000560233351,
+  "maximum_pelvis_lowering_over_height": 0.02242316606874982,
+  "baseline_contact": "Minimum of weighted shoe vertex heights against the Blender REST floor",
+  "attack_samples": 85,
+  "other_clip_samples": 459,
+  "maximum_other_clip_foot_delta_change_of_height": 0.0,
+  "maximum_relative_foot_height_difference_change": 6.133007288654235e-08,
+  "before": {
+    "closest_foot_height_range": [
+      0.00734596705099283,
+      0.023513014711048035
+    ],
+    "both_feet_above_1_percent_count": 72
+  },
+  "after": {
+    "closest_foot_height_range": [
+      0.0004999471971317037,
+      0.0019566504221259677
+    ],
+    "both_feet_above_1_percent_count": 0
+  },
+  "lowering_max_world_per_frame": 0.011920452117919922
+}

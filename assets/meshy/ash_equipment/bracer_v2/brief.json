@@ -1,0 +1,12 @@
+{
+  "target": "R15 right lower arm rigid armor",
+  "prompt": "One isolated right forearm armor bracer for a block-proportioned R15 archer. Rectangular cuff with an open inner channel, three clearly overlapping charcoal steel plates over dark brown leather, two attached leather straps with small copper buckles. Short enough to leave elbow and wrist joints clear. Layered construction with real plate thickness and rounded bevels; restrained shallow ember etching. Original ashland hunter design. No hand, body, mannequin, circular bracelet, beads, ornamental balls, spikes, floating fragments, scenery, text or logos. Full object visible, neutral studio view. Realistic leather grain, worn metal, clean readable edges. Single bracer, no mirrored mate.",
+  "review": {
+    "decision": "APPROVED",
+    "reviewer": "Codex primary implementation review",
+    "notes": [
+      "690-character exact prompt checked against the designated reviewer criteria: one square cuff, three overlapping plates, two attached straps, no body or beads, elbow/wrist clear.",
+      "Preview geometry still requires separate quality and fit review; approval is not acceptance of generated output."
+    ]
+  }
+}

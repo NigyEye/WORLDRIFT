@@ -1,0 +1,53 @@
+{
+  "source_sha256": "58d3786009303dfdbef8667e4fe19ea8ab2076d7904651ea178f15f04635c1ff",
+  "bone_count": 24,
+  "world_rest_height": 3.7999980253390517,
+  "sample_rate_hz": 60,
+  "frames": [
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.3,
+      "file": "CounterPhysical_5.300_00.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.5,
+      "file": "CounterPhysical_5.500_01.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.567,
+      "file": "CounterPhysical_5.567_02.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.633,
+      "file": "CounterPhysical_5.633_03.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.7,
+      "file": "CounterPhysical_5.700_04.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.767,
+      "file": "CounterPhysical_5.767_05.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 5.833,
+      "file": "CounterPhysical_5.833_06.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 6.067,
+      "file": "CounterPhysical_6.067_07.jpg"
+    },
+    {
+      "clip": "CounterPhysical",
+      "seconds": 6.4,
+      "file": "CounterPhysical_6.400_08.jpg"
+    }
+  ]
+}

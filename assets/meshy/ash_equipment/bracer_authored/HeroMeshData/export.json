@@ -1,0 +1,30 @@
+{
+  "triangles": 2196,
+  "objects": [
+    "Armor_Plate_Lower",
+    "Armor_Rivet_Lower_L",
+    "Armor_Rivet_Lower_R",
+    "Armor_Plate_Middle",
+    "Armor_Rivet_Middle_L",
+    "Armor_Rivet_Middle_R",
+    "Armor_Plate_Upper",
+    "Armor_Rivet_Upper_L",
+    "Armor_Rivet_Upper_R",
+    "Armor_BackStrap_1",
+    "Armor_StrapFront_1",
+    "Armor_StrapSide_1_-1",
+    "Armor_StrapSide_1_1",
+    "Armor_Buckle_1",
+    "Armor_BackStrap_2",
+    "Armor_StrapFront_2",
+    "Armor_StrapSide_2_-1",
+    "Armor_StrapSide_2_1",
+    "Armor_Buckle_2"
+  ],
+  "bounds_size": [
+    0.7059999704360962,
+    0.5,
+    0.7890000343322754
+  ],
+  "status": "staged_not_installed"
+}

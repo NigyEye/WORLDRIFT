@@ -1,0 +1,30 @@
+{
+  "resource": "animate",
+  "task": {
+    "id": "01a221d3-da08-743e-b442-3906fa7d6b80",
+    "type": "animate",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795863862119,
+    "started_at": 1795863862140,
+    "finished_at": 1795863867981,
+    "expires_at": 1796123067981,
+    "task_error": null,
+    "result": {
+      "animation_glb_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d3-da08-743e-b442-3906fa7d6b80/output/Animation_01a221d3-bad3-733b-891a-d42495885cba_withSkin.glb?Expires=1796123067&Signature=geryJP4MhD-eonXgLjh7hwWQIoQugvHYbdBghFuljH6kWBKTnLJDX4f8PtZCyK15pAkMCQfoCKxs3O1KFox8hz8MCwtlkXbVZfhakVKmRNnLt6ah1KMTqTiEp1evDcpHk~zSqAjvrLrYkT8wmLGyDIGAEZJT5O9d5XiRk0GC-p2NHZB2Jr5nHhtwH1W4NfefdPGa0H5geWbjhurp0z6I9qQpgk5E6D8gM3C0KfkWyOIo~l9XxpQJ4J5s0uQ4~DUTJXKKih3GO5sd45xEhBQwHSd8oP133MCYQWbPXFGaWqojehNjRt4nifZDMU9MPeddMkDvEhgCq3nRPmiIw7HIWw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "animation_fbx_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d3-da08-743e-b442-3906fa7d6b80/output/Animation_01a221d3-bad3-733b-891a-d42495885cba_withSkin.fbx?Expires=1796123067&Signature=K2qYb9F8rN5mINUsvrT4MsPo5DcufmM1bYtizueEZFer~qLPy4OpzvAV7fFeoM89~b1klm1CYZpuE~thZBOeK765wL2flCt50mNL9IhyLu-qSOR-0Op-lbA-JVRzVPkMr9c6ap7LvtQXVLEJlqsDdjQrOZiBCXJzwki~Zr8IcexutnXg0YSF3AG3Sam7s6vbCDDam9M1AEkMVAISCCtXSsyCOZ~FCOufzd2CxRxiAS8MP48m-hdQIv53Ed~W3LF5~iySoj476MLkPmKOY0gsCLSU0iJlL2bad5zmMRETk3CuodalzNVcq2U0Lyu1NB5gnI~T4N~FKRRYQQ4nMmmecQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "processed_usdz_url": "",
+      "processed_armature_fbx_url": "",
+      "processed_animation_fps_fbx_url": ""
+    },
+    "consumed_credits": 3
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_duelist\\animations\\ultimate\\animation_glb.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\storm_duelist\\animations\\ultimate\\animation_fbx.fbx"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T11:04:34.811Z"
+}

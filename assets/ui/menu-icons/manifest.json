@@ -1,0 +1,166 @@
+{
+  "scope": "CombatCore",
+  "origin": "Original project SVG sources from tools/art/relic_signs.py",
+  "license": "project artwork, no third-party assets",
+  "frames": [
+    384,
+    256
+  ],
+  "tile": 64,
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "states": [
+    "",
+    "-veil",
+    "-eclipse",
+    "-etch"
+  ],
+  "bounds": {
+    "heroes.svg": [
+      5,
+      4,
+      60,
+      60
+    ],
+    "resonance.svg": [
+      4,
+      3,
+      60,
+      60
+    ],
+    "portal.svg": [
+      3,
+      3,
+      61,
+      59
+    ],
+    "quests.svg": [
+      4,
+      6,
+      57,
+      60
+    ],
+    "release.svg": [
+      3,
+      4,
+      59,
+      57
+    ],
+    "weekend.svg": [
+      6,
+      5,
+      58,
+      58
+    ],
+    "heroes-veil.svg": [
+      5,
+      4,
+      60,
+      60
+    ],
+    "resonance-veil.svg": [
+      4,
+      3,
+      60,
+      60
+    ],
+    "portal-veil.svg": [
+      3,
+      3,
+      61,
+      59
+    ],
+    "quests-veil.svg": [
+      4,
+      6,
+      57,
+      60
+    ],
+    "release-veil.svg": [
+      3,
+      4,
+      59,
+      57
+    ],
+    "weekend-veil.svg": [
+      6,
+      5,
+      58,
+      58
+    ],
+    "heroes-eclipse.svg": [
+      5,
+      4,
+      60,
+      60
+    ],
+    "resonance-eclipse.svg": [
+      4,
+      3,
+      60,
+      60
+    ],
+    "portal-eclipse.svg": [
+      3,
+      3,
+      61,
+      59
+    ],
+    "quests-eclipse.svg": [
+      4,
+      6,
+      57,
+      60
+    ],
+    "release-eclipse.svg": [
+      3,
+      4,
+      59,
+      57
+    ],
+    "weekend-eclipse.svg": [
+      6,
+      5,
+      58,
+      58
+    ],
+    "heroes-etch.svg": [
+      5,
+      4,
+      60,
+      60
+    ],
+    "resonance-etch.svg": [
+      4,
+      3,
+      60,
+      60
+    ],
+    "portal-etch.svg": [
+      3,
+      3,
+      61,
+      59
+    ],
+    "quests-etch.svg": [
+      4,
+      6,
+      57,
+      60
+    ],
+    "release-etch.svg": [
+      3,
+      4,
+      59,
+      57
+    ],
+    "weekend-etch.svg": [
+      6,
+      5,
+      58,
+      58
+    ]
+  }
+}

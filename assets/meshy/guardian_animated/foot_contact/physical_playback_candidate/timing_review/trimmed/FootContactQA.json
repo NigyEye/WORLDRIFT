@@ -1,0 +1,287 @@
+{
+  "source": "assets\\meshy\\guardian_animated\\foot_contact\\physical_playback_candidate\\timing_review\\GuardianCounterTrimmed.glb",
+  "source_sha256": "b5c9368b41f47c7f16c34998061c0ce3bc669958ab9e7af7122f0e3e28127f6a",
+  "source_preserved": true,
+  "status": "GEOMETRIC_SAMPLING_ONLY_NOT_ART_OR_RUNTIME_APPROVAL",
+  "runtime_ready": false,
+  "scope": "World-Z minima of vertices weighted >=0.5 to each Foot+ToeBase pair, relative to evaluated REST body floor. Not physics contacts or combat timing markers.",
+  "world_vertical_axis": "Z",
+  "planar_axes": [
+    "X",
+    "Y"
+  ],
+  "sample_rate_hz": 120,
+  "scene_fps": 24,
+  "scene_fps_base": 1.0,
+  "effective_fps": 24.0,
+  "bone_count": 24,
+  "vertex_count": 23198,
+  "rest_world_bounds": [
+    [
+      -1.3092590039389052,
+      -0.34936885052839983,
+      9.741970061969676e-07
+    ],
+    [
+      1.3092590039389052,
+      0.3493705289951592,
+      3.799998999536058
+    ]
+  ],
+  "rest_world_height": 3.7999980253390517,
+  "rest_world_floor_z": 9.741970061969676e-07,
+  "rest_foot_min_world_z": {
+    "left": 0.00013513214584144617,
+    "right": 9.741970061969676e-07
+  },
+  "foot_weight_sum_threshold": 0.5,
+  "selected_foot_vertices": {
+    "left": 663,
+    "right": 656
+  },
+  "clips": [
+    {
+      "clip": "AttackPhysical",
+      "frame_range": [
+        0.0,
+        67.19999694824219
+      ],
+      "duration_seconds": 2.7999998728434243,
+      "samples": 337,
+      "includes_start_and_end": true,
+      "hips_world_range_xyz": [
+        1.5497210625881053e-08,
+        1.5273690223693848e-07,
+        0.6440287828445435
+      ],
+      "hips_planar_range_xy": [
+        1.5497210625881053e-08,
+        1.5273690223693848e-07
+      ],
+      "hips_planar_range_xy_over_height": [
+        4.078215441835217e-09,
+        4.0193942527986093e-08
+      ],
+      "left": {
+        "signed_floor_delta_range": [
+          0.0018830817925858181,
+          0.032208175874231394
+        ],
+        "signed_floor_delta_range_over_height": [
+          0.0004955480976645512,
+          0.008475840160826833
+        ],
+        "maximum_lift": 0.032208175874231394,
+        "maximum_penetration": 0.0
+      },
+      "right": {
+        "signed_floor_delta_range": [
+          0.0011505362543215783,
+          0.19370160478639195
+        ],
+        "signed_floor_delta_range_over_height": [
+          0.00030277285584087184,
+          0.05097413301132152
+        ],
+        "maximum_lift": 0.19370160478639195,
+        "maximum_penetration": 0.0
+      }
+    },
+    {
+      "clip": "CounterPhysical",
+      "frame_range": [
+        0.0,
+        10.399999618530273
+      ],
+      "duration_seconds": 0.4333333174387614,
+      "samples": 53,
+      "includes_start_and_end": true,
+      "hips_world_range_xyz": [
+        2.5192292696374352e-09,
+        2.9802322387695312e-08,
+        0.07746076583862305
+      ],
+      "hips_planar_range_xy": [
+        2.5192292696374352e-09,
+        2.9802322387695312e-08
+      ],
+      "hips_planar_range_xy_over_height": [
+        6.629554154604223e-10,
+        7.842720493265578e-09
+      ],
+      "left": {
+        "signed_floor_delta_range": [
+          0.0019001179917747316,
+          0.12566796830657398
+        ],
+        "signed_floor_delta_range_over_height": [
+          0.0005000313103071139,
+          0.03307053516043903
+        ],
+        "maximum_lift": 0.12566796830657398,
+        "maximum_penetration": 0.0
+      },
+      "right": {
+        "signed_floor_delta_range": [
+          0.0019005368634065281,
+          0.07182747058574754
+        ],
+        "signed_floor_delta_range_over_height": [
+          0.0005001415397411829,
+          0.018901975765984454
+        ],
+        "maximum_lift": 0.07182747058574754,
+        "maximum_penetration": 0.0
+      }
+    },
+    {
+      "clip": "AttackMagical",
+      "frame_range": [
+        0.0,
+        64.0
+      ],
+      "duration_seconds": 2.6666666666666665,
+      "samples": 321,
+      "includes_start_and_end": true,
+      "hips_world_range_xyz": [
+        4.802558351002517e-11,
+        0.0,
+        0.0022182464599609375
+      ],
+      "hips_planar_range_xy": [
+        4.802558351002517e-11,
+        0.0
+      ],
+      "hips_planar_range_xy_over_height": [
+        1.2638318017478478e-11,
+        0.0
+      ],
+      "left": {
+        "signed_floor_delta_range": [
+          0.0006742324938296059,
+          0.01208612031660914
+        ],
+        "signed_floor_delta_range_over_height": [
+          0.00017742969584028876,
+          0.003180559630825273
+        ],
+        "maximum_lift": 0.01208612031660914,
+        "maximum_penetration": 0.0
+      },
+      "right": {
+        "signed_floor_delta_range": [
+          -0.005417805450098977,
+          0.007638564874027566
+        ],
+        "signed_floor_delta_range_over_height": [
+          -0.0014257390172237201,
+          0.0020101496956293867
+        ],
+        "maximum_lift": 0.007638564874027566,
+        "maximum_penetration": 0.005417805450098977
+      }
+    },
+    {
+      "clip": "CounterMagical",
+      "frame_range": [
+        0.0,
+        80.0
+      ],
+      "duration_seconds": 3.3333333333333335,
+      "samples": 401,
+      "includes_start_and_end": true,
+      "hips_world_range_xyz": [
+        2.682213562366087e-09,
+        2.2351741790771484e-08,
+        0.11785805225372314
+      ],
+      "hips_planar_range_xy": [
+        2.682213562366087e-09,
+        2.2351741790771484e-08
+      ],
+      "hips_planar_range_xy_over_height": [
+        7.058460410980789e-10,
+        5.882040369949184e-09
+      ],
+      "left": {
+        "signed_floor_delta_range": [
+          0.003754262285124467,
+          0.0718975561096937
+        ],
+        "signed_floor_delta_range_over_height": [
+          0.0009879642726365618,
+          0.018920419334501812
+        ],
+        "maximum_lift": 0.0718975561096937,
+        "maximum_penetration": 0.0
+      },
+      "right": {
+        "signed_floor_delta_range": [
+          -0.0018952850164909926,
+          0.07388464617605758
+        ],
+        "signed_floor_delta_range_over_height": [
+          -0.0004987594740452233,
+          0.019443338044752085
+        ],
+        "maximum_lift": 0.07388464617605758,
+        "maximum_penetration": 0.0018952850164909926
+      }
+    },
+    {
+      "clip": "CastCharge",
+      "frame_range": [
+        0.0,
+        64.0
+      ],
+      "duration_seconds": 2.6666666666666665,
+      "samples": 321,
+      "includes_start_and_end": true,
+      "hips_world_range_xyz": [
+        1.7075215907880192e-08,
+        1.6763806343078613e-07,
+        0.7211320400238037
+      ],
+      "hips_planar_range_xy": [
+        1.7075215907880192e-08,
+        1.6763806343078613e-07
+      ],
+      "hips_planar_range_xy_over_height": [
+        4.4934802055210726e-09,
+        4.411530277461888e-08
+      ],
+      "left": {
+        "signed_floor_delta_range": [
+          -0.018230488149972655,
+          0.00672062356268175
+        ],
+        "signed_floor_delta_range_over_height": [
+          -0.0047974993745808735,
+          0.0017685860671156819
+        ],
+        "maximum_lift": 0.00672062356268175,
+        "maximum_penetration": 0.018230488149972655
+      },
+      "right": {
+        "signed_floor_delta_range": [
+          -0.007887987575290765,
+          0.03117593312234044
+        ],
+        "signed_floor_delta_range_over_height": [
+          -0.0020757872827018025,
+          0.008204197190223222
+        ],
+        "maximum_lift": 0.03117593312234044,
+        "maximum_penetration": 0.007887987575290765
+      }
+    }
+  ],
+  "csv": "FootContactFrames.csv",
+  "total_samples": 1433,
+  "limitations": [
+    "120 Hz may miss between-sample extrema",
+    "weighted mask omits vertices below threshold",
+    "REST floor is the full body minimum, not an asserted physical ground plane",
+    "This audit does not modify the input or establish artistic acceptance"
+  ]
+}

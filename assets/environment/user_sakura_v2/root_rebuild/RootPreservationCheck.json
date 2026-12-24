@@ -1,0 +1,11 @@
+{
+  "source_blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\user_sakura_v2\\Sakura.blend",
+  "candidate_blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\user_sakura_v2\\root_rebuild\\SakuraRootRebuild.blend",
+  "cut_z": 0.4037072449922562,
+  "method": "For each source Trunk vertex at world Z >= cut, nearest candidate Trunk vertex Euclidean distance; no total-count/bbox inference.",
+  "source_vertices_checked": 3199,
+  "max_nearest_delta": 0.0,
+  "mean_nearest_delta": 0.0,
+  "exact_vertex_matches_epsilon_1e-7": 3199,
+  "top_preservation": "PASS"
+}

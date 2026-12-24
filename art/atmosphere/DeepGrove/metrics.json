@@ -1,0 +1,154 @@
+{
+  "objects": 2365,
+  "layers": 14,
+  "triangles": 87886,
+  "encoded": 1066548,
+  "entries": [
+    {
+      "layer": "Buttress",
+      "file": "DeepGroveShard01Data",
+      "objects": 66,
+      "vertices": 5564,
+      "triangles": 10864,
+      "chars": 114236
+    },
+    {
+      "layer": "Bark",
+      "file": "DeepGroveShard02Data",
+      "objects": 44,
+      "vertices": 5976,
+      "triangles": 11776,
+      "chars": 121340
+    },
+    {
+      "layer": "Moss",
+      "file": "DeepGroveShard03Data",
+      "objects": 164,
+      "vertices": 3776,
+      "triangles": 6720,
+      "chars": 79400
+    },
+    {
+      "layer": "Puddles",
+      "file": "DeepGroveShard04Data",
+      "objects": 4,
+      "vertices": 100,
+      "triangles": 96,
+      "chars": 1660
+    },
+    {
+      "layer": "Shale",
+      "file": "DeepGroveShard05Data",
+      "objects": 228,
+      "vertices": 5680,
+      "triangles": 10448,
+      "chars": 99612
+    },
+    {
+      "layer": "Fronds",
+      "file": "DeepGroveShard06Data",
+      "objects": 264,
+      "vertices": 9212,
+      "triangles": 8380,
+      "chars": 155928
+    },
+    {
+      "layer": "Petals",
+      "file": "DeepGroveShard07Data",
+      "objects": 473,
+      "vertices": 3311,
+      "triangles": 2838,
+      "chars": 62744
+    },
+    {
+      "layer": "Headwall",
+      "file": "DeepGroveShard08Data",
+      "objects": 183,
+      "vertices": 5367,
+      "triangles": 10002,
+      "chars": 95956
+    },
+    {
+      "layer": "Scrub",
+      "file": "DeepGroveShard09Data",
+      "objects": 190,
+      "vertices": 3797,
+      "triangles": 6834,
+      "chars": 79936
+    },
+    {
+      "layer": "Scree",
+      "file": "DeepGroveShard10Data",
+      "objects": 109,
+      "vertices": 1962,
+      "triangles": 3488,
+      "chars": 39016
+    },
+    {
+      "layer": "Evergreens",
+      "file": "DeepGroveShard11Data",
+      "objects": 258,
+      "vertices": 4945,
+      "triangles": 7353,
+      "chars": 78876
+    },
+    {
+      "layer": "Cedars",
+      "file": "DeepGroveShard12Data",
+      "objects": 88,
+      "vertices": 2299,
+      "triangles": 3399,
+      "chars": 39404
+    },
+    {
+      "layer": "ShaleWood",
+      "file": "DeepGroveShard13Data",
+      "objects": 24,
+      "vertices": 642,
+      "triangles": 1188,
+      "chars": 13396
+    },
+    {
+      "layer": "Brake",
+      "file": "DeepGroveShard14Data",
+      "objects": 270,
+      "vertices": 4860,
+      "triangles": 4500,
+      "chars": 85044
+    }
+  ],
+  "counts": {
+    "Fluted root": 10,
+    "Raised suber": 38,
+    "Shelf fungus": 6,
+    "Feeder": 16,
+    "Crown moss": 27,
+    "Rain hollow": 8,
+    "Seep": 4,
+    "Hollow gravel": 64,
+    "Split wet slate": 80,
+    "Lichen pillow": 96,
+    "Water fern": 100,
+    "Folded sedge": 434,
+    "Fallen cherry": 473,
+    "Dead twig": 20,
+    "Twig spur": 20,
+    "Fault bed": 36,
+    "Broken ledge": 81,
+    "Overhang moss": 45,
+    "Fault rib": 27,
+    "Talus block": 109,
+    "Cedar stem": 54,
+    "Cedar fan": 292,
+    "Fern bank": 37,
+    "Near thicket": 10,
+    "Reverse ridge": 39,
+    "Wet alder": 3,
+    "Alder bark tongue": 12,
+    "Snapped fork": 9,
+    "Alder fungus": 33,
+    "East outcrop": 84,
+    "Friable duff": 42,
+    "Honeysuckle": 56
+  }
+}

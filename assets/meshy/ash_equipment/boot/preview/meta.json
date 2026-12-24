@@ -1,0 +1,50 @@
+{
+  "resource": "text-to-3d",
+  "task": {
+    "id": "01a22430-4b17-723e-8a7f-07b873e419d1",
+    "type": "text-to-3d-preview",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795903476361,
+    "started_at": 1795903476380,
+    "finished_at": 1795903503035,
+    "expires_at": 0,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22430-4b17-723e-8a7f-07b873e419d1/output/model.glb?Expires=4949424000&Signature=jrapvtvK3qHEivwSdJdHqIcVzu9AB7pFQ5xk0EzksYWwWII7PMq6iwrRrQfu06otXR-bF7c72NlgvJ3WXhvFJJjBlnCSMpxw7JQyyLJxaI~mMK3KsuSebSMX1Jd-sP6yUNlnoqFvyToQJcZWRrMCcnx2zSQ5PAH93ud-pKqD2e0YGlZRvMr0w25GeMIFTBH6LCVylnFfDiLEXEcPLutcz8rEfyavg92DNiavZM1JBpW71OOsUaYP88Dn-CsMKuxXIWY5KKMsjKxzvWEtZzoZfJ8GqAM1Kf5dd7Ztdp4sMA4PXT1-qPTumjLGCXkKeH3ZOLtNEgUUrrw4sutYq05nSw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [],
+    "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22430-4b17-723e-8a7f-07b873e419d1/output/preview.png?Expires=4949424000&Signature=DRhy6XR~yMAO7oN1FlRtNmhBFnC7GT8~0uBfVSoZed738-K17KwFTlNGT~9SIAQBKN~7wt8L6-FmFs2tq4PKFPEeCr1eaMP~dC2Ms6kMyuB0v9bXTUq1-1v3j2GWHKuAmnzq5wsI6tg0a1txZGN0XRd56oLI2Dd18S4iXzUOVqLu5Bb1nddH-UX16KURoEYL6dDLcJtQDq7Yb6CtQPryPfcAf39BlZBoAK0jZgC1IOcwT09XiZeM9SaVySUEJdS3rWY1QWC1GWoRT7it0aO7ucTB~vOqsPL~8Mqd3W51lcf1SvwEb5~2IZHoELEMvH1cCq3NOFsug58roxrML0dHAQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 20,
+    "prompt": "One isolated square fantasy hunter armored lower-leg boot with a short box-shaped foot projecting forward. Block figure proportions. Dark smoked brown leather, blackened steel shin guard, two copper buckles and layered ankle straps, subtle ember etched narrow channels, worn practical sole. Flat rectangular rear, no upper leg, no body, no mannequin, no base, no scenery. Original ashland archer equipment, realistic leather grain and metal wear, coherent single piece.",
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "mode": "preview",
+    "model_type": "standard",
+    "seed": 3749379848,
+    "input": {
+      "mode": "preview",
+      "prompt": "One isolated square fantasy hunter armored lower-leg boot with a short box-shaped foot projecting forward. Block figure proportions. Dark smoked brown leather, blackened steel shin guard, two copper buckles and layered ankle straps, subtle ember etched narrow channels, worn practical sole. Flat rectangular rear, no upper leg, no body, no mannequin, no base, no scenery. Original ashland archer equipment, realistic leather grain and metal wear, coherent single piece.",
+      "target_formats": [
+        "glb"
+      ]
+    },
+    "output": {
+      "seed": 3749379848,
+      "model_urls": {
+        "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22430-4b17-723e-8a7f-07b873e419d1/output/model.glb?Expires=4949424000&Signature=jrapvtvK3qHEivwSdJdHqIcVzu9AB7pFQ5xk0EzksYWwWII7PMq6iwrRrQfu06otXR-bF7c72NlgvJ3WXhvFJJjBlnCSMpxw7JQyyLJxaI~mMK3KsuSebSMX1Jd-sP6yUNlnoqFvyToQJcZWRrMCcnx2zSQ5PAH93ud-pKqD2e0YGlZRvMr0w25GeMIFTBH6LCVylnFfDiLEXEcPLutcz8rEfyavg92DNiavZM1JBpW71OOsUaYP88Dn-CsMKuxXIWY5KKMsjKxzvWEtZzoZfJ8GqAM1Kf5dd7Ztdp4sMA4PXT1-qPTumjLGCXkKeH3ZOLtNEgUUrrw4sutYq05nSw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      },
+      "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22430-4b17-723e-8a7f-07b873e419d1/output/preview.png?Expires=4949424000&Signature=DRhy6XR~yMAO7oN1FlRtNmhBFnC7GT8~0uBfVSoZed738-K17KwFTlNGT~9SIAQBKN~7wt8L6-FmFs2tq4PKFPEeCr1eaMP~dC2Ms6kMyuB0v9bXTUq1-1v3j2GWHKuAmnzq5wsI6tg0a1txZGN0XRd56oLI2Dd18S4iXzUOVqLu5Bb1nddH-UX16KURoEYL6dDLcJtQDq7Yb6CtQPryPfcAf39BlZBoAK0jZgC1IOcwT09XiZeM9SaVySUEJdS3rWY1QWC1GWoRT7it0aO7ucTB~vOqsPL~8Mqd3W51lcf1SvwEb5~2IZHoELEMvH1cCq3NOFsug58roxrML0dHAQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "alpha_thumbnail_url": null,
+      "texture_urls": []
+    }
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\boot\\preview\\model.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\boot\\preview\\thumbnail.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T22:05:42.549Z"
+}

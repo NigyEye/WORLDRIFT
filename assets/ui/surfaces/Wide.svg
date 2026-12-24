@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="160" viewBox="0 0 144 40">
+<defs>
+<linearGradient id="depth" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".38" stop-color="#b2c2ed"/><stop offset="1" stop-color="#e4faff"/></linearGradient>
+<clipPath id="edge"><rect x="4" y="4" width="136" height="32" rx="12"/></clipPath>
+</defs>
+<g id="water" clip-path="url(#edge)">
+<rect width="144" height="40" fill="url(#depth)"/>
+<path d="M0 18.0 Q38.88 8.8 77.76 19.2 T144 16.4 V40 H0Z" fill="#edffff" opacity=".54" stroke="#fff" stroke-width=".75"/>
+<path d="M0 24.0 Q43.199999999999996 30.8 83.52 22.799999999999997 T144 22.400000000000002 V40 H0Z" fill="#b3d9ff" opacity=".45"/>
+<g id="bubbles" fill="white"><circle cx="34.56" cy="25.6" r="1"/><circle cx="113.76" cy="15.2" r=".85"/><circle cx="118.08" cy="12.4" r=".48"/></g>
+</g></svg>

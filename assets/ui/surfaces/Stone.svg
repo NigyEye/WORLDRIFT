@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48">
+<defs><linearGradient id="slate" x2=".28" y2="1"><stop stop-color="#394856"/><stop offset=".3" stop-color="#1b2633"/><stop offset="1" stop-color="#0e1624"/></linearGradient></defs>
+<g id="basalt"><path d="M14 1 H285 L299 14 V34 L286 47 H14 L1 34 V14Z" fill="#0b1019" stroke="#637889"/>
+<path d="M16 4 H284 L295 15 V32 L284 42 H16 L5 32 V15Z" fill="url(#slate)" stroke="#4c6575"/>
+<path d="M1 14 L14 1 H285 L299 14 L283 5 H17Z" fill="#8298a6"/></g>
+<g id="carving" fill="none" stroke="#627e88"><path d="M12 19 L20 10 H280 L288 19 M12 29 L20 38 H280 L288 29"/>
+<path d="M141.0 10 l9 -5 9 5 -9 5Z" fill="#89cfe7"/></g>
+<g id="fractures" fill="none" stroke="#090e18" opacity=".7"><path d="M228 40 l-6 2 3 1 -11 3" opacity=".32"/><path d="M78 18 l-6 2 3 1 -11 3" opacity=".32"/><path d="M213 21 l-6 2 3 1 -11 3" opacity=".32"/><path d="M167 8 l-6 2 3 1 -11 3" opacity=".32"/><path d="M134 14 l-6 2 3 1 -11 3" opacity=".32"/><path d="M23 13 l-6 2 3 1 -11 3" opacity=".32"/><path d="M99 39 l-6 2 3 1 -11 3" opacity=".32"/><path d="M174 31 l-6 2 3 1 -11 3" opacity=".32"/></g></svg>

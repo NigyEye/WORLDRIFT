@@ -1,0 +1,16 @@
+{
+  "source_sha256": "4d7189375980f6bbb9f44102e5f7b9389fcd2b3722159174090411600610600f",
+  "candidate_sha256": "1af4e168f9fbc309f21223b496f1eb5e5b3e2507e3a1fd14f7905557a044dbcb",
+  "exact_geometry_accessors": 6,
+  "changed_tracks": [
+    "CounterPhysical / LeftUpLeg / rotation",
+    "CounterPhysical / LeftLeg / rotation",
+    "CounterPhysical / LeftFoot / rotation"
+  ],
+  "samples": 196,
+  "changed_samples": 179,
+  "interframe_sample_rate_hz": 120,
+  "maximum_ankle_lift_over_height": 0.000998828607624826,
+  "maximum_local_rotation_delta_degrees": 0.7174915809731855,
+  "maximum_ankle_target_error_over_height": 6.197736610180283e-17
+}

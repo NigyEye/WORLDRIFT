@@ -1,0 +1,54 @@
+{
+  "status": "STAGED_LOD_CANDIDATE_REVIEW_REQUIRED",
+  "production_changed": false,
+  "source": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\mountainside\\mountainside_1k.blend",
+  "source_sha256_before": "b9a590b9e7d8cd258f19817836c78e236960550d25ec40c4a91edb730e57116d",
+  "source_sha256_after": "b9a590b9e7d8cd258f19817836c78e236960550d25ec40c4a91edb730e57116d",
+  "source_preserved": true,
+  "source_mesh": "mountainside_LOD3",
+  "source_triangles": 19182,
+  "candidate_mesh": "Mountainside_LOD10K_Staged",
+  "candidate_triangles": 9590,
+  "triangle_budget": 10000,
+  "uv_layer_count": 1,
+  "uv_preserved": true,
+  "pbr_material": "Mountainside_1K_PBR_Packed",
+  "packed_pbr_images": [
+    {
+      "name": "mountainside_diff_1k.jpg",
+      "packed": true,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "mountainside_nor_gl_1k.jpg",
+      "packed": true,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "mountainside_rough_1k.jpg",
+      "packed": true,
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "orientation": "X width, Y depth, Z up; composition must use uniform scale only.",
+  "bounds_xyz": [
+    10.21438,
+    5.24962,
+    10.5175
+  ],
+  "files": {
+    "blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\mountainside\\lod_candidate\\Mountainside_LOD.blend",
+    "glb": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\mountainside\\lod_candidate\\Mountainside_LOD.glb",
+    "review": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\cliffs\\mountainside\\lod_candidate\\Review.png"
+  },
+  "next_gate": "staged composition and silhouette review at uniform 6\u20139x only; no Studio import approved."
+}

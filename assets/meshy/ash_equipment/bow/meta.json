@@ -1,0 +1,71 @@
+{
+  "resource": "text-to-3d",
+  "task": {
+    "id": "01a22432-147a-73a9-adfd-9cc37328d9ca",
+    "type": "text-to-3d-refine",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795903591577,
+    "started_at": 1795903591586,
+    "finished_at": 1795903618796,
+    "expires_at": 0,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/model.glb?Expires=4949424000&Signature=Tw3KqC45OqFx9fVUQykm~kRuUnrhNvTYrtlIQvmTuW-YhqoHk3YWcCnysxo1akD7zmGu9SEPQn7jLQ2F7koZnUid3Kwlu1NhEeavBGw6M8DkMaRDRDRxsR8WQnu~9Zb7Usl1IvHfXcF10FTgiD41Poq9aguWc0u18XVCthQRboNyXVTxTh2LrwsQF3v9U8IbBnNFIhqxHBzWStICGaden93Iprq-qeEGCnhsIq5bfjllyQ~0o43AGQQMU4hWF9kMDWwg1~0PwLMeoTCvU~ju76aoreLxno96m9-3YfYZhlB0tIk01YwZZDMQygq4EM6619g37Qf0oo-fP9H2~~5nwg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/texture_0.png?Expires=4949424000&Signature=nwG~iSnSKlSlTr9UiMgKKI6dLYdB62BaIv-7d35nkCfl2bYy3RdTMV2P7s11kESGNlmSa5sdwV7rQMWSzRy4JlsTovhjG1aCxwvxEfSQfyZfLbtQOK5NWz8IfrWCGz8TAz5R~Xng18PbYI9Mh1CyDyReQEcR5r1e-vmQFepsqSkzJyUKZXCGa65qAy1Q~9PN9EiX0xV6U8sdSajSPcmI5gzmKxhIZFJ2g4y7h0OCqC0QkdXoR5Q~lMqNC00lO-pLWgfMG2mWOVetAnVYL-HBxUdH2ececv289FzQE03~yVs-k9JmmbPza2C18e~UPlcM6b~MvHSF4wmbIlONI46x9Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "metallic": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/texture_0_metallic.png?Expires=4949424000&Signature=c84jC9kVFarQX2eIeXD16FhJgmOgxBCa2UZte-2yaBT0T-WJ3n0EZkrJUn2JLXyRXUysV5JCwnAHy87sIawHkBNKpVnSh6C4ZjDEZ3sQIpDdPMF3vKwAzMROt1KwtRg7JRGtmHayG~wheg3By2ZSDA5nfoZPDoo55DVfhda~SVkSlI0x94skg3kcGMafEgby7T5DfaXPL0xhTGsagRkacB7a0V-T1IKzzM9W7Ps6sy2GsYdn0sn-lrZcMFMwVQg1MmNI3moAItRlhms4MCnbcPebI2cI41tlnK2zCxYYfuC0x2ASATN9r~5b6gPoD4Mo6Bw3RbBleoA0DjmJ-jiF3g__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "normal": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/texture_0_normal.png?Expires=4949424000&Signature=k~nClBDdN~MxqH5MtRCjeXmIcPFWjbefMt2HwobEKQT~Ag9AflkyuwXPDKNG-E1cqMxLChJ3ea49~d1PrIT43C3FJ25puk0xzTNumU5Xb~KugKALZhbcWiVnM80GyPAL3bVlDEINjywnXxFVUZA38Lx61VXFnyGA2eV~0Z4uTmI1bBpVP~Wwj82ZRajl8RV~qgycUP0vHRKIR0ehfmEf-DGGeh~NsoWMQBu2ma-hCJFAPsCXO~vS0VUg-oy0S-tLhvEW9kWmSBmKbq4WbtOYV0~dqI5O6GmCSGAnkAdlWZ59zwze8w4gq361e-nJC6zVNgqluGYRu7vl2uYft9g7fw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+        "roughness": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/texture_0_roughness.png?Expires=4949424000&Signature=KU7DaxRqyV5clE8qkMVOVzlNO0UUAiwoYu9m1gAGEHbNrgOd2FtjiGyyEqEZ7OXKuZph3xFkQY3cRigu47EGy~E3XYO0Vl3hKFDod51rgRe9A9uh8zvTKjBmy7E69xONgPj-~0oZ~QYJTZc8s9G66WjyQUPExvn-n-o8Sqai4OgZIZ2jmzgNmORErTos2FvKYfiycjF5qnt48bYXNerI~02yPHQwj62LCcLA88w1bK8EsKTXPhfKRJ6w8qT0CBAyhQK4JZBkHyQcVBxglOAPJ-euz2zHXRaBCjQwD6E6VB4~0qHVMpx40hPn9tmT4TA3qB6MaKLtKvkFVIlReFpOhQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      }
+    ],
+    "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/preview.png?Expires=4949424000&Signature=k7IYQ8E5qh86hE-Trl-3-ZRqBzdFgFJF0Wh0zsPHxuT2HV0l~-PgxqZErl4FuBBrQBi1vuJ4S4JqCVJr8x7CWGW1CTHaAz3SYdidUGSGlAkrJZZi8hZCc6ixAL~CaKZLG6WHMwSeUb9VNC8Pa8bng4yjuuSMFRxNALOgNl~8riX8V1d1R4Tyi1dJle1S8mFem2MlrUaizAGDa~LVrsS8FnK2igE76-LnGR29kHqplZAiPX232l5nzBG~eGiWe~dSu2KajqPmK2QhIlWunay1ULSBsvmejHrmcWZJKfyfcgHEW5R4vdXwuy7pWj0M-9shYR8gWAktPGqNAc32Mvn0XQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 10,
+    "prompt": "Single complete vertical fantasy recurve shortbow, no arrows, no hand or mannequin. Sweeping dark charred yew limbs, copper reinforcing strips, small ember orange fissures, dark leather wrapped central grip, two clearly visible limb tips joined by one thin taut dark string. Elegant threatening angular tips, practical coherent weapon, original ashland archer design. Tall thin silhouette, realistic materials, isolated game equipment, no base, no scenery, no text. Front view showing whole bow.",
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "mode": "refine",
+    "model_type": "standard",
+    "seed": 1009561068,
+    "input": {
+      "enable_pbr": true,
+      "mode": "refine",
+      "preview_task_id": "01a2242f-fbdb-75ed-8d1d-4e47792550a8",
+      "target_formats": [
+        "glb"
+      ]
+    },
+    "output": {
+      "seed": 1009561068,
+      "model_urls": {
+        "glb": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/model.glb?Expires=4949424000&Signature=Tw3KqC45OqFx9fVUQykm~kRuUnrhNvTYrtlIQvmTuW-YhqoHk3YWcCnysxo1akD7zmGu9SEPQn7jLQ2F7koZnUid3Kwlu1NhEeavBGw6M8DkMaRDRDRxsR8WQnu~9Zb7Usl1IvHfXcF10FTgiD41Poq9aguWc0u18XVCthQRboNyXVTxTh2LrwsQF3v9U8IbBnNFIhqxHBzWStICGaden93Iprq-qeEGCnhsIq5bfjllyQ~0o43AGQQMU4hWF9kMDWwg1~0PwLMeoTCvU~ju76aoreLxno96m9-3YfYZhlB0tIk01YwZZDMQygq4EM6619g37Qf0oo-fP9H2~~5nwg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      },
+      "thumbnail_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/preview.png?Expires=4949424000&Signature=k7IYQ8E5qh86hE-Trl-3-ZRqBzdFgFJF0Wh0zsPHxuT2HV0l~-PgxqZErl4FuBBrQBi1vuJ4S4JqCVJr8x7CWGW1CTHaAz3SYdidUGSGlAkrJZZi8hZCc6ixAL~CaKZLG6WHMwSeUb9VNC8Pa8bng4yjuuSMFRxNALOgNl~8riX8V1d1R4Tyi1dJle1S8mFem2MlrUaizAGDa~LVrsS8FnK2igE76-LnGR29kHqplZAiPX232l5nzBG~eGiWe~dSu2KajqPmK2QhIlWunay1ULSBsvmejHrmcWZJKfyfcgHEW5R4vdXwuy7pWj0M-9shYR8gWAktPGqNAc32Mvn0XQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "alpha_thumbnail_url": null,
+      "texture_urls": [
+        {
+          "base_color": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/texture_0.png?Expires=4949424000&Signature=nwG~iSnSKlSlTr9UiMgKKI6dLYdB62BaIv-7d35nkCfl2bYy3RdTMV2P7s11kESGNlmSa5sdwV7rQMWSzRy4JlsTovhjG1aCxwvxEfSQfyZfLbtQOK5NWz8IfrWCGz8TAz5R~Xng18PbYI9Mh1CyDyReQEcR5r1e-vmQFepsqSkzJyUKZXCGa65qAy1Q~9PN9EiX0xV6U8sdSajSPcmI5gzmKxhIZFJ2g4y7h0OCqC0QkdXoR5Q~lMqNC00lO-pLWgfMG2mWOVetAnVYL-HBxUdH2ececv289FzQE03~yVs-k9JmmbPza2C18e~UPlcM6b~MvHSF4wmbIlONI46x9Q__&Key-Pair-Id=K1VGYTHIYLM9UM",
+          "metallic": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/texture_0_metallic.png?Expires=4949424000&Signature=c84jC9kVFarQX2eIeXD16FhJgmOgxBCa2UZte-2yaBT0T-WJ3n0EZkrJUn2JLXyRXUysV5JCwnAHy87sIawHkBNKpVnSh6C4ZjDEZ3sQIpDdPMF3vKwAzMROt1KwtRg7JRGtmHayG~wheg3By2ZSDA5nfoZPDoo55DVfhda~SVkSlI0x94skg3kcGMafEgby7T5DfaXPL0xhTGsagRkacB7a0V-T1IKzzM9W7Ps6sy2GsYdn0sn-lrZcMFMwVQg1MmNI3moAItRlhms4MCnbcPebI2cI41tlnK2zCxYYfuC0x2ASATN9r~5b6gPoD4Mo6Bw3RbBleoA0DjmJ-jiF3g__&Key-Pair-Id=K1VGYTHIYLM9UM",
+          "roughness": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/texture_0_roughness.png?Expires=4949424000&Signature=KU7DaxRqyV5clE8qkMVOVzlNO0UUAiwoYu9m1gAGEHbNrgOd2FtjiGyyEqEZ7OXKuZph3xFkQY3cRigu47EGy~E3XYO0Vl3hKFDod51rgRe9A9uh8zvTKjBmy7E69xONgPj-~0oZ~QYJTZc8s9G66WjyQUPExvn-n-o8Sqai4OgZIZ2jmzgNmORErTos2FvKYfiycjF5qnt48bYXNerI~02yPHQwj62LCcLA88w1bK8EsKTXPhfKRJ6w8qT0CBAyhQK4JZBkHyQcVBxglOAPJ-euz2zHXRaBCjQwD6E6VB4~0qHVMpx40hPn9tmT4TA3qB6MaKLtKvkFVIlReFpOhQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+          "normal": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a22432-147a-73a9-adfd-9cc37328d9ca/output/texture_0_normal.png?Expires=4949424000&Signature=k~nClBDdN~MxqH5MtRCjeXmIcPFWjbefMt2HwobEKQT~Ag9AflkyuwXPDKNG-E1cqMxLChJ3ea49~d1PrIT43C3FJ25puk0xzTNumU5Xb~KugKALZhbcWiVnM80GyPAL3bVlDEINjywnXxFVUZA38Lx61VXFnyGA2eV~0Z4uTmI1bBpVP~Wwj82ZRajl8RV~qgycUP0vHRKIR0ehfmEf-DGGeh~NsoWMQBu2ma-hCJFAPsCXO~vS0VUg-oy0S-tLhvEW9kWmSBmKbq4WbtOYV0~dqI5O6GmCSGAnkAdlWZ59zwze8w4gq361e-nJC6zVNgqluGYRu7vl2uYft9g7fw__&Key-Pair-Id=K1VGYTHIYLM9UM",
+          "metallic_roughness": null,
+          "emission": null
+        }
+      ]
+    }
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bow\\model.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bow\\thumbnail.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bow\\texture_0_base_color.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bow\\texture_0_metallic.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bow\\texture_0_normal.png",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bow\\texture_0_roughness.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T22:07:34.857Z"
+}

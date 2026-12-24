@@ -1,0 +1,58 @@
+{
+  "status": "EVIDENCE_RECORDED; NO AUTOMATIC ACCEPTANCE",
+  "fitted_blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\fitted\\Bracer.blend",
+  "fitted_blend_sha256": "406875a652b040f26eeb4fb52c474552f097be3cad496bc67cd5a87836ca5a31",
+  "review_image": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\fitted\\Review.png",
+  "source_glb": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\ash_equipment\\bracer_v2\\preview\\model.glb",
+  "source_sha256_before": "bfa285ccb259e576b1e614a9b6358d7ed870a9231f1945e1465d0de481bb424b",
+  "source_sha256_after": "bfa285ccb259e576b1e614a9b6358d7ed870a9231f1945e1465d0de481bb424b",
+  "source_sha256_current": "bfa285ccb259e576b1e614a9b6358d7ed870a9231f1945e1465d0de481bb424b",
+  "source_bytes_unchanged": true,
+  "body_target_roblox_studs_xyz_vertical_y": [
+    0.59,
+    0.66,
+    0.62
+  ],
+  "fitted_dimensions_blender_xyz_vertical_z": [
+    0.7635554373264313,
+    0.8230048418045044,
+    0.5
+  ],
+  "cuff_height_at_most_0_50_studs": true,
+  "outer_cross_section_exceeds_body_xz": true,
+  "centered_upper_gap_calculated_studs": 0.08000000000000002,
+  "centered_lower_gap_calculated_studs": 0.08000000000000002,
+  "both_centered_gaps_at_least_0_08": true,
+  "declared_channel_and_distortion_notes": [
+    "This is a proportional/squircle fit of a single connected Meshy mesh, not new armor authoring.",
+    "The source lacks separate material/PBR maps and does not prove three independently readable plates.",
+    "Use the rendered box only to review silhouette and joint clearance; it is not a Roblox import or production asset."
+  ],
+  "reported_triangle_count_preserved": true,
+  "visual_review_required": [
+    "inner channel versus square forearm box",
+    "plate distortion under squish",
+    "silhouette/detail quality",
+    "elbow/wrist clearance"
+  ],
+  "metrics_observations": {
+    "source_unchanged": true,
+    "fitted_height": true,
+    "outer_extent": true,
+    "centered_end_gaps": true
+  },
+  "note": "Declared geometry metrics are checked against the actual source hash and fitted verification data. They do not establish channel clearance or visual quality; reviewer must inspect the rendered fit and Blender scene.",
+  "human_review_decision": "REJECTED_STAGED_FIT",
+  "human_review_findings": {
+    "inner_channel_vs_box": "NOT PROVEN. The staged render uses a reference block, but does not show a direct end-on/corner inspection. Do not treat requested channel dimensions or the script boolean as geometry proof.",
+    "plate_distortion": "FAIL. Current Review.png still shows jagged, stacked horizontal frills/bands after the updated fit; plate edges are visibly distorted and do not read as clean armor plates.",
+    "silhouette_detail": "FAIL. Cuff is a warped white frill stack around a square block rather than a short, controlled bracer. No separate dark metal/leather/copper material hierarchy is demonstrated.",
+    "joint_clearance": "Measured cuff height .50 studs in a .66 lower-arm box gives centered endpoint gaps .08/.08. This meets the stated static math only; no R15 animation pose test."
+  },
+  "visual_reject_reasons": [
+    "visible distortion",
+    "silhouette/detail failure",
+    "inner channel clearance not demonstrated"
+  ],
+  "source_hash_independently_verified": true
+}

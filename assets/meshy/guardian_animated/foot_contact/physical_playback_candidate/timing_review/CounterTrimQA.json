@@ -1,0 +1,18 @@
+{
+  "source_sha256": "58d3786009303dfdbef8667e4fe19ea8ab2076d7904651ea178f15f04635c1ff",
+  "candidate_sha256": "b5c9368b41f47c7f16c34998061c0ce3bc669958ab9e7af7122f0e3e28127f6a",
+  "source_window_seconds": [
+    5.3,
+    5.733333333333333
+  ],
+  "source_contact_seconds": 5.633333333333334,
+  "candidate_duration_seconds": 0.43333333333333335,
+  "candidate_impact_seconds": 0.3333333333333333,
+  "candidate_attributes": {
+    "Skill2Clip_Physical": "CounterPhysical",
+    "CounterPhysicalImpactTime": 0.3333333333333333
+  },
+  "checked_counter_channels": 72,
+  "checked_unchanged_channels": 288,
+  "preserved_rig": 6
+}

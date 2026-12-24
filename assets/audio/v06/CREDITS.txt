@@ -1,0 +1,8 @@
+Original CombatCore v06 instrumental arrangements. Instruments rendered from sampled acoustic notes. Samples were repitched, trimmed, enveloped, panned and mixed.
+
+Piano: Alexander Holm, Salamander Grand Piano, via Tone.js. CC BY 3.0.
+https://github.com/Tonejs/audio/blob/master/salamander/README
+Classical guitar: quartertone, ClassicalGuitar Multisampled. Cello: flcellogrl, Real cello notes. Flute and contrabass: Versilian Studios Chamber Orchestra Community Edition. Sample distribution: nbrosowsky/tonejs-instruments.
+https://github.com/nbrosowsky/tonejs-instruments/blob/master/sample-source-info.txt
+https://creativecommons.org/licenses/by/3.0/
+River ambience: user-supplied recording.

@@ -1,0 +1,44 @@
+{
+  "reference_sha256": "edf4b56608b4c82c08b2528cf02fa8029add7441fac0ffb77bde0f2e1c5f2b72",
+  "candidate_sha256": "58d3786009303dfdbef8667e4fe19ea8ab2076d7904651ea178f15f04635c1ff",
+  "exact_geometry_accessors": 6,
+  "changed_channels": [
+    "AttackPhysical/Hips/translation",
+    "AttackPhysical/LeftFoot/rotation",
+    "AttackPhysical/LeftLeg/rotation",
+    "AttackPhysical/LeftUpLeg/rotation",
+    "CounterPhysical/LeftFoot/rotation",
+    "CounterPhysical/LeftLeg/rotation",
+    "CounterPhysical/LeftUpLeg/rotation",
+    "CounterPhysical/RightFoot/rotation",
+    "CounterPhysical/RightLeg/rotation",
+    "CounterPhysical/RightUpLeg/rotation"
+  ],
+  "sample_rate_hz": 120,
+  "total_poses": 2161,
+  "physical_clips": {
+    "AttackPhysical": {
+      "samples": 337,
+      "left": {
+        "min_height_over_model_height": 0.0004955480976645512,
+        "samples_below_floor": 0
+      },
+      "right": {
+        "min_height_over_model_height": 0.00030277285584087184,
+        "samples_below_floor": 0
+      }
+    },
+    "CounterPhysical": {
+      "samples": 781,
+      "left": {
+        "min_height_over_model_height": 0.0004992155497532406,
+        "samples_below_floor": 0
+      },
+      "right": {
+        "min_height_over_model_height": 0.0004978616217311483,
+        "samples_below_floor": 0
+      }
+    }
+  },
+  "runtime_verified": false
+}

@@ -1,0 +1,23 @@
+{
+  "source_sha256": "5b804fb07ee76a40586274f3451bc2074d8cc734b0d20328fd38563f9618b356",
+  "scope": "Two sampled footwear extrema against the REST reference plane; not artistic or runtime approval.",
+  "animation_unchanged": true,
+  "reviews": [
+    {
+      "file": "AttackPhysical_MaxSupportGap.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 1.0,
+      "full_pose_file": "AttackPhysical_MaxSupportGap_FullPose.jpg",
+      "left_floor_delta_over_height": 0.023513014711048035,
+      "right_floor_delta_over_height": 0.02507618557009721
+    },
+    {
+      "file": "CounterPhysical_MinFootHeight.jpg",
+      "clip": "CounterPhysical",
+      "seconds": 4.733333333333333,
+      "full_pose_file": "CounterPhysical_MinFootHeight_FullPose.jpg",
+      "left_floor_delta_over_height": -0.011555296349944382,
+      "right_floor_delta_over_height": 0.0017787905442302014
+    }
+  ]
+}

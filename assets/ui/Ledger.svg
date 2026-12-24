@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="depth" x2="0.15" y2="1">
+      <stop stop-color="#213756"/><stop offset=".26" stop-color="#151c39"/><stop offset=".8" stop-color="#17152e"/><stop offset="1" stop-color="#34213d"/>
+    </linearGradient>
+    <linearGradient id="foam" x2=".8" y2=".6">
+      <stop stop-color="#ffe2c4"/><stop offset=".27" stop-color="#eab3db"/><stop offset=".68" stop-color="#79d6ef"/><stop offset="1" stop-color="#386292"/>
+    </linearGradient>
+    <g id="crest">
+      <path d="M5 67 C4 45 4 22 17 16 S53 7 70 8 C49 10 24 11 18 21 Q6 27 5 67" fill="url(#foam)"/>
+      <path d="M7 68 C12 26 15 25 36 20 Q47 18 55 12 M12 56 C23 44 14 29 38 24" fill="none" stroke="#7999c7" stroke-width=".8"/>
+      <path d="M13 21 Q-1 14 1 4 Q10 13 13 21 M16 17 Q14 4 23 1 Q23 10 16 17 M11 24 Q4 26 1 19 Q7 18 11 24" fill="url(#foam)"/>
+      <circle cx="16" cy="20" r="2.8" fill="#ffdec4"/>
+      <circle cx="27" cy="10" r="1.6" fill="#f3b7ce"/>
+      <circle cx="33" cy="8" r="1" fill="#cee7ff"/>
+    </g>
+  </defs>
+  <path d="M64 8H192 Q251 7 251 64V192 Q251 249 192 248H64 Q5 249 5 192V64 Q5 7 64 8Z" fill="url(#depth)"/>
+  <path d="M52 9Q63 7 72 8H184Q193 7 204 9 M52 247Q63 249 72 248H184Q193 249 204 247 M5 64V192 M251 64V192" fill="none" stroke="#769ed3" stroke-opacity=".56" stroke-width="1.4"/>
+  <use xlink:href="#crest"/><use xlink:href="#crest" transform="translate(256 0) scale(-1 1)"/>
+  <use xlink:href="#crest" transform="translate(0 256) scale(1 -1)"/><use xlink:href="#crest" transform="translate(256 256) scale(-1 -1)"/>
+</svg>

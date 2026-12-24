@@ -1,0 +1,1454 @@
+{
+  "status": "REJECTED_LAYOUT_REVIEW",
+  "art_review": "qa/art_review.md",
+  "numeric_qa": "ScannedValleyQA.json",
+  "production_changed": false,
+  "source_path": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\river_kit\\rocks\\RiverRocks_LOD.blend",
+  "source_geometry": {
+    "templates": [
+      "RiverRock6",
+      "RiverRock5",
+      "RiverRock4",
+      "RiverRock3",
+      "RiverRock2",
+      "RiverRock1"
+    ],
+    "source_triangle_range": [
+      1595,
+      1596
+    ],
+    "packed_textures_retained": true
+  },
+  "placement_count": 51,
+  "placements": [
+    {
+      "object": "ScannedRock_01_01_west_inner",
+      "template": "RiverRock6",
+      "roblox_position": [
+        -110.273,
+        -15.038,
+        24.728
+      ],
+      "blender_position": [
+        -110.273,
+        -24.728,
+        -15.038
+      ],
+      "scale": [
+        4.836,
+        6.133,
+        4.73
+      ],
+      "yaw_degrees": 20.69,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_02_01_west_outer",
+      "template": "RiverRock2",
+      "roblox_position": [
+        -125.244,
+        -12.601,
+        19.813
+      ],
+      "blender_position": [
+        -125.244,
+        -19.813,
+        -12.601
+      ],
+      "scale": [
+        8.31,
+        8.387,
+        8.626
+      ],
+      "yaw_degrees": -0.18,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_03_01_east_inner",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -79.92,
+        -15.253,
+        47.592
+      ],
+      "blender_position": [
+        -79.92,
+        -47.592,
+        -15.253
+      ],
+      "scale": [
+        4.878,
+        5.565,
+        4.995
+      ],
+      "yaw_degrees": 11.71,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_04_01_east_outer",
+      "template": "RiverRock4",
+      "roblox_position": [
+        -56.705,
+        -12.27,
+        40.908
+      ],
+      "blender_position": [
+        -56.705,
+        -40.908,
+        -12.27
+      ],
+      "scale": [
+        7.276,
+        6.307,
+        6.462
+      ],
+      "yaw_degrees": 29.65,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_05_02_west_inner",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -87.966,
+        -14.455,
+        -13.41
+      ],
+      "blender_position": [
+        -87.966,
+        13.41,
+        -14.455
+      ],
+      "scale": [
+        4.913,
+        4.907,
+        6.446
+      ],
+      "yaw_degrees": -12.37,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_06_02_west_outer",
+      "template": "RiverRock5",
+      "roblox_position": [
+        -110.298,
+        -14.003,
+        -10.608
+      ],
+      "blender_position": [
+        -110.298,
+        10.608,
+        -14.003
+      ],
+      "scale": [
+        7.439,
+        6.479,
+        6.613
+      ],
+      "yaw_degrees": -31.81,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_07_02_east_inner",
+      "template": "RiverRock1",
+      "roblox_position": [
+        -57.024,
+        -14.867,
+        7.298
+      ],
+      "blender_position": [
+        -57.024,
+        -7.298,
+        -14.867
+      ],
+      "scale": [
+        5.107,
+        5.951,
+        4.225
+      ],
+      "yaw_degrees": -30.4,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_08_02_east_outer",
+      "template": "RiverRock2",
+      "roblox_position": [
+        -41.663,
+        -13.431,
+        17.315
+      ],
+      "blender_position": [
+        -41.663,
+        -17.315,
+        -13.431
+      ],
+      "scale": [
+        6.643,
+        6.755,
+        7.3
+      ],
+      "yaw_degrees": 11.32,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_09_03_west_inner",
+      "template": "RiverRock6",
+      "roblox_position": [
+        -70.536,
+        -14.519,
+        -45.944
+      ],
+      "blender_position": [
+        -70.536,
+        45.944,
+        -14.519
+      ],
+      "scale": [
+        5.277,
+        4.718,
+        5.557
+      ],
+      "yaw_degrees": 37.15,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_10_03_west_outer",
+      "template": "RiverRock5",
+      "roblox_position": [
+        -83.881,
+        -13.074,
+        -53.238
+      ],
+      "blender_position": [
+        -83.881,
+        53.238,
+        -13.074
+      ],
+      "scale": [
+        9.241,
+        7.438,
+        8.149
+      ],
+      "yaw_degrees": -1.45,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_11_03_east_inner",
+      "template": "RiverRock1",
+      "roblox_position": [
+        -38.623,
+        -14.118,
+        -26.434
+      ],
+      "blender_position": [
+        -38.623,
+        26.434,
+        -14.118
+      ],
+      "scale": [
+        4.262,
+        4.549,
+        5.236
+      ],
+      "yaw_degrees": 12.61,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_12_03_east_outer",
+      "template": "RiverRock2",
+      "roblox_position": [
+        -28.458,
+        -13.293,
+        -17.541
+      ],
+      "blender_position": [
+        -28.458,
+        17.541,
+        -13.293
+      ],
+      "scale": [
+        6.143,
+        6.613,
+        7.521
+      ],
+      "yaw_degrees": -13.59,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_13_04_west_inner",
+      "template": "RiverRock5",
+      "roblox_position": [
+        -61.119,
+        -14.16,
+        -68.039
+      ],
+      "blender_position": [
+        -61.119,
+        68.039,
+        -14.16
+      ],
+      "scale": [
+        5.834,
+        5.139,
+        6.352
+      ],
+      "yaw_degrees": 37.76,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_14_04_west_outer",
+      "template": "RiverRock4",
+      "roblox_position": [
+        -74.98,
+        -12.373,
+        -73.404
+      ],
+      "blender_position": [
+        -74.98,
+        73.404,
+        -12.373
+      ],
+      "scale": [
+        9.671,
+        8.931,
+        6.346
+      ],
+      "yaw_degrees": 2.99,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_15_04_east_inner",
+      "template": "RiverRock6",
+      "roblox_position": [
+        -26.932,
+        -14.371,
+        -54.967
+      ],
+      "blender_position": [
+        -26.932,
+        54.967,
+        -14.371
+      ],
+      "scale": [
+        5.692,
+        6.655,
+        5.794
+      ],
+      "yaw_degrees": -6.85,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_16_04_east_outer",
+      "template": "RiverRock1",
+      "roblox_position": [
+        -12.387,
+        -11.633,
+        -46.73
+      ],
+      "blender_position": [
+        -12.387,
+        46.73,
+        -11.633
+      ],
+      "scale": [
+        9.167,
+        8.657,
+        8.587
+      ],
+      "yaw_degrees": -28.24,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_17_05_west_inner",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -49.96,
+        -14.706,
+        -90.985
+      ],
+      "blender_position": [
+        -49.96,
+        90.985,
+        -14.706
+      ],
+      "scale": [
+        5.043,
+        4.212,
+        5.988
+      ],
+      "yaw_degrees": -33.25,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_18_05_west_outer",
+      "template": "RiverRock2",
+      "roblox_position": [
+        -61.912,
+        -13.173,
+        -96.138
+      ],
+      "blender_position": [
+        -61.912,
+        96.138,
+        -13.173
+      ],
+      "scale": [
+        7.87,
+        6.698,
+        7.712
+      ],
+      "yaw_degrees": -22.14,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_19_05_east_inner",
+      "template": "RiverRock6",
+      "roblox_position": [
+        -16.258,
+        -15.349,
+        -72.282
+      ],
+      "blender_position": [
+        -16.258,
+        72.282,
+        -15.349
+      ],
+      "scale": [
+        5.301,
+        6.729,
+        4.232
+      ],
+      "yaw_degrees": -23.64,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_20_05_east_outer",
+      "template": "RiverRock5",
+      "roblox_position": [
+        -6.849,
+        -12.921,
+        -60.127
+      ],
+      "blender_position": [
+        -6.849,
+        60.127,
+        -12.921
+      ],
+      "scale": [
+        7.006,
+        7.212,
+        8.402
+      ],
+      "yaw_degrees": 13.7,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_21_06_west_inner",
+      "template": "RiverRock2",
+      "roblox_position": [
+        -47.924,
+        -14.467,
+        -96.755
+      ],
+      "blender_position": [
+        -47.924,
+        96.755,
+        -14.467
+      ],
+      "scale": [
+        4.967,
+        4.86,
+        5.644
+      ],
+      "yaw_degrees": -6.32,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_22_06_west_outer",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -66.431,
+        -13.086,
+        -97.353
+      ],
+      "blender_position": [
+        -66.431,
+        97.353,
+        -13.086
+      ],
+      "scale": [
+        7.384,
+        8.314,
+        8.933
+      ],
+      "yaw_degrees": 38.52,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_23_06_east_inner",
+      "template": "RiverRock6",
+      "roblox_position": [
+        -10.252,
+        -14.289,
+        -105.044
+      ],
+      "blender_position": [
+        -10.252,
+        105.044,
+        -14.289
+      ],
+      "scale": [
+        5.045,
+        4.951,
+        5.925
+      ],
+      "yaw_degrees": -27.86,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_24_06_east_outer",
+      "template": "RiverRock1",
+      "roblox_position": [
+        5.652,
+        -13.542,
+        -118.348
+      ],
+      "blender_position": [
+        5.652,
+        118.348,
+        -13.542
+      ],
+      "scale": [
+        7.018,
+        7.004,
+        6.013
+      ],
+      "yaw_degrees": 45.4,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_25_07_west_inner",
+      "template": "RiverRock2",
+      "roblox_position": [
+        -53.664,
+        -14.377,
+        -112.554
+      ],
+      "blender_position": [
+        -53.664,
+        112.554,
+        -14.377
+      ],
+      "scale": [
+        4.655,
+        4.421,
+        5.789
+      ],
+      "yaw_degrees": -27.55,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_26_07_west_outer",
+      "template": "RiverRock5",
+      "roblox_position": [
+        -67.678,
+        -13.833,
+        -99.721
+      ],
+      "blender_position": [
+        -67.678,
+        99.721,
+        -13.833
+      ],
+      "scale": [
+        7.964,
+        9.249,
+        6.894
+      ],
+      "yaw_degrees": -7.41,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_27_07_east_inner",
+      "template": "RiverRock4",
+      "roblox_position": [
+        -30.303,
+        -14.074,
+        -140.995
+      ],
+      "blender_position": [
+        -30.303,
+        140.995,
+        -14.074
+      ],
+      "scale": [
+        4.217,
+        4.363,
+        4.427
+      ],
+      "yaw_degrees": -30.12,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_28_07_east_outer",
+      "template": "RiverRock5",
+      "roblox_position": [
+        -22.005,
+        -13.148,
+        -160.46
+      ],
+      "blender_position": [
+        -22.005,
+        160.46,
+        -13.148
+      ],
+      "scale": [
+        8.251,
+        7.662,
+        8.027
+      ],
+      "yaw_degrees": -27.7,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_29_08_west_inner",
+      "template": "RiverRock4",
+      "roblox_position": [
+        -75.023,
+        -13.543,
+        -147.937
+      ],
+      "blender_position": [
+        -75.023,
+        147.937,
+        -13.543
+      ],
+      "scale": [
+        6.0,
+        6.558,
+        5.026
+      ],
+      "yaw_degrees": 12.43,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_30_08_west_outer",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -90.224,
+        -13.732,
+        -146.227
+      ],
+      "blender_position": [
+        -90.224,
+        146.227,
+        -13.732
+      ],
+      "scale": [
+        6.303,
+        7.129,
+        7.759
+      ],
+      "yaw_degrees": -32.39,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_31_08_east_inner",
+      "template": "RiverRock5",
+      "roblox_position": [
+        -41.052,
+        -14.077,
+        -159.528
+      ],
+      "blender_position": [
+        -41.052,
+        159.528,
+        -14.077
+      ],
+      "scale": [
+        5.621,
+        4.595,
+        6.49
+      ],
+      "yaw_degrees": -10.56,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_32_08_east_outer",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -20.968,
+        -14.04,
+        -159.537
+      ],
+      "blender_position": [
+        -20.968,
+        159.537,
+        -14.04
+      ],
+      "scale": [
+        7.202,
+        7.461,
+        7.199
+      ],
+      "yaw_degrees": 25.65,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_33_09_west_inner",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -67.287,
+        -14.941,
+        -191.92
+      ],
+      "blender_position": [
+        -67.287,
+        191.92,
+        -14.941
+      ],
+      "scale": [
+        5.054,
+        4.395,
+        5.562
+      ],
+      "yaw_degrees": -22.23,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_34_09_west_outer",
+      "template": "RiverRock1",
+      "roblox_position": [
+        -74.73,
+        -12.935,
+        -205.114
+      ],
+      "blender_position": [
+        -74.73,
+        205.114,
+        -12.935
+      ],
+      "scale": [
+        6.509,
+        6.089,
+        6.831
+      ],
+      "yaw_degrees": 33.07,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_35_09_east_inner",
+      "template": "RiverRock5",
+      "roblox_position": [
+        -37.372,
+        -14.663,
+        -169.216
+      ],
+      "blender_position": [
+        -37.372,
+        169.216,
+        -14.663
+      ],
+      "scale": [
+        6.07,
+        6.945,
+        5.521
+      ],
+      "yaw_degrees": 35.0,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_36_09_east_outer",
+      "template": "RiverRock2",
+      "roblox_position": [
+        -23.01,
+        -13.048,
+        -165.259
+      ],
+      "blender_position": [
+        -23.01,
+        165.259,
+        -13.048
+      ],
+      "scale": [
+        8.314,
+        7.062,
+        7.913
+      ],
+      "yaw_degrees": -12.83,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_37_10_west_inner",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -46.382,
+        -15.058,
+        -223.713
+      ],
+      "blender_position": [
+        -46.382,
+        223.713,
+        -15.058
+      ],
+      "scale": [
+        6.025,
+        5.836,
+        5.349
+      ],
+      "yaw_degrees": 22.91,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_38_10_west_outer",
+      "template": "RiverRock3",
+      "roblox_position": [
+        -68.913,
+        -13.562,
+        -227.491
+      ],
+      "blender_position": [
+        -68.913,
+        227.491,
+        -13.562
+      ],
+      "scale": [
+        8.981,
+        8.828,
+        8.069
+      ],
+      "yaw_degrees": 20.79,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_39_10_east_inner",
+      "template": "RiverRock4",
+      "roblox_position": [
+        -15.827,
+        -14.042,
+        -201.392
+      ],
+      "blender_position": [
+        -15.827,
+        201.392,
+        -14.042
+      ],
+      "scale": [
+        4.995,
+        4.927,
+        4.463
+      ],
+      "yaw_degrees": 8.48,
+      "tier": "inner_bank",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_40_10_east_outer",
+      "template": "RiverRock4",
+      "roblox_position": [
+        10.323,
+        -10.548,
+        -206.096
+      ],
+      "blender_position": [
+        10.323,
+        206.096,
+        -10.548
+      ],
+      "scale": [
+        5.411,
+        6.571,
+        8.403
+      ],
+      "yaw_degrees": 39.15,
+      "tier": "outer_shoulder",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_41_tree_buried_foundation",
+      "template": "RiverRock4",
+      "roblox_position": [
+        19.0,
+        -10.906,
+        -17.0
+      ],
+      "blender_position": [
+        19.0,
+        17.0,
+        -10.906
+      ],
+      "scale": [
+        16,
+        15,
+        8
+      ],
+      "yaw_degrees": 13,
+      "tier": "sakura_foundation",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_42_tree_support_01",
+      "template": "RiverRock2",
+      "roblox_position": [
+        10.8,
+        -3.122,
+        -21.0
+      ],
+      "blender_position": [
+        10.8,
+        21.0,
+        -3.122
+      ],
+      "scale": [
+        6.248,
+        7.173,
+        6.195
+      ],
+      "yaw_degrees": 8.4,
+      "tier": "sakura_support",
+      "base_height": -7.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_43_tree_support_02",
+      "template": "RiverRock1",
+      "roblox_position": [
+        26.1,
+        -2.271,
+        -23.0
+      ],
+      "blender_position": [
+        26.1,
+        23.0,
+        -2.271
+      ],
+      "scale": [
+        5.325,
+        5.732,
+        6.378
+      ],
+      "yaw_degrees": -26.54,
+      "tier": "sakura_support",
+      "base_height": -7.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_44_tree_support_03",
+      "template": "RiverRock4",
+      "roblox_position": [
+        10.2,
+        -2.138,
+        -10.4
+      ],
+      "blender_position": [
+        10.2,
+        10.4,
+        -2.138
+      ],
+      "scale": [
+        5.773,
+        6.118,
+        5.482
+      ],
+      "yaw_degrees": 50.15,
+      "tier": "sakura_support",
+      "base_height": -7.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_45_tree_support_04",
+      "template": "RiverRock4",
+      "roblox_position": [
+        27.4,
+        -1.791,
+        -9.6
+      ],
+      "blender_position": [
+        27.4,
+        9.6,
+        -1.791
+      ],
+      "scale": [
+        5.098,
+        4.736,
+        5.874
+      ],
+      "yaw_degrees": -28.51,
+      "tier": "sakura_support",
+      "base_height": -7.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_46_tree_support_05",
+      "template": "RiverRock5",
+      "roblox_position": [
+        19.8,
+        -3.662,
+        -6.9
+      ],
+      "blender_position": [
+        19.8,
+        6.9,
+        -3.662
+      ],
+      "scale": [
+        5.171,
+        5.576,
+        5.522
+      ],
+      "yaw_degrees": 11.65,
+      "tier": "sakura_support",
+      "base_height": -7.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_47_tree_support_06",
+      "template": "RiverRock4",
+      "roblox_position": [
+        31.8,
+        -1.662,
+        -16.0
+      ],
+      "blender_position": [
+        31.8,
+        16.0,
+        -1.662
+      ],
+      "scale": [
+        4.894,
+        5.494,
+        6.019
+      ],
+      "yaw_degrees": 73.99,
+      "tier": "sakura_support",
+      "base_height": -7.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_48_backdrop_01",
+      "template": "RiverRock2",
+      "roblox_position": [
+        -135,
+        19.642,
+        -155
+      ],
+      "blender_position": [
+        -135.0,
+        155.0,
+        19.642
+      ],
+      "scale": [
+        41.308,
+        36.893,
+        60.143
+      ],
+      "yaw_degrees": -8.23,
+      "tier": "distant_backdrop",
+      "base_height": -18.0,
+      "native_triangles": 1596,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_49_backdrop_02",
+      "template": "RiverRock1",
+      "roblox_position": [
+        -85,
+        28.229,
+        -210
+      ],
+      "blender_position": [
+        -85.0,
+        210.0,
+        28.229
+      ],
+      "scale": [
+        36.574,
+        35.501,
+        62.35
+      ],
+      "yaw_degrees": 25.99,
+      "tier": "distant_backdrop",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_50_backdrop_03",
+      "template": "RiverRock4",
+      "roblox_position": [
+        -25,
+        40.389,
+        -245
+      ],
+      "blender_position": [
+        -25.0,
+        245.0,
+        40.389
+      ],
+      "scale": [
+        36.281,
+        41.349,
+        65.844
+      ],
+      "yaw_degrees": -45.95,
+      "tier": "distant_backdrop",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    },
+    {
+      "object": "ScannedRock_51_backdrop_04",
+      "template": "RiverRock4",
+      "roblox_position": [
+        75,
+        31.512,
+        -170
+      ],
+      "blender_position": [
+        75.0,
+        170.0,
+        31.512
+      ],
+      "scale": [
+        41.925,
+        35.479,
+        55.834
+      ],
+      "yaw_degrees": 22.73,
+      "tier": "distant_backdrop",
+      "base_height": -18.0,
+      "native_triangles": 1595,
+      "material_names": [
+        "rock_moss_set_01"
+      ]
+    }
+  ],
+  "native_draw_triangle_count": 81368,
+  "river": {
+    "source_points_roblox_xz": [
+      [
+        -104,
+        47
+      ],
+      [
+        -81,
+        15
+      ],
+      [
+        -63,
+        -21
+      ],
+      [
+        -48,
+        -52
+      ],
+      [
+        -39,
+        -70
+      ],
+      [
+        -27,
+        -92
+      ],
+      [
+        -32,
+        -116
+      ],
+      [
+        -56,
+        -140
+      ],
+      [
+        -60,
+        -168
+      ],
+      [
+        -39,
+        -200
+      ],
+      [
+        -21,
+        -232
+      ]
+    ],
+    "ribbon_sample_count": 41,
+    "half_width_studs_range": [
+      8.0,
+      9.56
+    ],
+    "width_studs_range": [
+      16.0,
+      19.12
+    ],
+    "water_y": -11.7
+  },
+  "tree_support": {
+    "anchor_roblox_xz": [
+      19,
+      -17
+    ],
+    "marker_name": "SakuraTree_BBoxMarker_render_off",
+    "support_rock_count": 6,
+    "rendered": false
+  },
+  "camera": {
+    "roblox_vertical_fov_degrees": 48,
+    "blender_lens_mm": 22.741,
+    "roblox_position": [
+      -11,
+      28,
+      55
+    ],
+    "roblox_focus": [
+      -3,
+      27,
+      -12
+    ],
+    "blender_position": [
+      -11,
+      -55,
+      28
+    ],
+    "blender_focus": [
+      -3,
+      12,
+      27
+    ]
+  },
+  "files": {
+    "blend": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\scanned_valley\\Valley.blend",
+    "review": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\scanned_valley\\Review.png",
+    "overview": "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\environment\\scanned_valley\\Overview.png"
+  },
+  "constraints": [
+    "no terrain",
+    "no generated circular terraces",
+    "no production changes",
+    "source blend not overwritten"
+  ]
+}

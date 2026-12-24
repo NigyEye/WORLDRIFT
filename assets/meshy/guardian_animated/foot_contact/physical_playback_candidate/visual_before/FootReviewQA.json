@@ -1,0 +1,15 @@
+{
+  "source_sha256": "af5bbc9aaf48fb4e6a4a6014d5e3489e9297767e8bb59fd5afee4e74e7731f0a",
+  "scope": "Two sampled footwear extrema against the REST reference plane; not artistic or runtime approval.",
+  "animation_unchanged": true,
+  "reviews": [
+    {
+      "file": "AttackPhysical.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 1.05,
+      "full_pose_file": "AttackPhysical_FullPose.jpg",
+      "left_floor_delta_over_height": -0.0005861462401297417,
+      "right_floor_delta_over_height": 0.0008792994612709683
+    }
+  ]
+}

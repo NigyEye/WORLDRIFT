@@ -1,0 +1,14 @@
+{
+  "exactGeometryAccessorChecks": 6,
+  "exactInverseBindMatrices": true,
+  "jointCount": 24,
+  "constantXZClips": [
+    "AttackPhysical",
+    "CounterPhysical",
+    "AttackMagical",
+    "CounterMagical",
+    "CastCharge"
+  ],
+  "materialsUnchanged": true,
+  "skinsUnchanged": true
+}

@@ -1,0 +1,33 @@
+{
+  "atlasPixels": [
+    432,
+    150
+  ],
+  "sharedImages": 1,
+  "variantsPerStyle": 3,
+  "phaseFractions": [
+    0,
+    0.173,
+    0.419
+  ],
+  "runtime": {
+    "frames": 29,
+    "writes": 29,
+    "activeRegions": 6,
+    "meanCPUms": 0.6932,
+    "p95CPUms": 0.7772,
+    "hiddenFrames": 9,
+    "hiddenWrites": 0
+  },
+  "seamMaxAlphaDifference": {
+    "144x40": 0,
+    "96x54": 0,
+    "56x56": 0
+  },
+  "clickQA": {
+    "WaveRevealHasContentAndCrop": true,
+    "WaterRevealHasContentAndCrop": true,
+    "RepeatClickCloses": true
+  },
+  "limits": "CPU and texture-write measurements, not a guarantee of display FPS."
+}

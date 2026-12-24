@@ -1,0 +1,56 @@
+{
+  "source_sha256": "47b8bc80488ed278b176d329cd715d64e0443dd4c4ad029c102edb375879d435",
+  "scope": "Fixed camera per clip, observed against the REST reference plane.",
+  "animation_unchanged": true,
+  "reviews": [
+    {
+      "file": "AttackPhysical_00.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 0.4,
+      "left_floor_delta_over_height": 0.00366782094258669,
+      "right_floor_delta_over_height": 0.0005502516600863957
+    },
+    {
+      "file": "AttackPhysical_01.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 0.6,
+      "left_floor_delta_over_height": 0.0005785982315492497,
+      "right_floor_delta_over_height": 0.004849826496627097
+    },
+    {
+      "file": "AttackPhysical_02.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 0.8,
+      "left_floor_delta_over_height": 0.0005758209674302511,
+      "right_floor_delta_over_height": 0.04707712167554594
+    },
+    {
+      "file": "AttackPhysical_03.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 1.0,
+      "left_floor_delta_over_height": 0.0018964001349728427,
+      "right_floor_delta_over_height": 0.0034595703666043948
+    },
+    {
+      "file": "AttackPhysical_04.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 1.2,
+      "left_floor_delta_over_height": 0.003135144006007989,
+      "right_floor_delta_over_height": 0.0004999948416576354
+    },
+    {
+      "file": "AttackPhysical_05.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 1.4,
+      "left_floor_delta_over_height": 0.0005301692375177948,
+      "right_floor_delta_over_height": 0.0034164736773307273
+    },
+    {
+      "file": "AttackPhysical_06.jpg",
+      "clip": "AttackPhysical",
+      "seconds": 1.6,
+      "left_floor_delta_over_height": 0.0005000095859718332,
+      "right_floor_delta_over_height": 0.005816940259119953
+    }
+  ]
+}

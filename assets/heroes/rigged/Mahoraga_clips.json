@@ -1,0 +1,142 @@
+{
+ "adapt_wave": {
+  "fps": 24,
+  "frames": 24,
+  "seconds": 1.0,
+  "markers": {}
+ },
+ "attack_magic": {
+  "fps": 24,
+  "frames": 30,
+  "seconds": 1.25,
+  "markers": {
+   "CastAccepted": 0.0,
+   "Release": 0.583,
+   "Impact": 0.75,
+   "Recover": 0.917
+  }
+ },
+ "attack_physical": {
+  "fps": 24,
+  "frames": 32,
+  "seconds": 1.333,
+  "markers": {
+   "CastAccepted": 0.0,
+   "Release": 0.625,
+   "Impact": 0.708,
+   "Recover": 0.917
+  }
+ },
+ "attack_spirit": {
+  "fps": 24,
+  "frames": 34,
+  "seconds": 1.417,
+  "markers": {
+   "CastAccepted": 0.0,
+   "Release": 0.667,
+   "Impact": 0.833,
+   "Recover": 1.083
+  }
+ },
+ "death": {
+  "fps": 24,
+  "frames": 54,
+  "seconds": 2.25,
+  "markers": {
+   "Recover": 2.25
+  }
+ },
+ "hit": {
+  "fps": 24,
+  "frames": 14,
+  "seconds": 0.583,
+  "markers": {
+   "Impact": 0.083,
+   "AdaptWave": 0.167
+  }
+ },
+ "idle": {
+  "fps": 24,
+  "frames": 96,
+  "seconds": 4.0,
+  "markers": {}
+ },
+ "inspect": {
+  "fps": 24,
+  "frames": 120,
+  "seconds": 5.0,
+  "markers": {
+   "CastAccepted": 0.0,
+   "Impact": 2.5,
+   "Recover": 4.0
+  }
+ },
+ "parry": {
+  "fps": 24,
+  "frames": 18,
+  "seconds": 0.75,
+  "markers": {
+   "CastAccepted": 0.0,
+   "Impact": 0.167
+  }
+ },
+ "revive": {
+  "fps": 24,
+  "frames": 30,
+  "seconds": 1.25,
+  "markers": {
+   "Recover": 1.25
+  }
+ },
+ "skill1_circle": {
+  "fps": 24,
+  "frames": 42,
+  "seconds": 1.75,
+  "markers": {
+   "CastAccepted": 0.0,
+   "Impact": 1.0,
+   "Recover": 1.375
+  }
+ },
+ "skill2_riposte": {
+  "fps": 24,
+  "frames": 30,
+  "seconds": 1.25,
+  "markers": {
+   "CastAccepted": 0.0,
+   "Release": 0.417,
+   "Impact": 0.5,
+   "Recover": 0.833
+  }
+ },
+ "ult_end": {
+  "fps": 24,
+  "frames": 36,
+  "seconds": 1.5,
+  "markers": {
+   "Recover": 0.417
+  }
+ },
+ "ult_hold": {
+  "fps": 24,
+  "frames": 120,
+  "seconds": 5.0,
+  "markers": {}
+ },
+ "ult_wheel_close": {
+  "fps": 24,
+  "frames": 84,
+  "seconds": 3.5,
+  "markers": {
+   "CastAccepted": 0.0,
+   "Release": 1.708,
+   "Impact": 2.792,
+   "Recover": 3.5
+  },
+  "audio": "assets/audio/mahoraga_wheel_ult_synced.wav",
+  "audio_note": "удар фиксации в файле на 2.8 с = маркер Impact",
+  "ring_scale_max": 3.7,
+  "ring_scale_hold": 3.5,
+  "shield_seconds": "Config.Adaptation.UltFullDuration (5)"
+ }
+}

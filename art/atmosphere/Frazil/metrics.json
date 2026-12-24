@@ -1,0 +1,77 @@
+{
+  "objects": 211,
+  "layers": 8,
+  "triangles": 4206,
+  "encoded": 48000,
+  "entries": [
+    {
+      "layer": "Grain1",
+      "file": "FrazilShard01Data",
+      "objects": 27,
+      "vertices": 304,
+      "triangles": 496,
+      "chars": 5712
+    },
+    {
+      "layer": "Grain2",
+      "file": "FrazilShard02Data",
+      "objects": 26,
+      "vertices": 324,
+      "triangles": 542,
+      "chars": 6048
+    },
+    {
+      "layer": "Grain3",
+      "file": "FrazilShard03Data",
+      "objects": 27,
+      "vertices": 308,
+      "triangles": 504,
+      "chars": 5788
+    },
+    {
+      "layer": "Grain4",
+      "file": "FrazilShard04Data",
+      "objects": 26,
+      "vertices": 304,
+      "triangles": 502,
+      "chars": 5864
+    },
+    {
+      "layer": "Grain5",
+      "file": "FrazilShard05Data",
+      "objects": 26,
+      "vertices": 312,
+      "triangles": 518,
+      "chars": 5980
+    },
+    {
+      "layer": "Grain6",
+      "file": "FrazilShard06Data",
+      "objects": 26,
+      "vertices": 336,
+      "triangles": 566,
+      "chars": 6408
+    },
+    {
+      "layer": "Grain7",
+      "file": "FrazilShard07Data",
+      "objects": 27,
+      "vertices": 324,
+      "triangles": 536,
+      "chars": 6016
+    },
+    {
+      "layer": "Grain8",
+      "file": "FrazilShard08Data",
+      "objects": 26,
+      "vertices": 324,
+      "triangles": 542,
+      "chars": 6184
+    }
+  ],
+  "counts": {
+    "Cleft shard": 104,
+    "Slant of light": 11,
+    "Ground ice": 96
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "resource": "animate",
+  "task": {
+    "id": "01a221d6-3cd2-76f7-bc8f-04751b74ce30",
+    "type": "animate",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795864018450,
+    "started_at": 1795864018459,
+    "finished_at": 1795864022550,
+    "expires_at": 1796123222550,
+    "task_error": null,
+    "result": {
+      "animation_glb_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d6-3cd2-76f7-bc8f-04751b74ce30/output/Animation_01a221d6-1e67-704f-8350-1f5346be7c75_withSkin.glb?Expires=1796123222&Signature=ARCZQAy1pSkPKaZvuEEZvo8BvSsWQx7UPVA2kBagctDjn93qpkH-wQooCzmRPXco2tWLeReiM0a3pMcQtt4KvwL1BUHSE7IdaKTtxQmkqlHLWU1PjRxtyQwyfOoz98DWLS1~mqGIIwro2pB2t6l-QUG77a9kiy~4B8jEKQ0FDGuT~CYgcrU9zYHkwKQKFW8S5Fs8Rj-FoUiXglnnznhayNyXdWZG-9otcPjuWbN8BDeULWJLfQRGrAo~Pdy3hxe35iLgBoB~RzobZ1ysTP2orCx3qCZe7~AzTwuubPhEAk~tyF4Sb92yLzAK4~ddfLS9flGlMVcE~WIx9nk2-3I9UA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "animation_fbx_url": "https://assets.meshy.ai/1355eb61-e8fc-4c66-8e0b-68f97fd3953f/tasks/01a221d6-3cd2-76f7-bc8f-04751b74ce30/output/Animation_01a221d6-1e67-704f-8350-1f5346be7c75_withSkin.fbx?Expires=1796123222&Signature=SgbRcUzgJxlbwoI20CJD7KhU14X-YrWKtQ68~L~2rryHKysZlBlGgnkeOXmpu6wd19AxwQzkt37q~T7AN0xIGdVtTIFEtSAZT-nbjE-ppWWw~-CsvkbXOhi68IaVtXo0XBp9v5No4QNMrs~wiK2DmhYogjSRrSuGA4wVZc9GhielFYbbemVy239rH2YLwahY092mPfm9XxmjRVP8mZqugUxQ9TorXj2dze4LMG8gmrllcTGs3~MWCqhB5Rcmdis1QJdAIxFkL6BgmbnfBuHF2Ui6cJYrRy2XNeEEawW~ORHKYhDEBrHQic-Yh8ZfbnMufh5d5ZhbdGPLMeB4CqQmXA__&Key-Pair-Id=K1VGYTHIYLM9UM",
+      "processed_usdz_url": "",
+      "processed_armature_fbx_url": "",
+      "processed_animation_fps_fbx_url": ""
+    },
+    "consumed_credits": 3
+  },
+  "saved_files": [
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\animations\\skill_2\\animation_glb.glb",
+    "C:\\Users\\iliam\\Documents\\Codex\\2026-11-12\\djn\\CombatCore\\assets\\meshy\\lotus_healer\\animations\\skill_2\\animation_fbx.fbx"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-28T11:07:10.569Z"
+}
