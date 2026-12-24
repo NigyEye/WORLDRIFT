@@ -1,0 +1,18 @@
+return {
+	BotAfter = 10,
+	BaseTolerance = 100,
+	TolerancePerSecond = 40,
+	CloudMap = "CombatCoreMatchQueue_v1",
+	BucketTtl = 180,
+	TicketTtl = 22,
+	ReservationTtl = 18,
+	ReservationRetry = 6,
+	AssignmentTtl = 90,
+	BucketCapacity = 48,
+	CloudPoll = 2,
+	CloudBotAfter = 28,
+	ArrivalTimeout = 55,
+	TeleportRetry = 3,
+	TeleportFloodRetry = 15,
+	TeleportAttempts = 3,
+}

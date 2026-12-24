@@ -1,0 +1,17 @@
+return table.concat({
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_01", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_02", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_03", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_04", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_05", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_06", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_07", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_08", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_09", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_10", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_11", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_12", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_13", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_14", 10)),
+	require(script.Parent:WaitForChild("SakuraSoilColorMap_15", 10)),
+})

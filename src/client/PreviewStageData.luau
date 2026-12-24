@@ -1,0 +1,20 @@
+-- Параметры миниатюры. На длительность навыка и бой не влияют.
+return {
+	Anchor = Vector3.new(0, -3, -23), Reveal = .65, LoadTimeout = 12,
+	Fov = 34, Tilt = math.rad(14), MinAspect = .4,
+	Solo = {Width = 12, Height = 10.2, Focus = Vector3.new(0, 3.2, 1), Diameter = 10},
+	Relief = {Width = 22, Height = 13, Focus = Vector3.new(-.6, 3.2, 0), Diameter = 20, Ally = Vector3.new(-1,3.2,-5.1)},
+	Counter = {Width = 19.8, Height = 11.6, Focus = Vector3.new(-.7, 3.2, 0), Diameter = 18.5},
+	Duel = {Width = 17.8, Height = 10.8, Focus = Vector3.new(0, 3, 0), Diameter = 18.5},
+	Court = {Width = 22.8, Height = 12.6, Focus = Vector3.new(-.6, 2.7, 0), Diameter = 20.6},
+	SoloFacing = Vector3.new(.42, 0, 1),
+	DuelFacing = Vector3.new(1, 0, .28),
+	Stone = Color3.fromRGB(29, 32, 49), Rim = Color3.fromRGB(82, 98, 129),
+	Tint = .36, RimTint = .67, PadTint = .22,
+	Footing = 4.2, Thickness = .36, Lip = .08, Inset = .34,
+	Sigil = Vector3.new(.23,1.3,.23), Barrier = Vector3.new(.28,4.6,2.7), FlashSize = .43, FlashGain = .71, HealRise = .55,
+	Drain = {Duration=.85, Twists=3, Phase=.82, Count = 21, Delay = .024, Lift = 1.15, Bend = .43, Width = .19, Length = .63,
+		Tip = Color3.fromRGB(141,232,245), Root = Color3.fromRGB(57,112,185)},
+	WindupSize = .24, WindupGain = .55, GlowOffset = Vector3.new(0, 0, -.26),
+	Lunge = 6.8, Advance = .29, Return = .43,
+}

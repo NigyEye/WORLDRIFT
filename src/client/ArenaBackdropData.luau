@@ -1,0 +1,181 @@
+-- Positions and dimensions are relative to the center of the arena.
+local rockLayers = {
+	ValleyFloor = {
+		Color = Color3.fromRGB(147, 155, 132),
+		Rocks = {
+			{2, -114, -29, -85, 270, 42, 330, 9},
+			{4, 103, -27, -86, 275, 40, 322, -11},
+			{1, -3, -23, 40, 181, 50, 151, -4},
+			{3, 5, -24, -120, 171, 45, 122, 8},
+		},
+	},
+	-- The banks tuck under the foundation and continue past the camera edges.
+	Bank = {
+		Color = Color3.fromRGB(162, 163, 142),
+		Rocks = {
+			{1, -65, -7, 22, 53, 18, 60, -19},
+			{3, -64, -6, -23, 47, 21, 54, 27},
+			{4, 67, -8, 24, 55, 18, 58, 12},
+			{2, 67, -5, -24, 48, 23, 55, -29},
+			{1, -40, -7, 37, 54, 15, 44, 17},
+			{3, 39, -7, 40, 55, 15, 49, -11},
+			{2, -2, -7, 37, 56, 15, 47, 4},
+			{4, -65, -7, 55, 48, 15, 48, 23},
+			{1, 66, -8, 55, 48, 17, 47, -16},
+			{3, -15, -12, 72, 81, 23, 58, 8},
+			{2, 38, -12, 72, 64, 23, 56, -22},
+			{4, -26, -4, -57, 57, 15, 42, -10},
+			{3, 31, -5, -60, 63, 18, 47, 18},
+		},
+	},
+	-- A gap in the middle keeps the gate and bridge readable.
+	-- Боковые ракурсы при обращении к бойцам в ближнем и дальнем рядах.
+	Flanks = {
+		Color = Color3.fromRGB(121, 143, 143),
+		Rocks = {
+			{3,-66, 1,-23,34,24,46, 22}, {2,-71, 0, 3,42,18,37,-12},
+			{4,-69, 3, 32,41,31,42, -8}, {1,-85, 1, 62,59,32,55,35},
+			{2, 68, 0,-24,36,22,39, 13}, {4, 70, 0, 3,43,20,47,-21},
+			{1, 75, 4, 34,48,31,43, 16}, {3, 91, 2, 59,53,28,44, -5},
+			{1,-114,7, 3,77,51,105,-17}, {4,-148,13,63,97,51,84,21},
+			{3, 116,6, 8,81,57,102, 14}, {2, 144,11,71,87,46,96,-12},
+		},
+	},
+	Cliffs = {
+		Color = Color3.fromRGB(144, 155, 146),
+		Rocks = {
+			{2, -105, 3, -48, 79, 45, 57, -22},
+			{4, -74, 10, -75, 58, 49, 56, 32},
+			{3, -47, 1, -83, 53, 32, 48, -12},
+			{1, 49, 3, -87, 52, 34, 54, 15},
+			{2, 78, 11, -62, 65, 53, 61, -22},
+			{4, 108, 2, -30, 75, 44, 78, 12},
+			{3, -1, -13, -89, 72, 34, 54, 4},
+		},
+	},
+	Ridges = {
+		Color = Color3.fromRGB(151, 177, 191),
+		Rocks = {
+			{3, -184, 10, -165, 121, 68, 89, -12},
+			{1, -115, 18, -191, 136, 88, 125, 25},
+			{4, -33, 5, -174, 123, 67, 93, -20},
+			{2, 43, 19, -199, 144, 91, 105, 17},
+			{3, 132, 20, -179, 129, 94, 98, -19},
+			{1, 210, 8, -144, 126, 67, 89, 31},
+			-- Второй план за стыками боковых утёсов, виден в пролёте над бойцами.
+			{2, -174, 18, -26, 89, 104, 139, 19},
+			{3, -191, 14, 54, 95, 114, 118, -14},
+			{1, 175, 16, -32, 87, 108, 131, -12},
+			{4, 192, 15, 52, 94, 109, 121, 18},
+		},
+	},
+}
+
+return {
+	Bridge = {
+		Start = Vector3.new(0,3.54,-22.6), Rise = 1.27, Length = 17.6, BankRise = .94,
+		Seed = 939, Count = 17, Width = 7.8, Wear = .28, Depth = .44, Gap = .085,
+		Sections = 4, Offset = 3.78, Height = 1.75, Inset = .45, Beam = .34,
+		Footing = 1.12, PierWidth = .78, Cap = Vector3.new(.97,.31,.97),
+		Stone = Color3.fromRGB(71,87,83), Bronze = Color3.fromRGB(173,117,57),
+		Wood = Color3.fromRGB(89,43,27), Aged = Color3.fromRGB(145,98,57),
+		Replace = {BridgeBoard=true,BridgePost=true,BridgeRail=true},
+	},
+	Cascades = {
+		Resolution = 128, Warp = .045, Swirl = 3, Bands = 9, Threads = 46, Edge = 7, Base = .53, Fine = .68,
+		Sites = {{-23,10,7,1},{26,6.8,5.6,-1}},
+		WaterLevel = 2.45, BankZ = -35, Lip = -7, Pour = 4, Drop = .6, Fan = 1.26,
+		Rock = Color3.fromRGB(102,131,126),
+		Shelves = {
+			{2,0,.37,-9,2.4,1.32,10,.18},
+			{4,-.88,.43,-6,1.25,1.72,8,.6},
+			{1,.8,.21,-5,.92,1.24,7,-.4},
+			{3,.69,.01,.3,.76,.43,4,.5},
+			{2,-.87,-.04,1.1,1.02,.52,5,-.4},
+			{4,-.52,-.07,3,.55,.3,3,.3},
+		},
+		Streams = {{0,.99,.3,.68,.83},{-.3,.45,1,.85,1.2},{.21,.31,1.2,.9,1.5},{.48,.21,.6,.74,1}},
+		Texture = "rbxasset://textures/particles/smoke_main.dds", Length = 20, Emission = .08, Flow = .46, Segments = 24,
+		Water = ColorSequence.new(Color3.fromRGB(106,202,214),Color3.fromRGB(226,255,255)),
+		FoamHeight = .5, FoamDepth = 2, Rate = 23, MobileRate = 11,
+		Gravity = Vector3.new(0,-12,2), Spread = Vector2.new(45,40),
+		Speed = NumberRange.new(3,8), Lifetime = NumberRange.new(.55,1.1),
+		Size = NumberSequence.new(1.3,3.8),
+		Fade = NumberSequence.new({NumberSequenceKeypoint.new(0,.84),NumberSequenceKeypoint.new(.24,.35),NumberSequenceKeypoint.new(1,1)}),
+	},
+	Courts = { Lotus = 1, Solstice = 2 },
+	CarvedSeal = {
+		Rim = Color3.fromRGB(141,109,66), Bed = Color3.fromRGB(47,56,59),
+		Stone = Color3.fromRGB(68,77,78),
+		Circles = {{20.8,3.396,"Stone"},{18.6,3.412,"Rim"},{18.14,3.428,"Bed"},{3.68,3.48,"Rim"},{2.92,3.498,"Stone"}},
+		Height = 3.455, Thickness = .044, Inset = 1.77,
+		Lotus = {Count=8, Radius=8.36, Alternate=6.9, HalfWidth=.98, Shade=Color3.fromRGB(55,112,107), Light=Color3.fromRGB(107,158,144)},
+		Solstice = {Count=12, Radius=8.7, Alternate=5.8, HalfWidth=.7, Shade=Color3.fromRGB(113,81,49), Light=Color3.fromRGB(187,151,87)},
+	},
+	Forest = {
+		Stone = Color3.fromRGB(71, 108, 121),
+		Trunk = Color3.fromRGB(89, 92, 113),
+		Leaves = {
+			Color3.fromRGB(36, 166, 155),
+			Color3.fromRGB(39, 130, 134),
+			Color3.fromRGB(48, 115, 156),
+		},
+		-- X, Y корней, Z, высота, разворот, оттенок.
+		Trees = {
+			{-62, -3, -34, 39, 48, 2}, {-42, 2, -48, 32, -40, 1},
+			{-19, 2, -50, 25, 117, 2}, {18, 1, -52, 23, 8, 1},
+			{39, 2, -49, 29, 197, 2}, {59, -3, -31, 40, 84, 1},
+			{-57, 7, -78, 42, -80, 3}, {-26, 0, -83, 47, 21, 3},
+			{4, -4, -95, 36, 95, 3}, {32, 1, -76, 43, 252, 3},
+			{65, 5, -81, 46, 155, 3},
+		},
+		Wood = Color3.fromRGB(74, 46, 49),
+		Roof = Color3.fromRGB(37, 45, 70),
+		Trim = Color3.fromRGB(172, 112, 62),
+		Ember = Color3.fromRGB(255, 170, 72),
+		LampRange = 14,
+		Swing = math.rad(8),
+		Rate = 1.64,
+		Lamps = {
+			{-8.2, 12, -43.45, 0}, {8.2, 12, -43.45, 1.7},
+			{-26, 12.8, -42, 2.4}, {26, 12.8, -42, 4.5},
+		},
+	},
+	RockLayers = rockLayers,
+	SkylineWait = 15,
+	ReserveTint = Color3.fromRGB(57,74,79), ReserveBlend = .71,
+	Rubble = {
+		TemplateIds = {2, 4, 1, 3},
+		BrokenWall = {
+			Ground = 3.95,
+			Scale = Vector3.new(1.12, .68, 1.04),
+			Color = Color3.fromRGB(178, 166, 144),
+		},
+		CourtRubble = {
+			Ground = 3.02,
+			Scale = Vector3.new(1.04, .74, 1.08),
+			Color = Color3.fromRGB(160, 159, 144),
+		},
+	},
+	-- Root positions on the existing bank, coping and foundation edges.
+	FernBeds = {
+		{-48,3.04,1.8,3.25,92}, {-46.7,3.08,.4,1.5,15}, {-47.3,3.12,3,1.7,-23},
+		{46,3.10,-3.7,2.7,-46}, {45,3.02,-2.6,1.4,22}, {48.4,3.02,6.1,2.65,-97},
+		{-46, 3.13, -16, 2.45, 37}, {-44, 3.13, -9, 1.65, -26},
+		{-49, 3.13, 9, 2.3, 92}, {-45, 3.13, 13, 1.55, -34},
+		{46, 3.13, 12, 2.1, -75}, {47, 3.13, 15, 2.7, 42},
+		{45, 3.13, -11, 2.35, -30}, {48, 3.13, -15.5, 1.65, 110},
+		{-38, 4.54, -42, 3.4, 17}, {-34.2, 4.54, -41, 1.55, -29},
+		{-25.3, 4.54, -42.4, 2.5, -75}, {-22.9, 4.54, -41.7, 1.38, 31},
+		{-13.75, 4.54, -41.75, 1.82, -58}, {13.64, 4.54, -41.9, 2.1, 21},
+		{19, 4.54, -42, 2.9, 53}, {22.4, 4.54, -41.95, 1.65, 62},
+		{34.2, 4.54, -41.55, 3.05, 141}, {37.3, 4.54, -41.1, 2.1, 83},
+		{-42.2, 3.40, -20.1, 2.35, 75}, {-34.1, 3.4, -20.9, 1.76, 24},
+		{31.9, 3.45, -21.1, 1.95, -51}, {40.7, 3.4, -20.4, 2.45, 37},
+	},
+	FillLights = {
+		{ Position = Vector3.new(0, 38, -66), Color = Color3.fromRGB(167, 193, 223), Range = 72, Brightness = 1.9 },
+		{ Position = Vector3.new(-53, 12, -38), Color = Color3.fromRGB(162, 193, 178), Range = 32, Brightness = 0.9 },
+		{ Position = Vector3.new(52, 14, -34), Color = Color3.fromRGB(175, 193, 214), Range = 38, Brightness = 0.86 },
+	},
+}

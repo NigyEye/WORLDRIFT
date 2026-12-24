@@ -1,0 +1,1 @@
+return {palette={{35,31,42},{53,46,49},{121,80,68},{255,169,81},{166,115,85}}, sections={{"LegR",script.Parent.ash_hunter_LegR0},{"ArmR",script.Parent.ash_hunter_ArmR0},{"LegL",script.Parent.ash_hunter_LegL0},{"ArmL",script.Parent.ash_hunter_ArmL0},{"Body",script.Parent.ash_hunter_Body0},{"Head",script.Parent.ash_hunter_Head0}}}

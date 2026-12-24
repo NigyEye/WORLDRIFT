@@ -1,0 +1,1 @@
+return table.concat({require(script.Parent:WaitForChild("Rt_0")),require(script.Parent:WaitForChild("Rt_1")),require(script.Parent:WaitForChild("Rt_2")),require(script.Parent:WaitForChild("Rt_3"))})

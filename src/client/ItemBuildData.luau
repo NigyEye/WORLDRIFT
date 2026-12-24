@@ -1,0 +1,16 @@
+return {
+	QuickBuyGap=.55,
+	ProfileTimeout=5, MaxPendingProfiles=2,
+	RetryDelays={.5, 1, 2, 5, 12},
+	ShopLayer=80, Veil=Color3.fromRGB(5,11,21), VeilTransparency=.35,
+	Quiet=Color3.fromRGB(46,66,85), Available=Color3.fromRGB(25,107,117),
+	Selected=Color3.fromRGB(49,95,129), Disabled=Color3.fromRGB(38,42,58),
+	Empty=Color3.fromRGB(118,142,163), Active=Color3.fromRGB(142,227,234),
+	Mist=Color3.fromRGB(11,22,32), Seal=43, GapSlot=39, Cell=32, CellStep=37,
+	HoverTime=.16, Highlight=Vector2.new(0,.35),
+	Width=605, Height=623, Margin=32, Layer=160,
+	Target=46, Gap=6, Inset=16, Icon=32, Tile=58,
+	Heading=19, Label=15, Detail=13, Header=46,
+	OrderSize=12,OrderColor=Color3.fromRGB(243,212,159),SlotY=49, HintY=100, HintHeight=32, ListY=132, Footer=68,
+	RowGap=6, Scroll=0, PriceWidth=88, Recess=6,
+}

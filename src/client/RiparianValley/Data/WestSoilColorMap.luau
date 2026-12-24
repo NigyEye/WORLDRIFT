@@ -1,0 +1,17 @@
+return table.concat({
+	require(script.Parent:WaitForChild("WestSoilColorMap_01", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_02", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_03", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_04", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_05", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_06", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_07", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_08", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_09", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_10", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_11", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_12", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_13", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_14", 10)),
+	require(script.Parent:WaitForChild("WestSoilColorMap_15", 10)),
+})

@@ -1,0 +1,1 @@
+return {palette={{35,31,42},{56,47,87},{120,85,136},{220,173,255},{165,125,145}}, sections={{"LegR",script.Parent.void_binder_LegR0},{"ArmR",script.Parent.void_binder_ArmR0},{"LegL",script.Parent.void_binder_LegL0},{"ArmL",script.Parent.void_binder_ArmL0},{"Body",script.Parent.void_binder_Body0},{"Head",script.Parent.void_binder_Head0}}}

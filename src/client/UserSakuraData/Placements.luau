@@ -1,0 +1,1 @@
+return {Height=3.7187545,Floor=-0.24629276,Petal={24,1,1,1},Chunks={script.Parent.Placement1,script.Parent.Placement2,script.Parent.Placement3,script.Parent.Placement4,script.Parent.Placement5,script.Parent.Placement6,script.Parent.Placement7}}

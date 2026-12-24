@@ -1,0 +1,1 @@
+return {palette={{35,31,42},{23,57,92},{87,138,170},{159,244,238},{145,90,70},{192,199,197}}, sections={{"LegR",script.Parent.storm_duelist_LegR0},{"ArmR",script.Parent.storm_duelist_ArmR0},{"LegL",script.Parent.storm_duelist_LegL0},{"ArmL",script.Parent.storm_duelist_ArmL0},{"Body",script.Parent.storm_duelist_Body0},{"Head",script.Parent.storm_duelist_Head0}}}

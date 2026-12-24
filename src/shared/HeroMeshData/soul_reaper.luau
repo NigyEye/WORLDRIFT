@@ -1,0 +1,1 @@
+return {palette={{35,31,42},{36,41,55},{71,64,91},{140,225,196},{199,183,163},{192,199,197}}, sections={{"LegR",script.Parent.soul_reaper_LegR0},{"ArmR",script.Parent.soul_reaper_ArmR0},{"LegL",script.Parent.soul_reaper_LegL0},{"ArmL",script.Parent.soul_reaper_ArmL0},{"Body",script.Parent.soul_reaper_Body0},{"Head",script.Parent.soul_reaper_Head0}}}

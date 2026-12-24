@@ -1,0 +1,48 @@
+return {
+	Reach = 34,
+	Depth = Color3.fromRGB(5,8,17), DepthMix=.48,
+	Flash=Color3.fromRGB(177,196,208),
+	FlowTint=Color3.fromRGB(138,190,224), FlowLight=Color3.fromRGB(214,238,251),
+	-- The active silhouette has its own margin on every side of its UV cell.
+	-- Transposed tiles. One continuous buffer.copy shades a whole vertical
+	-- column. The smallest dimension is never below the designed UI height.
+	-- Three assignments in one atlas let two released surfaces settle while
+	-- the next control is being pulled. The dye is transposed relative to glass.
+	Wells={
+		{800,0,330,76}, {876,0,330,36}, {912,0,330,64},
+		{800,330,330,64}, {864,330,330,64}, {928,330,330,64},
+		{0,0,448,192}, {192,0,400,116},
+	},
+	FastStep=1/65, FillStep=1/32, Subpixels=32, Grades=16, RampLength=216,
+	HoverOrigin={Vector2.new(308,0),Vector2.new(472,0),Vector2.new(636,0)},
+	HoverSize=Vector2.new(164,438), WashMargin=Vector2.new(54,44),
+	Columns=29, Tension=725, Gravity=6.4, Viscosity=3.25, MaxInterval=1/78,
+	Film={Fast=3.8,Slow=7.6,Absorption=.62,InletFloor=.11},
+	DropPulse=.56, PourPulse=11.6,
+	FillChurn=.051, Meniscus=.077, PoolDepth=.89, FloodRise=.68, FloodDrain=1.08,
+	WaveInk=Color3.fromRGB(253,75,84), BloodFoam=Color3.fromRGB(253,126,126),
+	Padding=44, Atlas=Vector2.new(1024,776),
+	Origins={Vector2.new(0,448),Vector2.new(328,448),Vector2.new(0,592)},
+	Banks={Wide=Vector2.new(328,592),Slot=Vector2.new(0,736),Card=Vector2.new(328,632),Square=Vector2.new(616,632)},
+	FlowResponse = 19,
+	Spring = {Feed=26, Return=6.82, Damping=.746, Lead=.042, MaxDrift=3.1, Reseat=1.05, Lag=.145},
+	FlowRate = 1.15,
+	Lip = {Canvas=143, Precision=26, Blend=2.4, Side=48, Sun=98, Offset=.94, Sharp=.81, Band=2.24, Detail=.49},
+	FlowRadius = 3.32,
+	FlowSpread = 10.1,
+	Inset = 4,
+	Feather = 0.8,
+	Period = 9.6,
+	StreamWidth = 0.36,
+	Stretch = 3.8,
+	CentreLift = 2.2,
+	Response = 12,
+	ReleaseTime = 1.17,
+	PulseCycles = 4,
+	HitTestHz = 30,
+	TextSpeed = 1.72,
+	TextBob = 2,
+	TextDrift = .42,
+	TextRipple = .64,
+	QuietScale = .55,
+}

@@ -1,0 +1,31 @@
+return {
+	Lighten=.32,
+	-- Ломаные в ячейке 16×16, отдельный штрих после пробела.
+	Paths={
+		"818484 848CB9874568 8383 8D8E", 
+		"8194658AABCE 2A6562 B4D6BA",
+		"4281C4784C828E BBAE", 
+		"2287E28C22 848A 8E8E",
+		"72C64A8E 4286CE 8283",
+		"81C5894581 2A8EEA 8585",
+		"24CA8824 42818E B7E4",
+		"42B5873A8EDE 2578 8383",
+		"82E882284582 8E889A DCD9",
+		"2682E68A26 858E 4D4D CDCD",
+		"4E42868AC6C2 268AEB 8E8E", 
+		"818A4E 3B76D3 C88C DDDD",
+		"427594D7A9CDE9 3D9775 2222",
+		"42CB8E45B2 258AEB 8686",
+	},
+	Cell=48, Ink=2, Size=17, Gap=2, Changes=3,
+	Fallback={"◇","⊙","⊕","✧","☽","◈","⋄","✦"},
+	Tones=ColorSequence.new({
+		ColorSequenceKeypoint.new(0,Color3.fromRGB(105,225,255)),
+		ColorSequenceKeypoint.new(.36,Color3.fromRGB(181,153,255)),
+		ColorSequenceKeypoint.new(.71,Color3.fromRGB(255,185,233)),
+		ColorSequenceKeypoint.new(1,Color3.fromRGB(98,198,255))}),
+	Length=11, Tick=.089, Speed=2.3, Drift=.47, Row=46, Title=15,
+	Panel=Vector2.new(356,483), ButtonHeight=47, Breakpoint=1.055,
+	Minimum=222, PhoneRatio=.363, Bottom=.465, Gap=13, Floor=288,
+	Ash=Color3.fromRGB(4,9,19), Price=Color3.fromRGB(181,207,229),
+}

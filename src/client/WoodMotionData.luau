@@ -1,0 +1,27 @@
+-- Координаты в долях высоты/ширины кнопки.
+return {
+	Hz = 20, LeafTravel = .45, LeafTilt = 26,
+	Period = 6.8,
+	PhaseStep = 1.17,
+	Knots = 10,
+	Cycles = 1.65,
+	Rise = .074,
+	Midline = .139,
+	Edge = .076,
+	Inset = .048,
+	Stem = .116,
+	LeafWidth = .218,
+	LeafHeight = .096,
+	Fold = .55,
+	PhaseShift = 1.43,
+	Overtone = .27,
+	Leaf = Color3.fromRGB(142,157,58),
+	Shadow = Color3.fromRGB(45,24,14),
+	Bark = Color3.fromRGB(139,76,34),
+	Shine = Color3.fromRGB(225,160,79),
+	Layers = {
+		{Width=1.28, Offset=.13},
+		{Width=.91, Offset=0},
+		{Width=.23, Offset=-.22},
+	},
+}

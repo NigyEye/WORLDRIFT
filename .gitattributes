@@ -1,0 +1,6 @@
+*.rbxlx -text
+*.rbxmx -text
+*.blend binary
+*.glb binary
+*.fbx binary
+*.npz binary
