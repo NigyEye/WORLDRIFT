@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WORLDRIFT · Разбор сцен</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090e15;color:#e0eaef;font:15px/1.5 system-ui,Segoe UI,sans-serif}
+body>header{display:flex;align-items:center;justify-content:space-between;padding:18px 4vw;border-bottom:1px solid #293343;background:#0e151f}
+.logo{font:650 22px/1.15 Georgia,serif;letter-spacing:4px;color:#d9bd8f}.logo b{color:#86c0c6}a{color:#a7dce2}
+main{width:min(1900px,96%);margin:25px auto;display:grid;grid-template-columns:235px auto;gap:2.4vw}
+aside{height:calc(100vh - 118px);overflow-y:auto;scrollbar-color:#45606b transparent}
+button{color:#aac0ce;font:inherit;border:0;border-radius:4px;cursor:pointer;background:transparent;padding:8px 12px;text-align:left}
+aside button{display:flex;gap:11px;width:100%;margin-bottom:4px}aside small{font-variant-numeric:tabular-nums;color:#92b0bf;padding-top:1px}
+button:hover{background:#1b2939}button[aria-pressed=true]{color:white;background:#203d49}button:focus-visible{outline:2px solid #e8c797}
+article{min-width:0}h1{font:500 clamp(23px,2.1vw,38px)/1.15 Georgia,serif;color:#f0e2c9;margin:6px 0 17px}
+nav,.heading{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:6px}nav{justify-content:flex-end}
+.heading{margin-bottom:10px}p{font-size:clamp(15px,1.08vw,19px);margin:18px 0;color:#c5d4dd;max-width:84ch;line-height:1.55}
+figure{margin:0;background:#04090d;position:relative}img{width:100%;display:block}
+.pin{box-shadow:0 0 0 5px #090e1544,0 0 0 6px #f8d7a888;position:absolute;display:inline-grid;place-items:center;transform:translate(-50%,-50%);width:23px;height:23px;font:700 13px system-ui;color:#22201e;background:#f8d7a8;border-radius:50%}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:15px 0 28px;color:#869bb3;font-size:13px}
+label{cursor:pointer;white-space:nowrap}input{accent-color:#86c0c6;vertical-align:middle}#status{color:#9ed3c9}#full,#read{text-decoration:none}button:disabled,button:disabled:hover{opacity:.3;background:transparent;cursor:default}
+@media(max-width:850px){body>header{padding:14px}.logo{font-size:16px;letter-spacing:2px}main{display:block;width:94%;margin:12px auto}aside{height:auto;max-width:100%;display:flex;overflow-x:auto;margin-bottom:16px}aside button{flex:none;width:auto}button{padding:7px}.heading{align-items:flex-start}h1{margin-bottom:6px}nav{font-size:13px}.pin{font-size:10px;width:16px;height:16px}}
+</style>
+<body><header><span class="logo">WORLD<b>RIFT</b></span><a id="read" href="VISUAL_AUDIT.md">Разбор и референсы</a></header>
+<main><aside id="scenes" aria-label="Сцены"></aside>
+<article><div class="heading"><h1 id="name"></h1><nav aria-label="Вид">
+<button id="first">Исходный кадр</button><button id="now">После правок</button><label><input id="pins" type="checkbox" checked> Отметки</label>
+</nav></div><figure id="stage"><img id="shot" alt=""></figure>
+<p id="notes"></p><footer><span id="status"></span><a id="full" target="_blank" rel="noopener">Открыть кадр целиком ↗</a><span>Переключать сцены ← →</span></footer></article></main>
+<script>
+const data=[["Зал героев","Atrium23",null,"Свет пробивался через тёмную пустоту прямо над головой. Фонарям нужны плафоны, подвесы и тени от настоящих рёбер.",[49,26],[18,26],[75,75]],["Древо","TalismanPhone22",null,"У связей не хватало толщины и креплений. На смене планов частица закрывала целый участок галактики.",[58,45],[46,66],[39,13]],["Лёд в кнопках","Slivers23",null,"На крупном плане важны размер сколов и отступ от закругления. При движении крошка должна отставать от жидкости.",[79,61],[91,82]],["Портал","PortalState23",null,"Плоские круги не создают проход. Нужна глубина за кольцами, каменные опоры и тихое свечение в разломе.",[44,40],[62,47]],["Плавильня","Alloys23",null,"Одинаковые яркие лучи на поверхности и ровные опоры выдают искусственную форму. Нужны разрывы жара, шлак и следы металла.",[35,45],[32,69]],["Шахта","Shaft23",null,"Круглые наросты спорят с жилой. Разница между породами должна быть видна ещё до чтения надписи.",[32,47],[13,62]],["Кузница","Foundry23",null,"Не хватает рабочего беспорядка у горна и отдельных планов за стойками. Подсветить края пластин и гравировку.",[81,55],[21,52],[48,74]],["Доспехи","PlateBench23",null,"У трёх торсов слишком похожий силуэт. Ориентиром служит снаряжение конкретных героев.",[33,51],[15,38]],["Долина","Entrance23",null,"Река теряется у моста, деревья сливаются с руинами. Важнее разделить планы, чем равномерно высветлить ночь.",[39,60],[49,75],[72,70]],["Вода и кристаллы","Vault23",null,"Проверить контакт каскада с руслом, тёмные грани кристаллов и читаемость силуэта героя.",[32,86],[15,47],[57,66]],["Арена Солнцестояния","DuelStep23",null,"Просвет над скалами и пустота за мостом ослабляют масштаб площадки. Выделить далёкий силуэт, сохраняя героев на первом плане.",[43,3],[51,34]],["Арена Лотоса","BattleView23",null,"Основной объём деревьев обрывается над каскадом. Поддержать свисающими ветками, корнями и деталями берега.",[27,28],[64,29]],["Квесты","QuestState23",null,"В списке много одинаковых длинных подложек, а снизу остаётся пустое пространство. Развести смысловые уровни и прогресс.",[58,36],[58,74]],["Профиль","Profile23",null,"Одинаковые прямоугольники плохо различаются. Связать счётчики с физическими предметами и местами, где их получают.",[49,46],[67,61]],["Магазин","Shop23",null,"Карточка выглядит оторванной от лобби. Показать сам ресурс и его назначение. Продажа пока закрыта.",[58,56]],["Навыки","Skill23",null,"Переделать старый гротескный контур, композицию превью и убрать пустые поля под текстом. Короткие клипы остаются отдельной работой.",[54,69],[62,45]],["Аспекты","Aspects23",null,"Два пассивных варианта теряются в пустом окне. Сравнение должно показывать различия в навыках и доступности.",[45,66],[49,42]],["Составы","Presets23",null,"Незаполненные ячейки должны отличаться от сохранённых. Лёд в больших ячейках не должен заслонять текст.",[81,43],[85,65]],["Сборка предметов","Build23",null,"Сплошной затемнённый фон и мелкие цифры затрудняют просмотр. В слотах должна читаться последовательность покупок.",[57,46],[45,27]],["Магазин в бою","BattleList23",null,"По краям остаётся слишком много тьмы. Сохранять возможность следить за боем и быстро найти предложенный предмет.",[65,43],[21,51]]];
+const el=x=>document.getElementById(x);
+let i=Math.max(0,Math.min(data.length-1,Number(location.hash.slice(1)) -1 || 0)),after=true;
+let menu=data.map(([title],index)=>{let b=document.createElement('button');let num=document.createElement('small');num.textContent=String(index+1).padStart(2,'0');b.append(num,document.createTextNode(title));b.onclick=()=>show(index,true);el('scenes').append(b);return b});
+function show(k=i,latest=after){
+i=(k+data.length)%data.length;let [title,pre,post,memo,...pins]=data[i];after=latest&&!!post;location.hash=String(i+1);
+menu.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));menu[i].scrollIntoView({block:'nearest',inline:'nearest'});
+el('name').textContent=title;el('notes').textContent=memo;el('first').setAttribute('aria-pressed',!after);el('now').setAttribute('aria-pressed',after);el('now').disabled=!post;
+el('status').textContent='Кадр из Roblox Studio · '+(after?'повторная проверка':post?'до правок':'первичная проверка');
+el('shot').alt=title;el('full').href=el('shot').src='../qa/runtime/'+(after?post:pre)+'.jpg';
+document.querySelectorAll('.pin').forEach(p=>p.remove());
+if(el('pins').checked) pins.forEach(([x,y],j)=>{let p=document.createElement('span');p.className='pin';p.textContent=j+1;p.style.left=x+'%';p.style.top=y+'%';el('stage').append(p)});
+}
+el('pins').onchange=()=>show();el('first').onclick=()=>show(i,false);el('now').onclick=()=>show(i,true);
+window.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(i+1,true);if(e.key==='ArrowLeft')show(i-1,true)});show()
+</script></body></html>

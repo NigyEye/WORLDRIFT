@@ -1,0 +1,616 @@
+[
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-атаки.fbx",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-атаки.fbx",
+    "bytes": 49252700
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-атаки.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-атаки.glb",
+    "bytes": 49932288,
+    "triangles": 15619,
+    "joints": [
+      "Hips",
+      "Spine02",
+      "Spine01",
+      "Spine",
+      "neck",
+      "Head",
+      "head_end",
+      "headfront",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "rig_signature": "56ebbd25dd4fab63",
+    "animations": [
+      {
+        "name": "Counterstrike",
+        "channels": 72,
+        "seconds": 6.5
+      },
+      {
+        "name": "Dodge_and_Counter",
+        "channels": 72,
+        "seconds": 9.333333333333334
+      },
+      {
+        "name": "Flying_Fist_Kick",
+        "channels": 72,
+        "seconds": 4.666666666666667
+      },
+      {
+        "name": "Attack",
+        "channels": 72,
+        "seconds": 2.8
+      },
+      {
+        "name": "Heavy_Hammer_Swing",
+        "channels": 72,
+        "seconds": 1.8333333333333333
+      },
+      {
+        "name": "Simple_Kick",
+        "channels": 72,
+        "seconds": 2.3333333333333335
+      }
+    ]
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-в-броне-untextured.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-в-броне-untextured.glb",
+    "bytes": 31355848,
+    "triangles": 1306474,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-в-броне-лоуполи.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-в-броне-лоуполи.glb",
+    "bytes": 48902248,
+    "triangles": 15619,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-в-броне.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-в-броне.glb",
+    "bytes": 74735200,
+    "triangles": 1306474,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-крылья-untextured.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-крылья-untextured.glb",
+    "bytes": 61888940,
+    "triangles": 2578694,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-крылья.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-крылья.glb",
+    "bytes": 107230188,
+    "triangles": 2578694,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит-v2.fbx",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит-v2.fbx",
+    "bytes": 42373356
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит-v2.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит-v2.glb",
+    "bytes": 49523812,
+    "triangles": 15619,
+    "joints": [
+      "Hips",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase",
+      "Spine02",
+      "Spine01",
+      "Spine",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "neck",
+      "Head",
+      "head_end",
+      "headfront",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand"
+    ],
+    "rig_signature": "51d45b4079fe48fa",
+    "animations": [
+      {
+        "name": "Animation",
+        "channels": 72,
+        "seconds": 4.5
+      }
+    ]
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит-v3.fbx",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит-v3.fbx",
+    "bytes": 42370460
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит-v3.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит-v3.glb",
+    "bytes": 49490088,
+    "triangles": 15619,
+    "joints": [
+      "Hips",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase",
+      "Spine02",
+      "Spine01",
+      "Spine",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "neck",
+      "Head",
+      "head_end",
+      "headfront",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand"
+    ],
+    "rig_signature": "51d45b4079fe48fa",
+    "animations": [
+      {
+        "name": "Animation",
+        "channels": 72,
+        "seconds": 3.3333333333333335
+      }
+    ]
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит.fbx",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит.fbx",
+    "bytes": 47885420
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-крит.glb",
+    "bytes": 49517468,
+    "triangles": 15619,
+    "joints": [
+      "Hips",
+      "Spine02",
+      "Spine01",
+      "Spine",
+      "neck",
+      "Head",
+      "head_end",
+      "headfront",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "rig_signature": "56ebbd25dd4fab63",
+    "animations": [
+      {
+        "name": "Skill_02",
+        "channels": 72,
+        "seconds": 1.3
+      },
+      {
+        "name": "mage_soell_cast_3",
+        "channels": 72,
+        "seconds": 3.3333333333333335
+      },
+      {
+        "name": "Charged_Spell_Cast",
+        "channels": 72,
+        "seconds": 2.6666666666666665
+      }
+    ]
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный-v2.fbx",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный-v2.fbx",
+    "bytes": 42348748
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный-v2.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный-v2.glb",
+    "bytes": 49482300,
+    "triangles": 15619,
+    "joints": [
+      "Hips",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase",
+      "Spine02",
+      "Spine01",
+      "Spine",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "neck",
+      "Head",
+      "head_end",
+      "headfront",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand"
+    ],
+    "rig_signature": "51d45b4079fe48fa",
+    "animations": [
+      {
+        "name": "Animation",
+        "channels": 72,
+        "seconds": 3.066666666666667
+      }
+    ]
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный-v3.fbx",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный-v3.fbx",
+    "bytes": 42355228
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный-v3.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный-v3.glb",
+    "bytes": 49470684,
+    "triangles": 15619,
+    "joints": [
+      "Hips",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase",
+      "Spine02",
+      "Spine01",
+      "Spine",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "neck",
+      "Head",
+      "head_end",
+      "headfront",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand"
+    ],
+    "rig_signature": "51d45b4079fe48fa",
+    "animations": [
+      {
+        "name": "Animation",
+        "channels": 72,
+        "seconds": 2.6666666666666665
+      }
+    ]
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный.fbx",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный.fbx",
+    "bytes": 47733900
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-луч-обычный.glb",
+    "bytes": 49499636,
+    "triangles": 15619,
+    "joints": [
+      "Hips",
+      "Spine02",
+      "Spine01",
+      "Spine",
+      "neck",
+      "Head",
+      "head_end",
+      "headfront",
+      "LeftShoulder",
+      "LeftArm",
+      "LeftForeArm",
+      "LeftHand",
+      "RightShoulder",
+      "RightArm",
+      "RightForeArm",
+      "RightHand",
+      "LeftUpLeg",
+      "LeftLeg",
+      "LeftFoot",
+      "LeftToeBase",
+      "RightUpLeg",
+      "RightLeg",
+      "RightFoot",
+      "RightToeBase"
+    ],
+    "rig_signature": "56ebbd25dd4fab63",
+    "animations": [
+      {
+        "name": "Charged_Spell_Cast_1",
+        "channels": 72,
+        "seconds": 4.3
+      },
+      {
+        "name": "mage_soell_cast_7",
+        "channels": 72,
+        "seconds": 2.6666666666666665
+      }
+    ]
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-тело.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\воин-тело.glb",
+    "bytes": 9079292,
+    "triangles": 12546,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\кольцо-крылья-v2-untextured.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\кольцо-крылья-v2-untextured.glb",
+    "bytes": 26215340,
+    "triangles": 1092330,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\кольцо-крылья-v2.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\кольцо-крылья-v2.glb",
+    "bytes": 70451852,
+    "triangles": 1092330,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_284dcbc5-7a76-4535-830d-5d1113de7dec",
+    "file": "project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\кольцо-крылья.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_284dcbc5-7a76-4535-830d-5d1113de7dec\\models\\кольцо-крылья.glb",
+    "bytes": 10491016,
+    "triangles": 4696,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\LobbyGenerator.lua",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\LobbyGenerator.lua",
+    "bytes": 19653
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\TerrainGenerator.lua",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\TerrainGenerator.lua",
+    "bytes": 11274
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\VegetationGenerator.lua",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\VegetationGenerator.lua",
+    "bytes": 7567
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\models\\Azure Seraphim flight.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\models\\Azure Seraphim flight.glb",
+    "bytes": 200013444,
+    "triangles": 3101716,
+    "joints": [
+      "Root",
+      "Feather1_L",
+      "Feather2_L",
+      "Feather1_R",
+      "Feather2_R",
+      "Wing1_L",
+      "Wing2_L",
+      "Wing3_L",
+      "Wing1_R",
+      "Wing2_R",
+      "Wing3_R"
+    ],
+    "rig_signature": "9c7ba62c1e8efab8",
+    "animations": [
+      {
+        "name": "Flight",
+        "channels": 33,
+        "seconds": 1.5416666666666667
+      }
+    ]
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\planet_big.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\planet_big.glb",
+    "bytes": 9427836,
+    "triangles": 50664,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\planet_small.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\planet_small.glb",
+    "bytes": 9370532,
+    "triangles": 72990,
+    "joints": [],
+    "rig_signature": null,
+    "animations": []
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\roblox\\planet_big.obj",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\roblox\\planet_big.obj",
+    "bytes": 921383
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\roblox\\planet_small.obj",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\roblox\\planet_small.obj",
+    "bytes": 921564
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\roblox_hq\\planet_big.obj",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\roblox_hq\\planet_big.obj",
+    "bytes": 1104760
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\roblox_hq\\planet_small.obj",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\planets\\roblox_hq\\planet_small.obj",
+    "bytes": 1104728
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\roblox\\Azure_Seraphim_flight_roblox.fbx",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\roblox\\Azure_Seraphim_flight_roblox.fbx",
+    "bytes": 1035724
+  },
+  {
+    "project": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc",
+    "file": "project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\roblox\\Azure_Seraphim_flight_roblox.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_4a267a2f-4175-4d8b-8f9c-18610544a2dc\\roblox\\Azure_Seraphim_flight_roblox.glb",
+    "bytes": 7263808,
+    "triangles": 20160,
+    "joints": [
+      "Root",
+      "Feather1_L",
+      "Feather2_L",
+      "Feather1_R",
+      "Feather2_R",
+      "Leg_L",
+      "Leg_R",
+      "Spine",
+      "Wing1_L",
+      "Wing2_L",
+      "Wing3_L",
+      "Wing1_R",
+      "Wing2_R",
+      "Wing3_R"
+    ],
+    "rig_signature": "c87e1e7309521ea2",
+    "animations": [
+      {
+        "name": "Flight",
+        "channels": 42,
+        "seconds": 1.5416666666666667
+      }
+    ]
+  },
+  {
+    "project": "project_6939bdef-825a-4d0b-96ee-ef4fe96b663c",
+    "file": "project_6939bdef-825a-4d0b-96ee-ef4fe96b663c\\sakura\\SakuraWind.server.lua",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_6939bdef-825a-4d0b-96ee-ef4fe96b663c\\sakura\\SakuraWind.server.lua",
+    "bytes": 3574
+  },
+  {
+    "project": "project_6939bdef-825a-4d0b-96ee-ef4fe96b663c",
+    "file": "project_6939bdef-825a-4d0b-96ee-ef4fe96b663c\\sakura\\sakura_tree.glb",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_6939bdef-825a-4d0b-96ee-ef4fe96b663c\\sakura\\sakura_tree.glb",
+    "bytes": 9997288,
+    "triangles": 135782,
+    "joints": [],
+    "rig_signature": null,
+    "animations": [
+      {
+        "name": "WindLoop",
+        "channels": 1598,
+        "seconds": 11.75
+      }
+    ]
+  },
+  {
+    "project": "project_6939bdef-825a-4d0b-96ee-ef4fe96b663c",
+    "file": "project_6939bdef-825a-4d0b-96ee-ef4fe96b663c\\sakura\\stats.json",
+    "source": "C:\\Users\\iliam\\OneDrive\\Документы\\Meshy\\Projects\\project_6939bdef-825a-4d0b-96ee-ef4fe96b663c\\sakura\\stats.json",
+    "bytes": 178
+  }
+]
